@@ -1,0 +1,290 @@
+{
+  "request_id": "6d844598-9c08-4b82-a4fc-d5471162491b",
+  "status": "done",
+  "products": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDFNM01QWFA1",
+      "title": "Best Choice Products Kids Guitar Toy Set with Microphone & Amp, Blue",
+      "url": "https://www.amazon.com/dp/B01M3MPXP5",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 49.99,
+        "currency": "USD",
+        "text": "$49.99"
+      },
+      "original_price": {
+        "amount": 59.99,
+        "currency": "USD",
+        "text": "$59.99"
+      },
+      "rating": 3.9,
+      "review_count": 4000,
+      "image_url": "https://m.media-amazon.com/images/I/71RNxO3jSCL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDlLTVNTWjdK",
+      "title": "TAKIHON Guitar and Microphone Set for Kids,Guitar Toys with Music&Colorful Light,Adjustable Height Microphone with Stand,Karaoke Toys Gift for Boy,Girls,Toddlers(Blue)-Upgraded",
+      "url": "https://www.amazon.com/dp/B09KMSSZ7J",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 29.99,
+        "currency": "USD",
+        "text": "$29.99"
+      },
+      "original_price": null,
+      "rating": 3.8,
+      "review_count": 1300,
+      "image_url": "https://m.media-amazon.com/images/I/618GlG50f2L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEdYRkpSQkhC",
+      "title": "Kids Electric Guitar and Microphone Set Music Toy Karaoke Gift",
+      "url": "https://www.amazon.com/dp/B0GXFJRBHB",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 28.99,
+        "currency": "USD",
+        "text": "$28.99"
+      },
+      "original_price": null,
+      "rating": 3.4,
+      "review_count": 19,
+      "image_url": "https://m.media-amazon.com/images/I/71TyIUlJiEL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEg5UExRSkJN",
+      "title": "Electric Toy Guitar Set with Microphone Amp for Kids Boys & Girls, Blue",
+      "url": "https://www.amazon.com/dp/B0H9PLQJBM",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 54.99,
+        "currency": "USD",
+        "text": "$54.99"
+      },
+      "original_price": null,
+      "rating": 4,
+      "review_count": 2,
+      "image_url": "https://m.media-amazon.com/images/I/61qQvRIfcHL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEdURlI1WVgx",
+      "title": "Kids Guitar & Microphone Playset, 2 Voice Amplifying Mics with Glowing Stand, Karaoke Music Toy with Stage Light, Educational Musical Gift for Boys Girls Toddlers 3-6 Years Old",
+      "url": "https://www.amazon.com/dp/B0GTFR5YX1",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 29.99,
+        "currency": "USD",
+        "text": "$29.99"
+      },
+      "original_price": null,
+      "rating": 3.7,
+      "review_count": 50,
+      "image_url": "https://m.media-amazon.com/images/I/81YjjkTkgML.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEJaU1BGRjlD",
+      "title": "Guitar and Microphone Play Set for Boys New Upgrade,Karaoke Machine with Music&Light,Microphone Toys with Stand,Adjustable Height Guitar Toys for Kids,Toddlers,Child",
+      "url": "https://www.amazon.com/dp/B0BZSPFF9C",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 27.99,
+        "currency": "USD",
+        "text": "$27.99"
+      },
+      "original_price": null,
+      "rating": 3.8,
+      "review_count": 779,
+      "image_url": "https://m.media-amazon.com/images/I/71bqR2Pfv+L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDdCRlA2TVEx",
+      "title": "Kids Electric Musical Toy Guitar Kit with Microphone Amp,Pink",
+      "url": "https://www.amazon.com/dp/B07BFP6MQ1",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 49.59,
+        "currency": "USD",
+        "text": "$49.59"
+      },
+      "original_price": null,
+      "rating": 4,
+      "review_count": 201,
+      "image_url": "https://m.media-amazon.com/images/I/71qX14u-KXL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENXMzNXS1lE",
+      "title": "deAO Kids Electric Guitar Toy Set with Microphone Stand,Pink",
+      "url": "https://www.amazon.com/dp/B0CW33WKYD",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 24.99,
+        "currency": "USD",
+        "text": "$24.99"
+      },
+      "original_price": null,
+      "rating": 3.7,
+      "review_count": 55,
+      "image_url": "https://m.media-amazon.com/images/I/61ZDDmlHcmL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMERQSFIxVlgx",
+      "title": "Kids Guitar and Microphone Set, Toddler Musical Instrument Toy, Blue",
+      "url": "https://www.amazon.com/dp/B0DPHR1VX1",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 26.55,
+        "currency": "USD",
+        "text": "$26.55"
+      },
+      "original_price": null,
+      "rating": 3.7,
+      "review_count": 204,
+      "image_url": "https://m.media-amazon.com/images/I/616S+g6++-L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEQ4Vlk5NTQz",
+      "title": "Guitar and Microphone Play Set for Kids,Adjustable Height Microphone with Stand,Electric Guitar Microphone Amplifier Set Karaoke Musical Instruments for Kids Girls Boys (Bule)",
+      "url": "https://www.amazon.com/dp/B0D8VY9543",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 48.99,
+        "currency": "USD",
+        "text": "$48.99"
+      },
+      "original_price": null,
+      "rating": 3.3,
+      "review_count": 14,
+      "image_url": "https://m.media-amazon.com/images/I/61497MvTx5L.jpg",
+      "availability": null,
+      "sponsored": false
+    }
+  ],
+  "sponsored": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENOTDJDV0hK",
+      "title": "Best Choice Products 30in Kids Electric Guitar Beginner Kit - Pink Sparkle",
+      "url": "https://www.amazon.com/dp/B0CNL2CWHJ",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 89.99,
+        "currency": "USD",
+        "text": "$89.99"
+      },
+      "original_price": {
+        "amount": 109.99,
+        "currency": "USD",
+        "text": "$109.99"
+      },
+      "rating": 4.2,
+      "review_count": 2300,
+      "image_url": "https://m.media-amazon.com/images/I/81Y5MFxgYWL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDhISlM0WDVY",
+      "title": "Best Choice Products 39in Electric Guitar Starter Kit - Cherry Red",
+      "url": "https://www.amazon.com/dp/B08HJS4X5X",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 139.99,
+        "currency": "USD",
+        "text": "$139.99"
+      },
+      "original_price": {
+        "amount": 189.99,
+        "currency": "USD",
+        "text": "$189.99"
+      },
+      "rating": 4.4,
+      "review_count": 9900,
+      "image_url": "https://m.media-amazon.com/images/I/81pbwUv6MfL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDA1SlEwMDgy",
+      "title": "Best Choice Products 38in Beginner Acoustic Guitar Kit - Pink",
+      "url": "https://www.amazon.com/dp/B005JQ0082",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 59.99,
+        "currency": "USD",
+        "text": "$59.99"
+      },
+      "original_price": {
+        "amount": 69.98,
+        "currency": "USD",
+        "text": "$69.98"
+      },
+      "rating": 4.2,
+      "review_count": 32000,
+      "image_url": "https://m.media-amazon.com/images/I/71QPFUhd6JL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEdaUE5YTkYx",
+      "title": "Toddler Guitar Musical Instruments Montessori Toys for Baby 2 3 Year Old",
+      "url": "https://www.amazon.com/dp/B0GZPNXNF1",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 33.92,
+        "currency": "USD",
+        "text": "$33.92"
+      },
+      "original_price": {
+        "amount": 35.99,
+        "currency": "USD",
+        "text": "$35.99"
+      },
+      "rating": 4.7,
+      "review_count": 57,
+      "image_url": "https://m.media-amazon.com/images/I/71dmIWtnWvL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEM5Q0RaREdQ",
+      "title": "Soprano Ukulele for Beginners, Hawaiian Ukulele 21 Inch Basswood Green",
+      "url": "https://www.amazon.com/dp/B0C9CDZDGP",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 39.99,
+        "currency": "USD",
+        "text": "$39.99"
+      },
+      "original_price": null,
+      "rating": 4.4,
+      "review_count": 1700,
+      "image_url": "https://m.media-amazon.com/images/I/71LpeakA-IL.jpg",
+      "availability": null,
+      "sponsored": true
+    }
+  ],
+  "next_cursor": null,
+  "meta": {
+    "as_of": "2026-12-02T11:34:07.172Z",
+    "country": "US",
+    "credits_used": 5,
+    "credits_left": 179
+  }
+}

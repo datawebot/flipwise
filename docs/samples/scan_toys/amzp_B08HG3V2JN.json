@@ -1,0 +1,593 @@
+{
+  "request_id": "98e63d57-5d17-4660-b50b-4111c73e5251",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDhIRzNWMkpO",
+    "title": "Barbie Chelsea Can Be Playset with Brunette Chelsea Rockstar Doll (6-in), Guitar, Microphone, Headphones, 2 VIP Tickets, Star-Shaped Glasses, Great Gift for Ages 3 Years Old & Up",
+    "url": "https://www.amazon.com/dp/B08HG3V2JN",
+    "shop": "amazon.com",
+    "price": {
+      "amount": 16.87,
+      "currency": "USD",
+      "text": "$16.87"
+    },
+    "original_price": null,
+    "rating": 4.8,
+    "review_count": 1021,
+    "image_url": "https://m.media-amazon.com/images/I/514Ko2TIEjL._AC_SL1000_.jpg",
+    "availability": "in_stock",
+    "sponsored": null,
+    "details": {
+      "brand": "Barbie",
+      "category_path": [
+        "Toys & Games",
+        "Dolls & Accessories",
+        "Dolls"
+      ],
+      "description": "Just like her big sister, Barbie, Chelsea doll loves trying on different career roles! Kids can explore a world of fun with the Barbie Chelsea Can Be doll assortment featuring diverse Chelsea dolls (6-in/15.24-cm) in different career roles. Choose from a pilot, doctor, businesswoman/boss, rock star or builder doll (each sold separately, subject to availability). Each Barbie Chelsea Can Be Career doll features adorable career-themed clothing and career-related accessories to play out the storytelling fun! Each doll sold separately, subject to availability. Dolls cannot stand alone. Colors and decorations may vary. For ages 3 years old and up.",
+      "feature_bullets": [
+        "Chelsea doll loves trying on career roles just like her big sister, Barbie doll!",
+        "Kids can try on several different roles with Chelsea career doll (6-in/15.24-cm) in career-themed clothing plus related accessories to play out the storytelling fun!",
+        "Choose from a pilot, doctor, businesswoman/boss, rock star, police officer or builder doll (each sold separately, subject to availability).",
+        "Fans can collect them all and try on different careers and use the accessories for realistic role-play.",
+        "Makes a great gift for ages 3 years old and up especially those who love exploring different careers, are curious and love to learn!"
+      ],
+      "price_min": null,
+      "price_max": null,
+      "discount_label": null,
+      "stock": null,
+      "sold_count": 50,
+      "sold_count_basis": "monthly",
+      "identifiers": [
+        {
+          "type": "asin",
+          "value": "B08HG3V2JN"
+        },
+        {
+          "type": "parent_asin",
+          "value": "B0CGP33Z95"
+        },
+        {
+          "type": "mpn",
+          "value": "GTN89"
+        },
+        {
+          "type": "gtin",
+          "value": "887961919059"
+        }
+      ],
+      "specs_raw": [
+        {
+          "name": "Brand Name",
+          "value": "Barbie"
+        },
+        {
+          "name": "Included Components",
+          "value": "toy"
+        },
+        {
+          "name": "Age Range Description",
+          "value": "3 years and up"
+        },
+        {
+          "name": "character",
+          "value": "Barbie"
+        },
+        {
+          "name": "Sub Brand",
+          "value": "Barbie"
+        },
+        {
+          "name": "Manufacturer Warranty Description",
+          "value": "No Warranty"
+        },
+        {
+          "name": "UPC",
+          "value": "887961919059"
+        },
+        {
+          "name": "Global Trade Identification Number",
+          "value": "00887961919059"
+        },
+        {
+          "name": "Toy Figure Type",
+          "value": "Doll"
+        },
+        {
+          "name": "Unit Count",
+          "value": "1 Count"
+        },
+        {
+          "name": "Item Type Name",
+          "value": "Toys"
+        },
+        {
+          "name": "Manufacturer",
+          "value": "Mattel"
+        },
+        {
+          "name": "Model Number",
+          "value": "GTN89"
+        },
+        {
+          "name": "Manufacturer Part Number",
+          "value": "GTN89"
+        },
+        {
+          "name": "Set Name",
+          "value": "Barbie Chelsea Can Be Playset"
+        },
+        {
+          "name": "Best Sellers Rank",
+          "value": "#94,126 in Toys & Games ( See Top 100 in Toys & Games ) #1,717 in Dolls"
+        },
+        {
+          "name": "ASIN",
+          "value": "B08HG3V2JN"
+        },
+        {
+          "name": "Customer Reviews",
+          "value": "4.8 4.8 out of 5 stars (1,021) 4.8 out of 5 stars"
+        },
+        {
+          "name": "Manufacturer recommended age",
+          "value": "3 years and up"
+        },
+        {
+          "name": "Size",
+          "value": "1 Count (Pack of 1)"
+        },
+        {
+          "name": "Item Dimensions",
+          "value": "1.75 x 5 x 5.5 inches"
+        },
+        {
+          "name": "Item Weight",
+          "value": "91 g"
+        },
+        {
+          "name": "Number of Pieces",
+          "value": "7"
+        },
+        {
+          "name": "Color",
+          "value": "No Color"
+        },
+        {
+          "name": "Theme",
+          "value": "Doctor"
+        },
+        {
+          "name": "Material Type",
+          "value": "Plastic"
+        }
+      ],
+      "images": [
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/514Ko2TIEjL._AC_SL1000_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/51a2T6B9UeL._AC_SL1000_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/61h3pq4neDL._AC_SL1000_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/41pgbIjHEnL._AC_SL1000_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/51k8aIMl7qL._AC_SL1000_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/61N8aOQHH0L._AC_SL1000_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/51aE1lRuK7L._AC_SL1000_.jpg"
+        }
+      ],
+      "image_count": 7,
+      "option_names": [
+        "Size"
+      ],
+      "variant_count": 1,
+      "variants": [
+        {
+          "available": true,
+          "discount_label": null,
+          "final_price": 16.87,
+          "id": "B08HG3V2JN",
+          "image_url": "https://m.media-amazon.com/images/I/514Ko2TIEjL._AC_SL1000_.jpg",
+          "name": "1 Count (Pack of 1)",
+          "options": {
+            "Size": "1 Count (Pack of 1)"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        }
+      ],
+      "seller": {
+        "id": "A9JTZX7OG2X0Q",
+        "name": "Catalog of Awesome",
+        "type": "marketplace",
+        "url": "https://www.amazon.com/sp?seller=A9JTZX7OG2X0Q"
+      },
+      "rating_scale": 5,
+      "warnings": [],
+      "best_sellers_rank": [
+        {
+          "category": "Toys & Games",
+          "rank": 94126
+        },
+        {
+          "category": "Dolls",
+          "rank": 1717
+        }
+      ],
+      "condition": "new",
+      "dimensions": null,
+      "weight": "91 g",
+      "model_number": "GTN89",
+      "manufacturer": "Mattel",
+      "date_first_available": null,
+      "ships_from": "Amazon",
+      "fulfilled_by_amazon": true,
+      "prime": true,
+      "amazons_choice": false,
+      "best_seller_badge": null,
+      "deal_badge": null,
+      "coupon": null,
+      "unit_price": null,
+      "subscribe_save_price": null,
+      "shipping_price": 0,
+      "delivery": [
+        {
+          "condition": "on orders shipped by Amazon over $35",
+          "date": "Monday, December 7",
+          "price": "FREE",
+          "text": "FREE delivery Monday, December 7 on orders shipped by Amazon over $35"
+        },
+        {
+          "condition": null,
+          "date": "Saturday, December 5",
+          "price": "FREE",
+          "text": "Or Prime members get FREE delivery Saturday, December 5 . Join Prime"
+        }
+      ],
+      "return_policy": "FREE refund/replacement until Jan 31, 2027",
+      "offers_count": 10,
+      "offers_min_price": 9.89,
+      "max_order_quantity": 2,
+      "brand_store_url": null,
+      "rating_distribution": {
+        "1": 1,
+        "2": 0,
+        "3": 4,
+        "4": 10,
+        "5": 85
+      },
+      "review_summary": "Customers find the Barbie playset enjoyable, particularly as a gift for children, with one mentioning it's a great Easter basket item. They describe it as super cute and consider it good value for money.",
+      "product_overview": [],
+      "whats_in_the_box": [
+        "toy"
+      ],
+      "important_information": [
+        {
+          "name": "Safety Information",
+          "value": "WARNING: CHOKING HAZARD - Small Parts. Not for children under 3 yrs."
+        }
+      ],
+      "videos": [],
+      "related_products": [
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71Ws+B9QCNL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0G43WYPSV",
+          "sponsored": true,
+          "title": "Barbie Style Fashion Dolls Set, Beach Inspired Looks | Includes Beach Style Accessories, 65th Anniversary Ken Doll (Amazon Exclusive)",
+          "url": "https://www.amazon.com/dp/B0G43WYPSV"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81mwXe6ekvL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B09PNJFBDN",
+          "sponsored": true,
+          "title": "Doll Clothes and Accessories for 5.3 inch Dolls, Clothes Dress Pajamas Random in 6, Mini Supplies, Bunk Bed, Girls Granddaughter Gifts",
+          "url": "https://www.amazon.com/dp/B09PNJFBDN"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/91CEYCtfIgL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0D9MFPR9G",
+          "sponsored": true,
+          "title": "Style Shine 1-Story Dollhouse, Foldable Doll House Playset for Kid Age 3+ | Playhouse with 60+ PCS Furnitures & Accessories, Bedroom Bathroom Camping Playset Toys Gift for Kid Girls",
+          "url": "https://www.amazon.com/dp/B0D9MFPR9G"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/91DgDWXg5gL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0CKQJ2V1Y",
+          "sponsored": true,
+          "title": "Style Shine Foldable 1-Story Dollhouse, Doll House Playset for Kid Age 3-10 | Playhouse Include 60+ PCS Furnitures & Accessories, Bedroom Bathroom Slide & Swing Playset Gift Toys for Kid Girls",
+          "url": "https://www.amazon.com/dp/B0CKQJ2V1Y"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81UGhvn1YVL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FH3YCMTR",
+          "sponsored": true,
+          "title": "Barbie Makeup Set with Lip Gloss & Nail Polish, 11-Piece, Ages 3+",
+          "url": "https://www.amazon.com/dp/B0FH3YCMTR"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/51oQXh7Cf7S._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B081F5RNZY",
+          "sponsored": true,
+          "title": "Lottie Swan Lake Ballet Doll with Dance Outfit",
+          "url": "https://www.amazon.com/dp/B081F5RNZY"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81TXC+PX-jL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DDHDVQ5D",
+          "sponsored": true,
+          "title": "76 Pcs Doll Car Playset Clothes and Accessories with 11.5 Inch Doll | Includes pink convertible car, 5 outfits, shoes, bags, hangers and accessories for doll dress-up toys for girls kids gifts",
+          "url": "https://www.amazon.com/dp/B0DDHDVQ5D"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/713kd+8B8AL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B09BF6M8GN",
+          "sponsored": true,
+          "title": "Honey Joy 3-Level Wooden Dollhouse with 8 Pcs Furniture, Pretend Play Kids Doll's House, Princess Mini Toy Playset, Gift for Little Girls (Pink, 2.5FT)",
+          "url": "https://www.amazon.com/dp/B09BF6M8GN"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71+CciGfikL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0CFPMX4LP",
+          "sponsored": true,
+          "title": "INFANS Wooden Grocery Store Marketplace Toy, Market Stand Shop Pretend Play Set with Universal Wheel Food Scale Cash Register Beverage Rack 30 Accessories Gift for Ages 3+",
+          "url": "https://www.amazon.com/dp/B0CFPMX4LP"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71md17HeqgL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GRC8KBCK",
+          "sponsored": true,
+          "title": "Disney Store Official Princess Ballet Doll - 11 Inch Jasmine Ballerina Doll - Includes Brush with Molded Details, 2 Tutu Outfits, Accessories and Dove Figure - Disney Princess Toys for Girls",
+          "url": "https://www.amazon.com/dp/B0GRC8KBCK"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71q4u8Y4PmL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B09LMBLYF1",
+          "sponsored": true,
+          "title": "Chrismas Stocking Stuffers Gifts for Kids Teen Boys Girls Transformable Fidget Spin...",
+          "url": "https://www.amazon.com/dp/B09LMBLYF1"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71uvw0OdnPL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0BV6YZLR1",
+          "sponsored": true,
+          "title": "OLAKIDS Toddler Recycling Truck with Garbage Accessories Toy Set | Interactive Ride on Car with Music, Horn, Warning Lights, Cup Holder, 6V Electric Vehicle for Boys Girls Ages 3-8 Years",
+          "url": "https://www.amazon.com/dp/B0BV6YZLR1"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/81QHjlMhUKL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0G7LGDM7G",
+          "sponsored": true,
+          "title": "Playmobil | Monster High | Monster High Classroom | Classroom Playset with Mr. Mummy, Spectra Vondergeist, Blackboard & Glow‑in‑the‑Dark Spider Web | for Fans Aged 5+ | 72145",
+          "url": "https://www.amazon.com/dp/B0G7LGDM7G"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/41tShbBoVTL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0CZ957D3J",
+          "sponsored": true,
+          "title": "MYREBABY 12\" Micro Preemie Full Body Silicone Baby Doll Girl Alisa Lifelike Reborn Doll Surprice Children Anti-Stress",
+          "url": "https://www.amazon.com/dp/B0CZ957D3J"
+        },
+        {
+          "group": "Related products with free delivery on eligible orders",
+          "image_url": "https://m.media-amazon.com/images/I/81R8XSOrh3L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FH26N34B",
+          "sponsored": true,
+          "title": "Barbie Hair Accessories Set with Hair Clips, Hair Ties & Scrunchies",
+          "url": "https://www.amazon.com/dp/B0FH26N34B"
+        },
+        {
+          "group": "Related products with free delivery on eligible orders",
+          "image_url": "https://m.media-amazon.com/images/I/81CHi8oGtwL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0HCBFLP9P",
+          "sponsored": true,
+          "title": "RC Doll Car for Girls Ages 3-10, RC Car with Fashion Doll & 20 Accessories | Drive ...",
+          "url": "https://www.amazon.com/dp/B0HCBFLP9P"
+        }
+      ],
+      "part_number": "GTN89",
+      "ingredients": null,
+      "from_the_manufacturer": {
+        "images": [
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/c71d5abe-dfa7-40d7-98f8-2a00c048f49b.__CR0,0,3880,1200_PT0_SX970_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/0e5efc00-f563-41f6-b779-e99bffa61087.__CR0,0,2000,2000_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/231d74e7-47ed-4f5e-b799-8a9b60ae3b84.__CR0,0,2000,2000_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/358138b5-5a3f-42e3-82d5-7caf4b095394.__CR0,0,2000,2000_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/64b2a43b-e846-40d7-bf73-eaa20aec67ab.__CR0,0,2000,2000_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/3c5be728-7063-4f59-98c7-410ee84b78e8.__CR0,0,2000,2000_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/e26aa476-ea82-40cf-965b-802a96123fc0.__CR0,0,2000,2000_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/070b378a-9fc6-44c2-8085-e3551e22451a.__CR0,0,2000,2000_PT0_SX300_V1___.jpg"
+        ],
+        "text": "Dolls & Fashions Barbie dolls, clothes and accessories inspire endless storytelling and styling, encouraging kids to have fun with fashion while imagining everything they can become. Friends, Family & Pets Everyone’s invited to join Barbie doll’s circle of family, friends and pets with dolls and playsets that celebrate their unique personalities and strong bonds. Playsets & Vehicles Design a world for Barbie doll with playsets that include houses, cars, pools, furniture, accessories and so much more to let imaginations explore! Barbie Reveal Barbie Reveal dolls deliver unboxing experiences that delight with features like color-change, plush costumes, scents and other fun transformations. Which doll will you reveal? Careers Inspire young minds to dream big with Barbie Careers dolls and more than 250 professions that capture imaginations and the promise of possibility! Barbie Signature Celebrate moments in time, fashion and popular culture with Barbie collector dolls featuring premium fashions and signature looks, like Holiday Barbie, Día de Muertos dolls, Inspiring Women and more! Be Anything with Barbie With so many possibilities for play, Barbie inspires kids to do anything and be anything!"
+      },
+      "from_the_brand": null,
+      "documents": [],
+      "warranty_and_support": [
+        {
+          "name": "Warranty & Support",
+          "value": "Amazon.com Return Policy : Amazon.com Voluntary 30-Day Return Guarantee: You can return many items you have purchased within 30 days following delivery of the item to you. Our Voluntary 30-Day Return Guarantee does not affect your legal right of withdrawal in any way. You can find out more about the exceptions and conditions here ."
+        },
+        {
+          "name": "Manufacturer Warranty Description",
+          "value": "No Warranty"
+        }
+      ],
+      "sustainability_features": [],
+      "protection_plans": [],
+      "other_sellers": [],
+      "newer_model": null,
+      "sponsored_products": [
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71Ws+B9QCNL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0G43WYPSV",
+          "sponsored": true,
+          "title": "Barbie Style Fashion Dolls Set, Beach Inspired Looks | Includes Beach Style Accessories, 65th Anniversary Ken Doll (Amazon Exclusive)",
+          "url": "https://www.amazon.com/dp/B0G43WYPSV"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81mwXe6ekvL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B09PNJFBDN",
+          "sponsored": true,
+          "title": "Doll Clothes and Accessories for 5.3 inch Dolls, Clothes Dress Pajamas Random in 6, Mini Supplies, Bunk Bed, Girls Granddaughter Gifts",
+          "url": "https://www.amazon.com/dp/B09PNJFBDN"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/91CEYCtfIgL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0D9MFPR9G",
+          "sponsored": true,
+          "title": "Style Shine 1-Story Dollhouse, Foldable Doll House Playset for Kid Age 3+ | Playhouse with 60+ PCS Furnitures & Accessories, Bedroom Bathroom Camping Playset Toys Gift for Kid Girls",
+          "url": "https://www.amazon.com/dp/B0D9MFPR9G"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/91DgDWXg5gL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0CKQJ2V1Y",
+          "sponsored": true,
+          "title": "Style Shine Foldable 1-Story Dollhouse, Doll House Playset for Kid Age 3-10 | Playhouse Include 60+ PCS Furnitures & Accessories, Bedroom Bathroom Slide & Swing Playset Gift Toys for Kid Girls",
+          "url": "https://www.amazon.com/dp/B0CKQJ2V1Y"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81UGhvn1YVL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FH3YCMTR",
+          "sponsored": true,
+          "title": "Barbie Makeup Set with Lip Gloss & Nail Polish, 11-Piece, Ages 3+",
+          "url": "https://www.amazon.com/dp/B0FH3YCMTR"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/51oQXh7Cf7S._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B081F5RNZY",
+          "sponsored": true,
+          "title": "Lottie Swan Lake Ballet Doll with Dance Outfit",
+          "url": "https://www.amazon.com/dp/B081F5RNZY"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81TXC+PX-jL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DDHDVQ5D",
+          "sponsored": true,
+          "title": "76 Pcs Doll Car Playset Clothes and Accessories with 11.5 Inch Doll | Includes pink convertible car, 5 outfits, shoes, bags, hangers and accessories for doll dress-up toys for girls kids gifts",
+          "url": "https://www.amazon.com/dp/B0DDHDVQ5D"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/713kd+8B8AL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B09BF6M8GN",
+          "sponsored": true,
+          "title": "Honey Joy 3-Level Wooden Dollhouse with 8 Pcs Furniture, Pretend Play Kids Doll's House, Princess Mini Toy Playset, Gift for Little Girls (Pink, 2.5FT)",
+          "url": "https://www.amazon.com/dp/B09BF6M8GN"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71+CciGfikL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0CFPMX4LP",
+          "sponsored": true,
+          "title": "INFANS Wooden Grocery Store Marketplace Toy, Market Stand Shop Pretend Play Set with Universal Wheel Food Scale Cash Register Beverage Rack 30 Accessories Gift for Ages 3+",
+          "url": "https://www.amazon.com/dp/B0CFPMX4LP"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71md17HeqgL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GRC8KBCK",
+          "sponsored": true,
+          "title": "Disney Store Official Princess Ballet Doll - 11 Inch Jasmine Ballerina Doll - Includes Brush with Molded Details, 2 Tutu Outfits, Accessories and Dove Figure - Disney Princess Toys for Girls",
+          "url": "https://www.amazon.com/dp/B0GRC8KBCK"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71q4u8Y4PmL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B09LMBLYF1",
+          "sponsored": true,
+          "title": "Chrismas Stocking Stuffers Gifts for Kids Teen Boys Girls Transformable Fidget Spin...",
+          "url": "https://www.amazon.com/dp/B09LMBLYF1"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71uvw0OdnPL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0BV6YZLR1",
+          "sponsored": true,
+          "title": "OLAKIDS Toddler Recycling Truck with Garbage Accessories Toy Set | Interactive Ride on Car with Music, Horn, Warning Lights, Cup Holder, 6V Electric Vehicle for Boys Girls Ages 3-8 Years",
+          "url": "https://www.amazon.com/dp/B0BV6YZLR1"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/81QHjlMhUKL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0G7LGDM7G",
+          "sponsored": true,
+          "title": "Playmobil | Monster High | Monster High Classroom | Classroom Playset with Mr. Mummy, Spectra Vondergeist, Blackboard & Glow‑in‑the‑Dark Spider Web | for Fans Aged 5+ | 72145",
+          "url": "https://www.amazon.com/dp/B0G7LGDM7G"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/41tShbBoVTL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0CZ957D3J",
+          "sponsored": true,
+          "title": "MYREBABY 12\" Micro Preemie Full Body Silicone Baby Doll Girl Alisa Lifelike Reborn Doll Surprice Children Anti-Stress",
+          "url": "https://www.amazon.com/dp/B0CZ957D3J"
+        },
+        {
+          "group": "Related products with free delivery on eligible orders",
+          "image_url": "https://m.media-amazon.com/images/I/81R8XSOrh3L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FH26N34B",
+          "sponsored": true,
+          "title": "Barbie Hair Accessories Set with Hair Clips, Hair Ties & Scrunchies",
+          "url": "https://www.amazon.com/dp/B0FH26N34B"
+        },
+        {
+          "group": "Related products with free delivery on eligible orders",
+          "image_url": "https://m.media-amazon.com/images/I/81CHi8oGtwL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0HCBFLP9P",
+          "sponsored": true,
+          "title": "RC Doll Car for Girls Ages 3-10, RC Car with Fashion Doll & 20 Accessories | Drive ...",
+          "url": "https://www.amazon.com/dp/B0HCBFLP9P"
+        }
+      ],
+      "delivery_location": {
+        "city": "Scottsdale",
+        "postal_code": "85260",
+        "text": "Scottsdale 85260"
+      },
+      "top_reviews": []
+    }
+  },
+  "meta": {
+    "as_of": "2026-12-02T13:41:11.636Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 10046
+  }
+}

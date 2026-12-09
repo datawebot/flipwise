@@ -1,0 +1,692 @@
+{
+  "request_id": "e92ec79c-4d25-4b24-bb55-eed50d3dc8e4",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvRm9vZC1Hcm91cHMtUGxheS1Gb29kLVNldC8zMzM1OTc1Ng",
+    "title": "Melissa & Doug Food Groups - 21 Wooden Pieces and 4 Crates, Multi",
+    "url": "https://www.walmart.com/ip/Food-Groups-Play-Food-Set/33359756",
+    "shop": "walmart.com",
+    "price": {
+      "amount": 12.51,
+      "currency": "USD",
+      "text": "$12.51"
+    },
+    "original_price": {
+      "amount": 30.99,
+      "currency": "USD",
+      "text": "$30.99"
+    },
+    "rating": 4.8,
+    "review_count": 757,
+    "image_url": "https://i5.walmartimages.com/seo/Melissa-Doug-Food-Groups-21-Wooden-Pieces-and-4-Crates-Multi_100492ce-cfe0-4eb6-8bff-2e06a4cde2b2.5eef7a415f48938a43fbd7981bd5c94d.jpeg",
+    "availability": "in_stock",
+    "sponsored": null,
+    "details": {
+      "brand": "Melissa & Doug",
+      "category_path": [
+        "Toys",
+        "Shop Toys by Brand",
+        "Melissa & Doug Toys",
+        "All Melissa and Doug Toys"
+      ],
+      "description": "Feed the imagination with the Melissa & Doug Food Groups Wooden Play Food set! This 21-piece-set of toy food features realistic, pretend play food toys from five food groups, including watermelon, milk, cheese, fish, eggs, bread, and steak, for an engaging way to learn practical lessons using pretend play food sets for kids kitchen playset. Store your toy food in 4 toy storage crates, & group into dairy, produce, grains, meat & fish, to practice sorting and color recognition. When buying toys for boys, or girl toys, these toys for toddlers are preschool classroom must haves, when learning about a balanced diet. For more thrilling role play, combine this with the Melissa and Doug ice cream set, a toy vending machine & a kids kitchen playset to create the ultimate pretend play world! For 35+ years, Melissa and Doug has crafted imaginative preschool toys and durable wooden toys built to nurture childhood wonder, with everything from a life-sized grocery store playset to a play kitchen playset and play food to serve plush toys & puppets, to costumes, arts & crafts, and road trip activities for kids. It’s the kind of kid-powered play that builds independence and confidence!",
+      "feature_bullets": [
+        "Sturdy wooden food set by Melissa & Doug featuring items from the five food groups for healthy pretend play",
+        "Includes watermelon, milk, cheese, cereal, fish, eggs, and more",
+        "Stores neatly in four wooden crates",
+        "Fun and educational whether as a stand-alone or as part of a play kitchen",
+        "Makes a great gift for preschoolers, ages 2 to 5, for hands-on, screen-free play"
+      ],
+      "price_min": null,
+      "price_max": null,
+      "discount_label": "SAVE $18.48",
+      "stock": null,
+      "sold_count": null,
+      "sold_count_basis": null,
+      "identifiers": [
+        {
+          "type": "walmart_item_id",
+          "value": "33359756"
+        },
+        {
+          "type": "gtin",
+          "value": "000772002714"
+        },
+        {
+          "type": "mpn",
+          "value": "51954"
+        }
+      ],
+      "specs_raw": [
+        {
+          "name": "Play food type",
+          "value": "Protein;Dairy;Fruit;Grain"
+        },
+        {
+          "name": "Minimum recommended age",
+          "value": "2 years"
+        },
+        {
+          "name": "Material",
+          "value": "Wood"
+        },
+        {
+          "name": "Items included",
+          "value": "21 wooden play food pieces, 4 wooden crates"
+        },
+        {
+          "name": "Brand",
+          "value": "Melissa & Doug"
+        },
+        {
+          "name": "Accessories",
+          "value": "21 wooden play food pieces, 4 wooden crates"
+        },
+        {
+          "name": "Piece count",
+          "value": "21"
+        },
+        {
+          "name": "Age range",
+          "value": "2 - 5 Years"
+        },
+        {
+          "name": "Maximum recommended age",
+          "value": "5 years"
+        },
+        {
+          "name": "Age group",
+          "value": "Child, Toddler"
+        },
+        {
+          "name": "Color",
+          "value": "Red"
+        },
+        {
+          "name": "Occasion",
+          "value": "All Occasion, Birthday"
+        },
+        {
+          "name": "Manufacturer",
+          "value": "Melissa & Doug"
+        },
+        {
+          "name": "Product line",
+          "value": "Melissa & Doug"
+        },
+        {
+          "name": "Color category",
+          "value": "Multicolor"
+        },
+        {
+          "name": "Count per pack",
+          "value": "0"
+        },
+        {
+          "name": "Has written warranty",
+          "value": "No"
+        },
+        {
+          "name": "Global brand license",
+          "value": "Melissa & Doug"
+        },
+        {
+          "name": "Educational level",
+          "value": "Preschool"
+        }
+      ],
+      "images": [
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/seo/Melissa-Doug-Food-Groups-21-Wooden-Pieces-and-4-Crates-Multi_100492ce-cfe0-4eb6-8bff-2e06a4cde2b2.5eef7a415f48938a43fbd7981bd5c94d.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/57b94af1-de9b-4f1f-88eb-699fb2d89616.1d2319714961b09d79705dcbe4e8f065.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/7f0034ac-14f0-4f59-ae3d-992beadc8f36.66287b33d4db865596cf746e06f6b490.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/c3b8c13f-56e5-4d29-a59b-7221f12401fb.e65feb9a67cef7bfb0f6c31a42f73445.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/ba69a3e3-7c7b-4bab-a1ea-f3d491c7fba6.7cc9bf6f92a92e963cef00a2d64fd562.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/92a8ce2c-c3d4-4048-b162-7de04a4cd665.ebada6f18c5cfd71a44c9e34c0c7610a.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/e8072792-15e0-46d6-9c4d-7a0a7780b692.4c399b3bc6ff21b52fee10d751f2761a.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/6ac52a66-9c8b-4c7a-aae6-d81c0daca407.9381ff3b5ae65d0b7a6f598180981a8c.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/38f3d3ce-75f2-4cee-896e-db72fafb0b31.9fe12f1f9b7a5cb0bcdc2f8b1fdb9f0a.jpeg"
+        }
+      ],
+      "image_count": 9,
+      "option_names": [],
+      "variant_count": 0,
+      "variants": [],
+      "seller": {
+        "id": "F55CDC31AB754BB68FE0B39041159D63",
+        "name": "Walmart.com",
+        "rating": null,
+        "review_count": null,
+        "type": "official",
+        "url": "https://www.walmart.com"
+      },
+      "rating_scale": 5,
+      "warnings": [],
+      "condition": "new",
+      "dimensions": null,
+      "weight": null,
+      "model_number": "51954",
+      "manufacturer": "Melissa & Doug",
+      "best_seller_badge": null,
+      "deal_badge": null,
+      "unit_price": null,
+      "shipping_price": null,
+      "delivery": [
+        {
+          "condition": "Order by 2026-12-02T19:00:00.000Z",
+          "date": "2026-12-02T22:59:00.000Z",
+          "price": null,
+          "text": "Shipping, arrives by today to Sacramento, 95829"
+        }
+      ],
+      "return_policy": "Free 90-day returns",
+      "offers_count": 1,
+      "offers_min_price": 12.51,
+      "rating_distribution": {
+        "1": 2,
+        "2": 1,
+        "3": 2,
+        "4": 5,
+        "5": 90
+      },
+      "review_summary": "Customers highly praise the product's exceptional quality, durability, and craftsmanship, appreciating its wooden construction and unique approach to promoting healthy eating. The play kitchen and food set are particularly commended for their perfect size, ease of use, and ability to foster imaginative play. While some customers experienced issues with the paint and crate size, overall, the product is considered high-quality, safe, and long-lasting, exceeding expectations and standards.",
+      "important_information": [
+        {
+          "name": "State Chemical Disclosure",
+          "value": "None"
+        },
+        {
+          "name": "Warranty",
+          "value": "Y"
+        }
+      ],
+      "videos": [
+        {
+          "duration_seconds": null,
+          "thumbnail": "https://images.salsify.com/video/upload/s--MHShvJh2--/vc_auto/c_limit,h_1024,w_1280/04aa34a4bf7d4e67eb79c3325b7e03933452260e.jpg",
+          "title": null,
+          "url": "https://images.salsify.com/video/upload/q_auto:eco,h_480,c_limit/04aa34a4bf7d4e67eb79c3325b7e03933452260e.mp4"
+        }
+      ],
+      "canonical_url": "https://www.walmart.com/ip/33359756",
+      "badges": [
+        "100+ bought since yesterday",
+        "Overall pick"
+      ],
+      "promotions": [
+        "See how to earn a $35 welcome bonus with the OnePay credit card."
+      ],
+      "pickup": {
+        "available": false,
+        "date": null,
+        "store": {
+          "city": "Sacramento",
+          "id": "3081",
+          "name": "Sacramento Supercenter",
+          "postal_code": "95829",
+          "state": "CA"
+        },
+        "text": "Pickup, not available"
+      },
+      "store": {
+        "city": "Sacramento",
+        "id": "3081",
+        "name": "Sacramento Supercenter",
+        "postal_code": "95829",
+        "state": "CA"
+      },
+      "recommended_percentage": 77,
+      "reviews_with_text_count": 287,
+      "review_topics": [
+        {
+          "mentions": 13,
+          "name": "Quality",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": "Made with heavy-duty materials that are hard to damage."
+        },
+        {
+          "mentions": 50,
+          "name": "Pretend Play",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 17,
+          "name": "Play Kitchen Compatibility",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": "The wooden pieces fit and complement toy cooking sets."
+        },
+        {
+          "mentions": 4,
+          "name": "Durability",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 3,
+          "name": "Wooden Construction",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": "It uses durable, long-lasting materials."
+        },
+        {
+          "mentions": 5,
+          "name": "Size",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": "Ideal for small hands and pretend play."
+        },
+        {
+          "mentions": 5,
+          "name": "Value For Money",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": "The product combines a solid build with competitive pricing."
+        },
+        {
+          "mentions": 5,
+          "name": "For Toddlers",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 2,
+          "name": "Paint Durability",
+          "rating": 5,
+          "sentiment": "neutral",
+          "summary": null
+        },
+        {
+          "mentions": 5,
+          "name": "Giftability",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": "It suits holiday and birthday occasions."
+        },
+        {
+          "mentions": 2,
+          "name": "Variety",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 3,
+          "name": "Realistic Appearance",
+          "rating": 3.3,
+          "sentiment": "positive",
+          "summary": null
+        },
+        {
+          "mentions": 6,
+          "name": "Ease Of Assembly",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 2,
+          "name": "Plastic Quality",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 3,
+          "name": "Storage",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 4,
+          "name": "Color",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 3,
+          "name": "Box",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 1,
+          "name": "Imaginative Play",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 2,
+          "name": "Ease Of Storage",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": null,
+          "name": "Fruit variety",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": null
+        }
+      ],
+      "top_reviews": [
+        {
+          "date": "2026-11-24",
+          "helpful_count": 0,
+          "id": "451389708",
+          "rating": 5,
+          "text": "These are a huge hit with my kiddo. They love to sort them by color and food group, plus having them made of wood means NO MORE SHATTERED PIECES! ☺️",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-22",
+          "helpful_count": 0,
+          "id": "451042515",
+          "rating": 5,
+          "text": "These wooden food sets are absolutely adorable! The quality is excellent, and the pieces are so cute and well-made. I love the little wooden crates and the variety of foods included. Such a fun toy for little ones! Highly recommend!",
+          "title": "Adorable and Great Quality!",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-05",
+          "helpful_count": 0,
+          "id": "448073806",
+          "rating": 5,
+          "text": "Great toy food for little ones.",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-04",
+          "helpful_count": 0,
+          "id": "447210330",
+          "rating": 5,
+          "text": "Excellent quality wooden set! Love the little crates they come in too!",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-02",
+          "helpful_count": 0,
+          "id": "446873051",
+          "rating": 5,
+          "text": "Best brand for wooden toys! This is a birthday gift and they are adorable",
+          "title": "Best toys!",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-10-20",
+          "helpful_count": 0,
+          "id": "444894526",
+          "rating": 5,
+          "text": "Great quality",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-06-15",
+          "helpful_count": 0,
+          "id": "428739528",
+          "rating": 5,
+          "text": "Great selection. Daughter loves!",
+          "title": "Love",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-06-10",
+          "helpful_count": 8,
+          "id": "277104450",
+          "rating": 5,
+          "text": "Great toys!!!  My daycare children play with these everyday and love them.  Very sturdy and last forever as well.",
+          "title": "Play Wooden Food Groups",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-05-31",
+          "helpful_count": 0,
+          "id": "427209476",
+          "rating": 5,
+          "text": "Wonderful for any play kitchen",
+          "title": "Montessori Kitchen Items",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-10-27",
+          "helpful_count": 0,
+          "id": "445993107",
+          "rating": 4,
+          "text": "Grandson really loved them ! Smaller than I expected but made of quality wood",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        }
+      ],
+      "top_positive_review": {
+        "date": "2026-06-10",
+        "helpful_count": 8,
+        "id": "277104450",
+        "rating": 5,
+        "text": "Great toys!!!  My daycare children play with these everyday and love them.  Very sturdy and last forever as well.",
+        "title": "Play Wooden Food Groups",
+        "unhelpful_count": 0,
+        "verified_purchase": true
+      },
+      "top_negative_review": {
+        "date": "2017-11-29",
+        "helpful_count": 3,
+        "id": "227389766",
+        "rating": 1,
+        "text": "Most of not all the toys I've purchased are melissa and doug, me and my wife buy them for our son and even for family members and my friends kids as gifts. That's why it was so disappointing when I noticed the paint coming off of these toys they lasted about 2 months, and my son doesn't even use them daily. Definately going to have to get rid of this toy and all other melissa and doug wooden toy products, I cant risk the safety of my son.",
+        "title": "Paint chips off",
+        "unhelpful_count": 1,
+        "verified_purchase": false
+      },
+      "colors": [
+        "Red"
+      ],
+      "infographics": [
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/dfw/84bce68-d9eb/k2-_f569ba9e-29fc-4bc7-ba09-b127772990d4.v1.webp"
+        }
+      ],
+      "view_360_images": [],
+      "related_pages": [
+        {
+          "group": "breadcrumb",
+          "name": "Toys",
+          "url": "https://www.walmart.com/cp/toys/4171"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Shop Toys by Brand",
+          "url": "https://www.walmart.com/cp/shop-toys-by-brand/3438149"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Melissa & Doug Toys",
+          "url": "https://www.walmart.com/brand/melissadoug/10000770"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "All Melissa and Doug Toys",
+          "url": "https://www.walmart.com/browse/toys/all-melissa-and-doug-toys/4171_3438149_2535884_7085571"
+        },
+        {
+          "group": "related",
+          "name": "Melissa Doug Star Diner Restaurant Play Set",
+          "url": "https://www.walmart.com/c/kp/melissa-doug-star-diner-restaurant-play-set"
+        },
+        {
+          "group": "related",
+          "name": "Melissa And Doug Wooden Tray",
+          "url": "https://www.walmart.com/c/kp/melissa-and-doug-wooden-tray"
+        },
+        {
+          "group": "related",
+          "name": "Melissa And Doug Scoop And Serve",
+          "url": "https://www.walmart.com/c/kp/melissa-and-doug-scoop-and-serve"
+        },
+        {
+          "group": "related",
+          "name": "Melissa & Doug Family",
+          "url": "https://www.walmart.com/c/kp/melissa-&-doug-family"
+        },
+        {
+          "group": "related",
+          "name": "Melissa And Doug Diner Restaurant",
+          "url": "https://www.walmart.com/c/kp/melissa-and-doug-diner-restaurant"
+        },
+        {
+          "group": "related",
+          "name": "Melissa And Doug Sandwich Set",
+          "url": "https://www.walmart.com/c/kp/melissa-and-doug-sandwich-set"
+        },
+        {
+          "group": "related",
+          "name": "Melissa & Doug Pretend Play",
+          "url": "https://www.walmart.com/browse/toys/melissa-doug-pretend-play/4171_3438149_2535884_7960374"
+        },
+        {
+          "group": "related",
+          "name": "All Melissa and Doug Toys",
+          "url": "https://www.walmart.com/browse/toys/all-melissa-doug-toys/4171_3438149_2535884_7085571"
+        },
+        {
+          "group": "related",
+          "name": "Melissa & Doug Educational Toys",
+          "url": "https://www.walmart.com/browse/toys/melissa-doug-educational-toys/4171_3438149_2535884_5885514"
+        },
+        {
+          "group": "related",
+          "name": "Melissa & Doug Play Food Sets",
+          "url": "https://www.walmart.com/browse/toys/melissa-doug-play-food-sets/4171_3438149_2535884_7845425"
+        },
+        {
+          "group": "related",
+          "name": "Melissa & Doug Outdoor Toys",
+          "url": "https://www.walmart.com/browse/toys/melissa-doug-outdoor-toys/4171_3438149_2535884_5017321"
+        },
+        {
+          "group": "related",
+          "name": "Melissa & Doug Kids Crafts",
+          "url": "https://www.walmart.com/browse/toys/melissa-doug-kids-crafts/4171_3438149_2535884_5687434"
+        },
+        {
+          "group": "search",
+          "name": "melissa and doug",
+          "url": "https://www.walmart.com/search?q=melissa+and+doug"
+        },
+        {
+          "group": "search",
+          "name": "melissa and doug food",
+          "url": "https://www.walmart.com/search?q=melissa+and+doug+food"
+        },
+        {
+          "group": "search",
+          "name": "melissa and doug toys",
+          "url": "https://www.walmart.com/search?q=melissa+and+doug+toys"
+        },
+        {
+          "group": "search",
+          "name": "wooden toys",
+          "url": "https://www.walmart.com/search?q=wooden+toys"
+        },
+        {
+          "group": "search",
+          "name": "food toys",
+          "url": "https://www.walmart.com/search?q=food+toys"
+        },
+        {
+          "group": "search",
+          "name": "toy food and dishes",
+          "url": "https://www.walmart.com/search?q=toy+food+and+dishes"
+        },
+        {
+          "group": "search",
+          "name": "wooden supermarket food",
+          "url": "https://www.walmart.com/search?q=wooden+supermarket+food"
+        },
+        {
+          "group": "search",
+          "name": "rollback melissa and doug",
+          "url": "https://www.walmart.com/search?q=rollback+melissa+and+doug"
+        },
+        {
+          "group": "search",
+          "name": "kids fake kitchen set melissa and doug",
+          "url": "https://www.walmart.com/search?q=kids+fake+kitchen+set+melissa+and+doug"
+        }
+      ],
+      "page_summary": [
+        {
+          "name": "Includes Storage Crates",
+          "value": "Four wooden crates make it easy to organize and tidy up after playtime."
+        },
+        {
+          "name": "Sturdy Wooden Pieces",
+          "value": "Durable wood construction ensures the play food lasts through years of daily play."
+        },
+        {
+          "name": "Teaches Healthy Eating",
+          "value": "Realistic items from five food groups help kids learn about balanced diets while playing."
+        },
+        {
+          "name": "Screen-Free Playtime",
+          "value": "Hands-on toys keep preschoolers engaged without screens or tablets."
+        }
+      ]
+    }
+  },
+  "meta": {
+    "as_of": "2026-12-02T13:28:48.219Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 10090
+  }
+}

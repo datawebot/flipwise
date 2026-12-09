@@ -1,0 +1,543 @@
+{
+  "request_id": "6a2c4a4e-ea27-4d8a-b13b-31dd22755cc1",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvTmVyZi1NaW5lY3JhZnQtRmlyZWJyYW5kLVN0b3JtbGFuZGVyLUZvYW0tRWRnZXMtOC1OZXJmLUVsaXRlLURhcnRzLTgvMTkzOTU0NjU4Njk",
+    "title": "Nerf Minecraft Firebrand & Stormlander, Foam Edges, 8 Nerf Elite Darts, Holiday Action Gift for Kids Ages 8+",
+    "url": "https://www.walmart.com/ip/Nerf-Minecraft-Firebrand-Stormlander-Foam-Edges-8-Nerf-Elite-Darts-8/19395465869",
+    "shop": "walmart.com",
+    "price": {
+      "amount": 20,
+      "currency": "USD",
+      "text": "$20.00"
+    },
+    "original_price": {
+      "amount": 45.98,
+      "currency": "USD",
+      "text": "$45.98"
+    },
+    "rating": 4.8,
+    "review_count": 157,
+    "image_url": "https://i5.walmartimages.com/seo/Nerf-Minecraft-Firebrand-Stormlander-Foam-Edges-8-Nerf-Elite-Darts-8_dd38f240-e88c-427a-ad9d-0d91d11ed5a5.945574b295afa0e9518c5fc5a8dbc4fb.jpeg",
+    "availability": "in_stock",
+    "sponsored": null,
+    "details": {
+      "brand": "Nerf",
+      "category_path": [
+        "Toys",
+        "Outdoor Toys",
+        "NERF & Blaster Toys",
+        "Foam Blasters",
+        "Nerf Blasters",
+        "All Nerf Blasters"
+      ],
+      "description": "Nerf and Minecraft partner to create awesome blasters for your Nerf battles! The Nerf Minecraft Firebrand and Stormlander toys take their inspiration from the axes and hammers in Minecraft. Play with them as an axe and hammer or as dart blasters for 2-in-1 fun. Kids can imagine themselves in imaginative adventures or launching into Nerf battles with these 2 eye-catching dart blasters. Both have soft foam edges and 3-dart capacity. They’re easy to use as dart blasters: Load the darts, pull back the priming handle, and press the button to blast a dart. Includes 8 Official Nerf Elite foam darts that are perfect for outdoor and indoor games. They’re fun, active for backyard play and make a great costume accessory. Eyewear recommended (not included). Copyright 2026 Mojang AB. TM Microsoft Corporation. NERF and HASBRO and all related trademarks and logos are trademarks of Hasbro, Inc. Includes: toy axe, toy hammer, and 8 darts. Ages 8 and up TO AVOID EYE INJURY: WARNING: Do not aim at eyes or face. Use of eyewear recommended for players and people within range. Use only official Nerf darts. Other darts may not meet safety standards. Do not modify darts or blasters. WARNING: CHOKING HAZARD - Small parts may be generated. Not for children under 3 years.",
+      "feature_bullets": [
+        "HOLIDAY ROLEPLAY GIFT: Kids can create imaginative adventures and active play during winter break, playdates, and family gatherings",
+        "2 IN 1 PLAY: Two ways to play for double the fun! They’re mining tools to spark imaginative roleplay adventures, and they’re dart blasters to launch into exciting Nerf games",
+        "3-DART ACTION: They each have a 3-dart capacity, so kids can blast 3 darts in a row",
+        "FOAM EDGES: The Nerf Minecraft toy axe and hammer are designed with soft foam edges",
+        "INCLUDES 8 NERF ELITE DARTS: Nerf foam darts are perfect for indoor and outdoor battles and imaginative adventures",
+        "PULL BACK PRIMING: Easy to use! Pull the handle and press the button to blast a dart",
+        "GIFTS FOR MINECRAFT FANS: Nerf Minecraft blasters are perfect for Minecraft players, for a terrific add to role play games, a fun costume accessory, and a great addition to Nerf collections"
+      ],
+      "price_min": null,
+      "price_max": null,
+      "discount_label": "SAVE $25.98",
+      "stock": null,
+      "sold_count": null,
+      "sold_count_basis": null,
+      "identifiers": [
+        {
+          "type": "walmart_item_id",
+          "value": "19395465869"
+        },
+        {
+          "type": "gtin",
+          "value": "195166348933"
+        },
+        {
+          "type": "mpn",
+          "value": "G44062210"
+        }
+      ],
+      "specs_raw": [
+        {
+          "name": "Brand",
+          "value": "Nerf"
+        },
+        {
+          "name": "Play type",
+          "value": "Toy Blasters"
+        },
+        {
+          "name": "Power type",
+          "value": "Manual"
+        },
+        {
+          "name": "Number of projectiles",
+          "value": "8"
+        },
+        {
+          "name": "Color",
+          "value": "Multicolor"
+        },
+        {
+          "name": "Color category",
+          "value": "Multicolor"
+        },
+        {
+          "name": "Age range",
+          "value": "8 years & Up"
+        },
+        {
+          "name": "Rec location",
+          "value": "Indoor and Outdoor"
+        },
+        {
+          "name": "Batteries req",
+          "value": "N"
+        },
+        {
+          "name": "Piece count",
+          "value": "10"
+        },
+        {
+          "name": "Accessories",
+          "value": "Includes: toy axe, toy hammer, and 8 darts."
+        },
+        {
+          "name": "Theme",
+          "value": "MINECRAFT"
+        },
+        {
+          "name": "Material",
+          "value": "Plastic"
+        },
+        {
+          "name": "Minimum recommended age",
+          "value": "8 years"
+        },
+        {
+          "name": "Age group",
+          "value": "Child, Tween, Teen"
+        },
+        {
+          "name": "Is collectible",
+          "value": "N"
+        },
+        {
+          "name": "Manufacturer",
+          "value": "Hasbro Inc."
+        },
+        {
+          "name": "Weight",
+          "value": "2.65 lb"
+        },
+        {
+          "name": "Has written warranty",
+          "value": "No"
+        },
+        {
+          "name": "Global brand license",
+          "value": "MINECRAFT"
+        },
+        {
+          "name": "Skill level",
+          "value": "Beginner"
+        },
+        {
+          "name": "Model",
+          "value": "G44062210"
+        }
+      ],
+      "images": [
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/seo/Nerf-Minecraft-Firebrand-Stormlander-Foam-Edges-8-Nerf-Elite-Darts-8_dd38f240-e88c-427a-ad9d-0d91d11ed5a5.945574b295afa0e9518c5fc5a8dbc4fb.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/e06b57a8-1962-424b-b1f3-f47c72f2b2c4.22d4d6b42469f26e161ef0d74d1a76c4.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/2fa2987e-c7a8-43a2-8ac0-62fb65319809.00c9bc5eaa202f6943f0ef9e9a30c043.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/a35e2236-43b0-4688-8e90-de5c9873fce9.2b3616d8a9f45ca890ca04e63561151f.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/fcbb5548-426d-469f-a849-fc3d9d122cab.b0155e8fd6eef44ddf427badd3b5a25f.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/23f44eef-6023-4834-836a-39d6e3e52bcd.041e88b248f838776f139626b07b6194.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/8a53fa3e-9e08-4ce4-a717-7b5e6916b457.3279f6d149bc8f6ab8e7b033d2ead26c.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/c30f11db-264c-409c-8849-c04172f3efd0.53ee18367289a51c6991f5bc48204c7e.jpeg"
+        }
+      ],
+      "image_count": 8,
+      "option_names": [],
+      "variant_count": 0,
+      "variants": [],
+      "seller": {
+        "id": "F55CDC31AB754BB68FE0B39041159D63",
+        "name": "Walmart.com",
+        "rating": null,
+        "review_count": null,
+        "type": "official",
+        "url": "https://www.walmart.com"
+      },
+      "rating_scale": 5,
+      "warnings": [],
+      "condition": "new",
+      "dimensions": null,
+      "weight": "2.65 lb",
+      "model_number": "G44062210",
+      "manufacturer": "Hasbro Inc.",
+      "best_seller_badge": null,
+      "deal_badge": null,
+      "unit_price": null,
+      "shipping_price": null,
+      "delivery": [
+        {
+          "condition": null,
+          "date": "2026-12-03T22:59:00.000Z",
+          "price": null,
+          "text": "Shipping, arrives by tomorrow to Sacramento, 95829"
+        }
+      ],
+      "return_policy": "Free 90-day returns",
+      "offers_count": 10,
+      "offers_min_price": 20,
+      "rating_distribution": {
+        "1": 1,
+        "2": 1,
+        "3": 4,
+        "4": 7,
+        "5": 87
+      },
+      "review_summary": null,
+      "important_information": [],
+      "videos": [],
+      "canonical_url": "https://www.walmart.com/ip/19395465869",
+      "badges": [
+        "500+ bought since yesterday",
+        "New",
+        "Overall pick"
+      ],
+      "promotions": [
+        "See how to earn a $35 welcome bonus with the OnePay credit card."
+      ],
+      "pickup": {
+        "available": false,
+        "date": null,
+        "store": {
+          "city": "Sacramento",
+          "id": "3081",
+          "name": "Sacramento Supercenter",
+          "postal_code": "95829",
+          "state": "CA"
+        },
+        "text": "Pickup, not available"
+      },
+      "store": {
+        "city": "Sacramento",
+        "id": "3081",
+        "name": "Sacramento Supercenter",
+        "postal_code": "95829",
+        "state": "CA"
+      },
+      "recommended_percentage": 0,
+      "reviews_with_text_count": 33,
+      "review_topics": [
+        {
+          "mentions": 6,
+          "name": "Playtime",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 6,
+          "name": "Appearance",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 6,
+          "name": "Shooting Distance",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 5,
+          "name": "Ease Of Use",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 4,
+          "name": "For Boys",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 4,
+          "name": "Foam Material",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 3,
+          "name": "Ease Of Reloading",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 3,
+          "name": "Ease Of Assembly",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        }
+      ],
+      "top_reviews": [
+        {
+          "date": "2026-11-27",
+          "helpful_count": 0,
+          "id": "451885566",
+          "rating": 5,
+          "text": "Got this for a birthday present for a Minecraft loving little boy! Packaging is really cute! Made for a great gift!",
+          "title": "Great gift!",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-26",
+          "helpful_count": 0,
+          "id": "451715022",
+          "rating": 5,
+          "text": "He will like these for sure!!!",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-18",
+          "helpful_count": 0,
+          "id": "450342857",
+          "rating": 5,
+          "text": "delivery driver was very nice and delivered my package on time to our porch. thank you wal-mart and driver. was in excellent condition when we recieved it.",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-19",
+          "helpful_count": 0,
+          "id": "450487478",
+          "rating": 5,
+          "text": "Great set of Nerf Minecraft toys for an almost 7 year old boy.  They are well made.",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-18",
+          "helpful_count": 0,
+          "id": "450294392",
+          "rating": 5,
+          "text": "My son is going to love this. Arrived quickly.",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-18",
+          "helpful_count": 0,
+          "id": "450365725",
+          "rating": 5,
+          "text": "Great price",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-16",
+          "helpful_count": 0,
+          "id": "449900391",
+          "rating": 5,
+          "text": "Highly recommend",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-14",
+          "helpful_count": 0,
+          "id": "449567700",
+          "rating": 5,
+          "text": "bigger than expected. Its Christmas gift so we shall see",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-13",
+          "helpful_count": 0,
+          "id": "449378976",
+          "rating": 5,
+          "text": "My son is having a blast playing with these!",
+          "title": "Sons new favorite",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-16",
+          "helpful_count": 0,
+          "id": "449994193",
+          "rating": 3,
+          "text": "delivery is delayed and somewhat fragile",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        }
+      ],
+      "top_positive_review": {
+        "date": "2026-11-18",
+        "helpful_count": 0,
+        "id": "450342857",
+        "rating": 5,
+        "text": "delivery driver was very nice and delivered my package on time to our porch. thank you wal-mart and driver. was in excellent condition when we recieved it.",
+        "title": null,
+        "unhelpful_count": 0,
+        "verified_purchase": true
+      },
+      "top_negative_review": {
+        "date": "2026-11-13",
+        "helpful_count": 0,
+        "id": null,
+        "rating": 1,
+        "text": null,
+        "title": null,
+        "unhelpful_count": 0,
+        "verified_purchase": true
+      },
+      "colors": [
+        "Multicolor"
+      ],
+      "infographics": [],
+      "view_360_images": [],
+      "related_pages": [
+        {
+          "group": "breadcrumb",
+          "name": "Toys",
+          "url": "https://www.walmart.com/cp/toys/4171"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Outdoor Toys",
+          "url": "https://www.walmart.com/cp/outdoor-toys/14521"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "NERF & Blaster Toys",
+          "url": "https://www.walmart.com/shop/toy-shop/exploratory/blasters"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Foam Blasters",
+          "url": "https://www.walmart.com/browse/toys/foam-blasters/4171_14521_936979_6929634"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Nerf Blasters",
+          "url": "https://www.walmart.com/brand/nerf/10006580"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "All Nerf Blasters",
+          "url": "https://www.walmart.com/browse/toys/all-nerf-blasters/4171_14521_936979_6929634_7879959_6637019"
+        },
+        {
+          "group": "related",
+          "name": "Nerf Minecraft",
+          "url": "https://www.walmart.com/browse/toys/nerf-minecraft/4171_14521_936979_6929634_7879959_1690802"
+        },
+        {
+          "group": "related",
+          "name": "NERF Roblox",
+          "url": "https://www.walmart.com/browse/toys/nerf-roblox/4171_14521_936979_6929634_7879959_3468241"
+        },
+        {
+          "group": "related",
+          "name": "Nerf Fortnite Pump",
+          "url": "https://www.walmart.com/c/kp/nerf-fortnite-pump"
+        },
+        {
+          "group": "related",
+          "name": "Nerf Fortnite Rocket",
+          "url": "https://www.walmart.com/c/kp/nerf-fortnite-rocket"
+        },
+        {
+          "group": "related",
+          "name": "Nerf Fortnite Sr Blaster",
+          "url": "https://www.walmart.com/c/kp/nerf-fortnite-sr-blaster"
+        },
+        {
+          "group": "related",
+          "name": "Shotgun Nerf Fortnite",
+          "url": "https://www.walmart.com/c/kp/shotgun-nerf-fortnite"
+        },
+        {
+          "group": "related",
+          "name": "Fortnite Targets",
+          "url": "https://www.walmart.com/c/kp/fortnite-targets"
+        },
+        {
+          "group": "related",
+          "name": "Nerf Fortnite Microshots Llama",
+          "url": "https://www.walmart.com/c/kp/nerf-fortnite-microshots-llama"
+        },
+        {
+          "group": "related",
+          "name": "Nerf Dungeons & Dragons Blasters",
+          "url": "https://www.walmart.com/browse/toys/nerf-dungeons-dragons-blasters/4171_14521_936979_6929634_7879959_9814943"
+        },
+        {
+          "group": "related",
+          "name": "Nerf Doomlands",
+          "url": "https://www.walmart.com/browse/toys/nerf-doomlands/4171_14521_936979_6929634_7879959_9615228"
+        },
+        {
+          "group": "related",
+          "name": "Nerf Mega",
+          "url": "https://www.walmart.com/browse/toys/nerf-mega/4171_14521_936979_6929634_7879959_1992051"
+        }
+      ],
+      "page_summary": []
+    }
+  },
+  "meta": {
+    "as_of": "2026-12-02T13:34:27.019Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 10069
+  }
+}

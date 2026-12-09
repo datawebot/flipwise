@@ -1,0 +1,815 @@
+{
+  "request_id": "e0bc845f-50a6-4b80-9170-8f551ba1024c",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAwRlVMT0JF",
+    "title": "Melissa & Doug Pets Wooden Cube Puzzle With Storage Tray (16 pcs)",
+    "url": "https://www.amazon.com/dp/B000FULOBE",
+    "shop": "amazon.com",
+    "price": {
+      "amount": 12.99,
+      "currency": "USD",
+      "text": "$12.99"
+    },
+    "original_price": {
+      "amount": 17.99,
+      "currency": "USD",
+      "text": "$17.99"
+    },
+    "rating": 4.4,
+    "review_count": 1221,
+    "image_url": "https://m.media-amazon.com/images/I/81cMYmkuZcL._AC_SL1500_.jpg",
+    "availability": "in_stock",
+    "sponsored": null,
+    "details": {
+      "brand": "Melissa & Doug",
+      "category_path": [
+        "Toys & Games",
+        "Puzzles",
+        "Pegged Puzzles"
+      ],
+      "description": "Six puzzles in one! There are 16 solid wooden cubes in this unique puzzle. One part of a colorful pet is pictured on each side. Rotate the cubes on the wooden tray to complete the six different animal pals! From the Manufacturer From classic wooden toys to crafts, pretend play, and games, Melissa & Doug products provide a launch pad to ignite imagination and a sense of wonder in all children so they can discover themselves, their passions, and their purpose. Since the company’s founding more than 25 years ago, Melissa & Doug has consistently delivered innovative products that inspire open-ended thinking, encourage kids to see new possibilities, and offer Countless Ways to Play. It’s part of a bigger vision to Take Back Childhood. Because by giving children a true childhood with the space and freedom to explore their world, we give them a path to realizing their full potential!",
+      "feature_bullets": [
+        "Includes 16 cube-shaped puzzle pieces in a sturdy wooden tray.",
+        "Six different puzzles to complete, featuring six adorable pets",
+        "Border design gives visual hints to each puzzle!",
+        "Encourages hand-eye coordination and problem-solving skills.",
+        "Great value!",
+        "Note: Packaging may vary"
+      ],
+      "price_min": null,
+      "price_max": null,
+      "discount_label": "-28%",
+      "stock": null,
+      "sold_count": 400,
+      "sold_count_basis": "monthly",
+      "identifiers": [
+        {
+          "type": "asin",
+          "value": "B000FULOBE"
+        },
+        {
+          "type": "parent_asin",
+          "value": "B0H8T6L4DD"
+        },
+        {
+          "type": "mpn",
+          "value": "MND3771"
+        },
+        {
+          "type": "gtin",
+          "value": "000772037716"
+        }
+      ],
+      "specs_raw": [
+        {
+          "name": "Brand Name",
+          "value": "Melissa & Doug"
+        },
+        {
+          "name": "Age Range Description",
+          "value": "3+ years"
+        },
+        {
+          "name": "Model Number",
+          "value": "MND3771"
+        },
+        {
+          "name": "Customer Package Type",
+          "value": "Standard Packaging"
+        },
+        {
+          "name": "Unit Count",
+          "value": "1 Count"
+        },
+        {
+          "name": "Sub Brand",
+          "value": "Doug"
+        },
+        {
+          "name": "UPC",
+          "value": "000772037716"
+        },
+        {
+          "name": "Manufacturer",
+          "value": "Melissa & Doug"
+        },
+        {
+          "name": "Number of Packs",
+          "value": "6"
+        },
+        {
+          "name": "Global Trade Identification Number",
+          "value": "00000772037716"
+        },
+        {
+          "name": "Manufacturer Part Number",
+          "value": "3771"
+        },
+        {
+          "name": "Set Name",
+          "value": "Six Puzzles"
+        },
+        {
+          "name": "Manufacturer Warranty Description",
+          "value": "No"
+        },
+        {
+          "name": "Best Sellers Rank",
+          "value": "#27,762 in Toys & Games ( See Top 100 in Toys & Games ) #79 in Pegged Puzzles"
+        },
+        {
+          "name": "ASIN",
+          "value": "B000FULOBE"
+        },
+        {
+          "name": "Customer Reviews",
+          "value": "4.4 4.4 out of 5 stars (1,221) 4.4 out of 5 stars"
+        },
+        {
+          "name": "Manufacturer recommended age",
+          "value": "36 months - 3 years"
+        },
+        {
+          "name": "Material Type",
+          "value": "Wood"
+        },
+        {
+          "name": "Puzzle Type",
+          "value": "Assembly & Disassembly"
+        },
+        {
+          "name": "Educational Objective",
+          "value": "Hand-Eye Coordination, Problem Solving Skill"
+        },
+        {
+          "name": "Skill Level",
+          "value": "All"
+        },
+        {
+          "name": "Number of Players",
+          "value": "1"
+        },
+        {
+          "name": "Play Activity Location",
+          "value": "Tabletop"
+        },
+        {
+          "name": "Operation Mode",
+          "value": "Manual"
+        },
+        {
+          "name": "Power Source",
+          "value": "Manual"
+        },
+        {
+          "name": "Number of Pieces",
+          "value": "16"
+        },
+        {
+          "name": "Item Dimensions L x W",
+          "value": "8\"L x 8\"W"
+        },
+        {
+          "name": "Number of Items",
+          "value": "1"
+        },
+        {
+          "name": "Size",
+          "value": "16 pieces"
+        },
+        {
+          "name": "Item Weight",
+          "value": "1 kg"
+        },
+        {
+          "name": "Item Dimensions",
+          "value": "8 x 8 x 0.04 inches"
+        },
+        {
+          "name": "Subject Character",
+          "value": "Animal"
+        },
+        {
+          "name": "Color",
+          "value": "Multi"
+        },
+        {
+          "name": "Item Shape",
+          "value": "Rectangular"
+        }
+      ],
+      "images": [
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81cMYmkuZcL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71L0VCAcVIL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71xpkTWSO0L._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71Gr9YiBhgL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81q982O5BsL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71HMTqY9e1L._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71utC+TtD5L._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71PtD+zblTL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81tWb0R6wkL._AC_SL1500_.jpg"
+        }
+      ],
+      "image_count": 9,
+      "option_names": [
+        "Size"
+      ],
+      "variant_count": 1,
+      "variants": [
+        {
+          "available": true,
+          "discount_label": null,
+          "final_price": 12.99,
+          "id": "B000FULOBE",
+          "image_url": "https://m.media-amazon.com/images/I/81cMYmkuZcL._AC_SL1500_.jpg",
+          "name": "16 pieces",
+          "options": {
+            "Size": "16 pieces"
+          },
+          "price_before_discount": 17.99,
+          "sku": null,
+          "stock": null
+        }
+      ],
+      "seller": {
+        "id": "ATVPDKIKX0DER",
+        "name": "Amazon.com",
+        "type": "official",
+        "url": "https://www.amazon.com"
+      },
+      "rating_scale": 5,
+      "warnings": [],
+      "best_sellers_rank": [
+        {
+          "category": "Toys & Games",
+          "rank": 27762
+        },
+        {
+          "category": "Pegged Puzzles",
+          "rank": 79
+        }
+      ],
+      "condition": "new",
+      "dimensions": null,
+      "weight": "1 kg",
+      "model_number": "MND3771",
+      "manufacturer": "Melissa & Doug",
+      "date_first_available": null,
+      "ships_from": "Amazon.com",
+      "fulfilled_by_amazon": true,
+      "prime": true,
+      "amazons_choice": false,
+      "best_seller_badge": null,
+      "deal_badge": null,
+      "coupon": null,
+      "unit_price": null,
+      "subscribe_save_price": null,
+      "shipping_price": 0,
+      "delivery": [
+        {
+          "condition": "on orders shipped by Amazon over $35",
+          "date": "Wednesday, December 9",
+          "price": "FREE",
+          "text": "FREE delivery Wednesday, December 9 on orders shipped by Amazon over $35"
+        },
+        {
+          "condition": null,
+          "date": "Tomorrow, December 3",
+          "price": "FREE",
+          "text": "Or Prime members get FREE delivery Tomorrow, December 3 . Order within 10 hrs 2 mins . Join Prime"
+        }
+      ],
+      "return_policy": "FREE refund/replacement until Jan 31, 2027",
+      "offers_count": 2,
+      "offers_min_price": 12.99,
+      "max_order_quantity": 5,
+      "brand_store_url": null,
+      "rating_distribution": {
+        "1": 5,
+        "2": 4,
+        "3": 6,
+        "4": 10,
+        "5": 75
+      },
+      "review_summary": "Customers love this wooden cube puzzle, finding it entertaining for both children and adults, and appreciate its educational value as a learning tool that helps with problem-solving skills. The puzzle features six different animals that can be turned to display four different puzzles each, and customers consider it worth the price. However, the durability and craftsmanship receive mixed feedback - while some say it holds up well, others report stickers peeling off, and while some find it well put together, others describe it as poorly made. Customers disagree on the difficulty level, with some finding it challenging while others consider it too difficult for young children.",
+      "product_overview": [],
+      "whats_in_the_box": [],
+      "important_information": [
+        {
+          "name": "Safety Information",
+          "value": "No Warnings Required"
+        },
+        {
+          "name": "Directions",
+          "value": "Rotate the cubes on the wooden tray to complete the six different animal pals using the border design as visual hints."
+        }
+      ],
+      "videos": [],
+      "related_products": [
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81gue-eA51L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0D6GMLHZQ",
+          "sponsored": true,
+          "title": "MerryPony Wooden Peg Puzzle for Toddlers, 6 Pack Chunky Knob Puzzle Set — Alphabet, Numbers, Shapes, Fruits, Dinosaur, Insect, Preschool Learning Toys for 3 4 5 Year Old Boys Girls",
+          "url": "https://www.amazon.com/dp/B0D6GMLHZQ"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71b2Oo9Ra2L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GWM643YN",
+          "sponsored": true,
+          "title": "Wooden Cube Puzzle for Toddlers 1-3, 6-in-1 Animal Montessori Learning Toys | 9 Building Blocks with Tray Fine Motor Skills & Problem Solving Preschool Educational Gift for 12+ Months Boys Girls",
+          "url": "https://www.amazon.com/dp/B0GWM643YN"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81Ob5zfyOVL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DLV9ZWQH",
+          "sponsored": true,
+          "title": "Wooden Cube Puzzle for Kids, North American Animals, Montessori Ages 3+ | Bear, Moose, Cougar, Eagle & More; 6 in 1 Picture Blocks; Realistic Wildlife Images; Storage Tray & Box; Age 3 & Up.",
+          "url": "https://www.amazon.com/dp/B0DLV9ZWQH"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81peF1jcoyL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GJ8PM195",
+          "sponsored": true,
+          "title": "GRINNNIE Toddler Puzzle for 2 3 4 Years Old, 7PCS Montessori Kids Wooden Peg Puzzle Set (Dino Animal Shape Number Fruit..), Preschool Learning Puzzles Toy Gift for Boys Girls Birthday",
+          "url": "https://www.amazon.com/dp/B0GJ8PM195"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71sT6-j1UEL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0BVH6894R",
+          "sponsored": true,
+          "title": "GRINNNIE Wooden Peg Puzzle for Toddlers, 6 Pack Toddler Puzzles Set for 3 4 5 Years Old (Alphabet Number Shape Animal Dinosaur Vehicle), Preschool Education Learning Puzzle Toys for Girls and Boys",
+          "url": "https://www.amazon.com/dp/B0BVH6894R"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/61XPReP7YhL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B000PXVQI2",
+          "sponsored": true,
+          "title": "Melissa & Doug Deluxe Easel Paper Roll Replacement 3-Pack Toy | 3 Paper Rolls, 75 Feet Heavyweight Bond Paper, White, Sketching & Painting, Premium Arts & Crafts Supplies for Kids, Ages 3+",
+          "url": "https://www.amazon.com/dp/B000PXVQI2"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81MDYpKvJDL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DT3Y61WZ",
+          "sponsored": true,
+          "title": "6-Pack Wooden Puzzles for Kids Ages 3-5, 60-Piece Animals Jigsaw Set | Toddler Puzzles Ages 3-5, Preschool Puzzles with Wooden Jigsaw Boards for Fine Motor Skills, Shape Recognition and Travel",
+          "url": "https://www.amazon.com/dp/B0DT3Y61WZ"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/81Ve5FRUkIL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FP4V44KB",
+          "sponsored": true,
+          "title": "Montessori Toys Travel Toys for Toddlers Kids, Busy Board Magnetic Color and Number...",
+          "url": "https://www.amazon.com/dp/B0FP4V44KB"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/81cNdK7ipPL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GVQ26NRT",
+          "sponsored": true,
+          "title": "Ravensburger - for the Fans! 4x100 Piece Jigsaw Puzzle Bumper Pack - Colorful Fandom Celebration, Exciting Challenge or Thoughful Gift for Kids 4+",
+          "url": "https://www.amazon.com/dp/B0GVQ26NRT"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71QBmWHbCKL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B087MJS25K",
+          "sponsored": true,
+          "title": "B. toys Wooden Alphabet Puzzle, Alpha B. Tical, 26 Chunky Letters | Chunky wooden toddler puzzle with 26 letter pieces and 1 puzzle board for ABC learning, colors, shapes, and, 18+ Months",
+          "url": "https://www.amazon.com/dp/B087MJS25K"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/819yFA7QqXL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GKJSYBZD",
+          "sponsored": true,
+          "title": "National Geographic Kids Animal Matching 2 Piece Puzzle Games for Toddlers | 50 Matching Puzzle Cards, 4 Educational Games, Portable Early Learning Set, Animal Matching, Play & Learn Booklet",
+          "url": "https://www.amazon.com/dp/B0GKJSYBZD"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/81oe6YP2JTL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GM2WLPVT",
+          "sponsored": true,
+          "title": "National Geographic Kids Junior Jumbo Marble Run, 80-Piece Ball Drop Toy | Includes Storage Bin, Kid-Safe Balls & Buildable Marble Run Maze for Toddlers & Preschoolers Ages 2+",
+          "url": "https://www.amazon.com/dp/B0GM2WLPVT"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71yzpDWM9YL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FJJJDYVV",
+          "sponsored": true,
+          "title": "Learning Resources Stacking Shapes Garden | Fine Motor Skills Montessori Toys, Shape Sorting Toddler Toy, Stacking Toys for Toddlers, Color Matching Shape Sorting Se",
+          "url": "https://www.amazon.com/dp/B0FJJJDYVV"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/51WKQA758aL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0BPSSHSSV",
+          "sponsored": true,
+          "title": "Adena Montessori Blue Wooden Coin Box 2 in 1 Object Permanence Toy 6+ Mo | Includes 6 colorful wood discs and a ball, works as color shape sorter and baby toy storage, smooth burr-free linden wood",
+          "url": "https://www.amazon.com/dp/B0BPSSHSSV"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/ba0bbeba-5039-46c3-b07f-b3d3f5112507.__AC_SR166,182___.jpg",
+          "product_id": "B07PBXRJ7G",
+          "sponsored": false,
+          "title": "Melissa & Doug Let's Play House Dust! Sweep! Mop! 6 Piece Pretend Play Set",
+          "url": "https://www.amazon.com/dp/B07PBXRJ7G"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/25e4fb2a-5dbc-4b24-b756-8744f1de9704.__AC_SR166,182___.jpg",
+          "product_id": "B000FS70QE",
+          "sponsored": false,
+          "title": "Melissa & Doug Farm Animals Jumbo Knob Wooden Puzzle Wooden Peg Chunky Baby Puzzle, Preschoool Le...",
+          "url": "https://www.amazon.com/dp/B000FS70QE"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/16503328-36aa-4cc6-ad4a-f72cf2f7001a.__AC_SR166,182___.jpg",
+          "product_id": "B01B1V10KA",
+          "sponsored": false,
+          "title": "Melissa & Doug Wooden Scoop and Serve Ice Cream Counter With Play Food and Accessories (28 Pcs) P...",
+          "url": "https://www.amazon.com/dp/B01B1V10KA"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/9bca84bb-2160-4e19-bc12-a384dac322fb.__AC_SR166,182___.jpg",
+          "product_id": "B01B1UUNCW",
+          "sponsored": false,
+          "title": "Melissa & Doug Double-Sided Magnetic Tabletop Art Easel - Dry-Erase Board and Chalkboard",
+          "url": "https://www.amazon.com/dp/B01B1UUNCW"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/dafdac3c-5cb5-43ca-9da5-482ca8da8265.__AC_SR166,182___.jpg",
+          "product_id": "B01B1TIJWE",
+          "sponsored": false,
+          "title": "Melissa & Doug On the Go Water Wow! Reusable Water-Reveal Activity Pad - Safari - FSC Certified",
+          "url": "https://www.amazon.com/dp/B01B1TIJWE"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/114b053f-0a2e-405d-a97a-7abe5360ba15.__AC_SR166,182___.jpg",
+          "product_id": "1223062503",
+          "sponsored": false,
+          "title": "Melissa & Doug Latches Wooden Activity Board",
+          "url": "https://www.amazon.com/dp/1223062503"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71rvCyMoUlL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0G5YJGR2K",
+          "sponsored": true,
+          "title": "Dementia Activities for Seniors, 2-in-1 Wooden Puzzle & Geoboard for Adults | Woode...",
+          "url": "https://www.amazon.com/dp/B0G5YJGR2K"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81aCAsRBY0L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0HFWJ6K7T",
+          "sponsored": true,
+          "title": "Magnetic Blocks, Magnetic Block Puzzle, 96 Challenge, Birthday Gifts for Adult, Per...",
+          "url": "https://www.amazon.com/dp/B0HFWJ6K7T"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/91lBiTKwmYL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0HCMTFD6B",
+          "sponsored": true,
+          "title": "GRINNIE Wooden Peg Puzzles for Toddlers 3-5, 8 PCS Early Learning Toys | Montessori Puzzles With Numbers, Vehicles, Shapes, Dinosaurs & More, Preschool Educational Toys for Kids, Gift for Girls Boys",
+          "url": "https://www.amazon.com/dp/B0HCMTFD6B"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JHZyFuR1Ymtk8iB6QCAgaC0AAAGiNvBTXgEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICByez1Q&w=0&bi=imv1c_ek8OQ_FyuM_xJJJtGFrI4YZPZi1ezuAu1Yl7ZZLO7hRUASAfvXK72Hql4To_X6svG1Kgx-FbQzvCVKjbQqTlYxf-V4K1Sqgyj91Nft1tVfk-ffqsGnPbGjuidG7rOSGpQoVyOhECuw7k6UzeW1ILYEWONEsHCQJ--a-bXFrBWRuEMP6yxPMj3uoxfkyO48x1JEfO6Yu80FZVgf2QgZvvOKG015IXzoSeXsWNg40NirW8EsZJ2BKA4jMSoWd8hH4BR16oj1lpH6ZL8um7ZpzNKlQWWcD31rPpHaX9TugTd5Q12yDKiRkb4nL0xG-kBq_ngUp_3qRJ6XU58PnAtJ70q-JOX8ZSmoEXDYqgf3VOVyQZrdnUoJ1GC23YI_gyScz9VTqlcbTqk8wbtNoVb1I",
+          "product_id": "B07W7FLKRW",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B07W7FLKRW"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JKk6NWDxsnzLXgkYHYTOyskAAAGiNvBTXgEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICBNV4b5&w=0&bi=imv1c_ek8OQ_FyuM_xJJJtGFrI4YZPZi1ezuAu1Yl7ZZLO7hRUASAfvXK72Hql4To_X6svG1Kgx-FbQzvCVKjbImHfWKwHL-a1jY_SDicvQeDpFsRnePqsGnPbGjuidG7rOSGptI1yyhkMvwnk6UwvU1ILYkOMNEMD_wiOC1tlUKE1XRmExAC6xPPj2-YSvpDW4sydMS6Jw1tLHwfITUfHHnoanszEichgkNXnABsXPK4pFPDtskmXbI9ZdLbXdwh0MKh0PInfCQL8cOqZK4vpyzaMZBx4TUFOZMf_CiVIBYXbh4pp8sIkutrgx9oU9Xi33P3RQwEoyCsfseMiZ2qieYU-xbJPKRa88s7Cn2fqJiWj42Gr3qtLPJ1FCxXNjvhsOdCK1wiM6CAgAv5uLsKB22MATBU",
+          "product_id": "B087F3BZXD",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B087F3BZXD"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JGeKW_g6HKyyLeoI6PYfjV0AAAGiNvBTXwEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICB0jg6u&w=0&bi=imv1c_ek_wm4sTDcDaiwCuF8cFp0T9ops7NMSj-GiJDzLRzZqwtDLq6rHCYrSrYn17htBIF9Dt9-myfWLQqbjYDazse8Ijp4RmJCh-iqT-OdsVmRvT6Ay9hlhiHzS_pC7nZrFxldk-RWrTRSsnEkg7A4irURVO9knsEvoCQQI0eVWUnolmdni-ibQQSOx4teRS9S4U5CI8Bb54QebvtkpCGgSfSj5RAIEaL8C63qRAhDGna9PZYxG-Qr8Bk5hVYapIzIlsMDWbjK0VIEFIxTYR4x2UP-3gr_LTcz2ks9i3xe3JYf5zXjSpqG9QdoVm8l-wPR3hn0GxhUPUTUikPBsLE-i0_Yq9AjqQDtAEH0E5vphlClwg583CeeWQ32Ayjk9QbIlFy4E6M184uMNn",
+          "product_id": "B0C9N2F7LM",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0C9N2F7LM"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JJrjOwzxm7cl9wz4-E-3vHYAAAGiNvBTXwEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICDdoSOX&w=0&bi=imv1c_ek8OQ_FyuM_xJJJtGFrI4YZPZi1ezuAu1Yl7ZZLO7hRUASAfvXK72Hql4To_X6svG1Kgx-FbQzvCVK_bwkDjWlcCLwbT1y6rDSCtPCAobIaBPfmsGnPbGjuidG7rOSFZsnOMMesCuQIUF7srVVL7bLeONEsFAQR-BFltrFLPWxmCwgC2JPiDhdMLyMSGBcA_RufOhNGhu82gZn2D5ha-owTdTAl5VRDsyi_T5Vce2jk-tLxel1ZbXEAiqlq6_WlG_Hv7AyrIphtIMqXjOe1Oefayf6C0kQfV2SdyC3ckRqVxD7lyPaiUIQCTogvLAWu1__E59u9OWek4bI3xN-9Wc9J93wxwZDfQqYgPyA1vEQMStuFFCi3MvyOBE818o03cbr1aEX9J0UqGNQA",
+          "product_id": "B0FFFWG21W",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0FFFWG21W"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JEynneL9I5tn_TJ0FKiFfPQAAAGiNvBTXwEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICDYggfP&w=0&bi=imv1c_ek8OQ_FyuM_xJJJtGFrI4YZPZi1ezuAu1Yl7ZZLO7hRUASAfvXK72Hql4To_X6svG1Kgx-FbQzvCVKjbApxYIhEibIEzS-goj-RuAgTtL4B5APqsGnPbGjuidG7rOSGpunN-OOv2QQwU4UwpWlL7kkmIxEoKCQyOCaKXWqzJr-94MAi-xPPj3cdbSvwX48ztFKWJ-2tLHwfITUfHHnoanszEichgkNXnABsXPK4pFPDtskmXbI9ZdLbXdwh0MKh0PInfCQL8cOqZK4vpyzaMZBx4TUFOZMf_CiVIBYXbh4pp8sIkutrgx9oU9Xi33P3RQwEoyCsfseMiZ2qieYU-xbJPKRa88s7Cn2fqJiWj42Gr3qtLPJ1FCxXNjvhsP2OLOi91aXTskg4YW7xBIQIPxYM",
+          "product_id": "B0CZRPPGNX",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0CZRPPGNX"
+        }
+      ],
+      "part_number": "3771",
+      "ingredients": null,
+      "from_the_manufacturer": {
+        "images": [
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/318fab5b-dded-40e8-aa11-77612485f7ac.__CR0,0,1940,600_PT0_SX970_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/1012b815-dced-4f45-bcfc-6e9068eca2d0.__CR0,0,600,600_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/fb326cae-4e82-48b5-943c-60df548b4989.__CR0,0,600,600_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/13f5f03b-ab1e-45b6-85ca-fcdeeff41ba5.__CR0,0,600,600_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/02eed35b-bac8-4e82-ae6b-32ca9e008c60.__CR0,0,600,600_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/c7ecb9be-31c3-490e-b276-ceb1760bbf76.__CR0,0,600,600_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/179e9a22-6676-485c-b142-94daca73315b.__CR0,0,600,600_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/d266e2d4-c6ef-4124-b9d5-2f3ff9da4582.__CR0,0,600,600_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/5ff59b08-a7b7-4698-8f98-af1cf9dc1ddd.__CR0,0,1940,1200_PT0_SX970_V1___.jpg"
+        ],
+        "text": "Countless Ways to Play From classic wooden toys to realistic pretend play sets, Melissa & Doug products spark imagination and wonder through screen-free, open-ended play! We make well-crafted toys that are developed with care to be passed down from generation to generation or shared family to family. When kids pretend with Melissa & Doug, anything is possible! 6 Puzzles in 1 One part of a colorful pet is pictured on each side. Rotate to Complete Rotate the cubes on the wooden tray to complete the six different animal pals! Color Clues Border design gives visual hints to each puzzle! With more than three decades of experience, we’re a brand you can trust. Our safe and durable toys inspire imaginative play and are designed to stand the test of time and be passed down through generations. We use wood whenever we can because it’s renewable and durable. To ensure the world has healthy forests AND high-quality wooden toys, we’ve committed to planting 10 million trees by 2030. 100% Screen-Free No screens, no apps, just good wholesome toys for hours of kid-powered fun! Each one of our products is designed to engage children in the joy of imaginative, hands-on play."
+      },
+      "from_the_brand": {
+        "images": [
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/15daf52f-b67d-4e76-b391-f1badbf3d77d.__CR0,0,1464,625_PT0_SX1464_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/c9ddee36-a1cd-41a0-b844-aee37631a550.__CR0,0,362,453_PT0_SX362_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/ba0bbeba-5039-46c3-b07f-b3d3f5112507.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/82e0f9ac-5441-4060-afe3-627b0de6d11c.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/8a14b8ba-802d-410d-872f-8ecbe44068ab.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/4a418076-8fa5-4c1b-9852-e16456213be5.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/25e4fb2a-5dbc-4b24-b756-8744f1de9704.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/3a70785d-4340-4c76-92d5-7caabdc56554.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/6d513d4c-e695-4efe-913b-bee7b803556a.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/e2def0cb-c7ea-4a46-b063-fc514f11e82a.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/16503328-36aa-4cc6-ad4a-f72cf2f7001a.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/75c37cc6-2573-4bad-b1a0-9006ce7d4f33.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/80789781-4941-4706-b2c1-032179bb9bdf.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/7a2f50ae-4d0c-4ac3-a295-d5a205255566.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/9bca84bb-2160-4e19-bc12-a384dac322fb.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/4608c4d9-f195-476d-a174-ef926f0778e8.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/f0660d49-f1f7-4469-a105-a72fc5dc1ab7.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/455de677-bfb4-4744-bef8-46475d4504b6.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/dafdac3c-5cb5-43ca-9da5-482ca8da8265.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/c2a309c5-b2c7-464f-a824-f573ce41a694.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/02392178-fcd8-4482-a509-f6e6d7f0c4cb.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/6014ffa3-34f8-4205-bd45-72970b49a788.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/114b053f-0a2e-405d-a97a-7abe5360ba15.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/d105b02f-abc3-4664-992a-bcf3a5610212.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/6aee8f6a-d45a-4b5f-a8e5-3abe27b5b2c1.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/102e92cd-694a-47ce-87b3-45a5da9bc516.__AC_SR166,182___.jpg"
+        ],
+        "text": "PRETEND PLAY Visit the Store PUZZLES Visit the Store PLAY FOOD SETS Visit the Store ARTS & CRAFTS Visit the Store ON-THE-GO ACTIVITIES Visit the Store DEVELOPMENTAL TOYS Visit the Store"
+      },
+      "documents": [],
+      "warranty_and_support": [
+        {
+          "name": "Warranty & Support",
+          "value": "Amazon.com Return Policy : Amazon.com Voluntary 30-Day Return Guarantee: You can return many items you have purchased within 30 days following delivery of the item to you. Our Voluntary 30-Day Return Guarantee does not affect your legal right of withdrawal in any way. You can find out more about the exceptions and conditions here ."
+        },
+        {
+          "name": "Manufacturer Warranty Description",
+          "value": "No"
+        }
+      ],
+      "sustainability_features": [],
+      "protection_plans": [],
+      "other_sellers": [],
+      "newer_model": null,
+      "sponsored_products": [
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81gue-eA51L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0D6GMLHZQ",
+          "sponsored": true,
+          "title": "MerryPony Wooden Peg Puzzle for Toddlers, 6 Pack Chunky Knob Puzzle Set — Alphabet, Numbers, Shapes, Fruits, Dinosaur, Insect, Preschool Learning Toys for 3 4 5 Year Old Boys Girls",
+          "url": "https://www.amazon.com/dp/B0D6GMLHZQ"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71b2Oo9Ra2L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GWM643YN",
+          "sponsored": true,
+          "title": "Wooden Cube Puzzle for Toddlers 1-3, 6-in-1 Animal Montessori Learning Toys | 9 Building Blocks with Tray Fine Motor Skills & Problem Solving Preschool Educational Gift for 12+ Months Boys Girls",
+          "url": "https://www.amazon.com/dp/B0GWM643YN"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81Ob5zfyOVL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DLV9ZWQH",
+          "sponsored": true,
+          "title": "Wooden Cube Puzzle for Kids, North American Animals, Montessori Ages 3+ | Bear, Moose, Cougar, Eagle & More; 6 in 1 Picture Blocks; Realistic Wildlife Images; Storage Tray & Box; Age 3 & Up.",
+          "url": "https://www.amazon.com/dp/B0DLV9ZWQH"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81peF1jcoyL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GJ8PM195",
+          "sponsored": true,
+          "title": "GRINNNIE Toddler Puzzle for 2 3 4 Years Old, 7PCS Montessori Kids Wooden Peg Puzzle Set (Dino Animal Shape Number Fruit..), Preschool Learning Puzzles Toy Gift for Boys Girls Birthday",
+          "url": "https://www.amazon.com/dp/B0GJ8PM195"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71sT6-j1UEL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0BVH6894R",
+          "sponsored": true,
+          "title": "GRINNNIE Wooden Peg Puzzle for Toddlers, 6 Pack Toddler Puzzles Set for 3 4 5 Years Old (Alphabet Number Shape Animal Dinosaur Vehicle), Preschool Education Learning Puzzle Toys for Girls and Boys",
+          "url": "https://www.amazon.com/dp/B0BVH6894R"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/61XPReP7YhL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B000PXVQI2",
+          "sponsored": true,
+          "title": "Melissa & Doug Deluxe Easel Paper Roll Replacement 3-Pack Toy | 3 Paper Rolls, 75 Feet Heavyweight Bond Paper, White, Sketching & Painting, Premium Arts & Crafts Supplies for Kids, Ages 3+",
+          "url": "https://www.amazon.com/dp/B000PXVQI2"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81MDYpKvJDL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DT3Y61WZ",
+          "sponsored": true,
+          "title": "6-Pack Wooden Puzzles for Kids Ages 3-5, 60-Piece Animals Jigsaw Set | Toddler Puzzles Ages 3-5, Preschool Puzzles with Wooden Jigsaw Boards for Fine Motor Skills, Shape Recognition and Travel",
+          "url": "https://www.amazon.com/dp/B0DT3Y61WZ"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/81Ve5FRUkIL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FP4V44KB",
+          "sponsored": true,
+          "title": "Montessori Toys Travel Toys for Toddlers Kids, Busy Board Magnetic Color and Number...",
+          "url": "https://www.amazon.com/dp/B0FP4V44KB"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/81cNdK7ipPL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GVQ26NRT",
+          "sponsored": true,
+          "title": "Ravensburger - for the Fans! 4x100 Piece Jigsaw Puzzle Bumper Pack - Colorful Fandom Celebration, Exciting Challenge or Thoughful Gift for Kids 4+",
+          "url": "https://www.amazon.com/dp/B0GVQ26NRT"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71QBmWHbCKL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B087MJS25K",
+          "sponsored": true,
+          "title": "B. toys Wooden Alphabet Puzzle, Alpha B. Tical, 26 Chunky Letters | Chunky wooden toddler puzzle with 26 letter pieces and 1 puzzle board for ABC learning, colors, shapes, and, 18+ Months",
+          "url": "https://www.amazon.com/dp/B087MJS25K"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/819yFA7QqXL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GKJSYBZD",
+          "sponsored": true,
+          "title": "National Geographic Kids Animal Matching 2 Piece Puzzle Games for Toddlers | 50 Matching Puzzle Cards, 4 Educational Games, Portable Early Learning Set, Animal Matching, Play & Learn Booklet",
+          "url": "https://www.amazon.com/dp/B0GKJSYBZD"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/81oe6YP2JTL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GM2WLPVT",
+          "sponsored": true,
+          "title": "National Geographic Kids Junior Jumbo Marble Run, 80-Piece Ball Drop Toy | Includes Storage Bin, Kid-Safe Balls & Buildable Marble Run Maze for Toddlers & Preschoolers Ages 2+",
+          "url": "https://www.amazon.com/dp/B0GM2WLPVT"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71yzpDWM9YL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FJJJDYVV",
+          "sponsored": true,
+          "title": "Learning Resources Stacking Shapes Garden | Fine Motor Skills Montessori Toys, Shape Sorting Toddler Toy, Stacking Toys for Toddlers, Color Matching Shape Sorting Se",
+          "url": "https://www.amazon.com/dp/B0FJJJDYVV"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/51WKQA758aL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0BPSSHSSV",
+          "sponsored": true,
+          "title": "Adena Montessori Blue Wooden Coin Box 2 in 1 Object Permanence Toy 6+ Mo | Includes 6 colorful wood discs and a ball, works as color shape sorter and baby toy storage, smooth burr-free linden wood",
+          "url": "https://www.amazon.com/dp/B0BPSSHSSV"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71rvCyMoUlL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0G5YJGR2K",
+          "sponsored": true,
+          "title": "Dementia Activities for Seniors, 2-in-1 Wooden Puzzle & Geoboard for Adults | Woode...",
+          "url": "https://www.amazon.com/dp/B0G5YJGR2K"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81aCAsRBY0L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0HFWJ6K7T",
+          "sponsored": true,
+          "title": "Magnetic Blocks, Magnetic Block Puzzle, 96 Challenge, Birthday Gifts for Adult, Per...",
+          "url": "https://www.amazon.com/dp/B0HFWJ6K7T"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/91lBiTKwmYL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0HCMTFD6B",
+          "sponsored": true,
+          "title": "GRINNIE Wooden Peg Puzzles for Toddlers 3-5, 8 PCS Early Learning Toys | Montessori Puzzles With Numbers, Vehicles, Shapes, Dinosaurs & More, Preschool Educational Toys for Kids, Gift for Girls Boys",
+          "url": "https://www.amazon.com/dp/B0HCMTFD6B"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JHZyFuR1Ymtk8iB6QCAgaC0AAAGiNvBTXgEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICByez1Q&w=0&bi=imv1c_ek8OQ_FyuM_xJJJtGFrI4YZPZi1ezuAu1Yl7ZZLO7hRUASAfvXK72Hql4To_X6svG1Kgx-FbQzvCVKjbQqTlYxf-V4K1Sqgyj91Nft1tVfk-ffqsGnPbGjuidG7rOSGpQoVyOhECuw7k6UzeW1ILYEWONEsHCQJ--a-bXFrBWRuEMP6yxPMj3uoxfkyO48x1JEfO6Yu80FZVgf2QgZvvOKG015IXzoSeXsWNg40NirW8EsZJ2BKA4jMSoWd8hH4BR16oj1lpH6ZL8um7ZpzNKlQWWcD31rPpHaX9TugTd5Q12yDKiRkb4nL0xG-kBq_ngUp_3qRJ6XU58PnAtJ70q-JOX8ZSmoEXDYqgf3VOVyQZrdnUoJ1GC23YI_gyScz9VTqlcbTqk8wbtNoVb1I",
+          "product_id": "B07W7FLKRW",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B07W7FLKRW"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JKk6NWDxsnzLXgkYHYTOyskAAAGiNvBTXgEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICBNV4b5&w=0&bi=imv1c_ek8OQ_FyuM_xJJJtGFrI4YZPZi1ezuAu1Yl7ZZLO7hRUASAfvXK72Hql4To_X6svG1Kgx-FbQzvCVKjbImHfWKwHL-a1jY_SDicvQeDpFsRnePqsGnPbGjuidG7rOSGptI1yyhkMvwnk6UwvU1ILYkOMNEMD_wiOC1tlUKE1XRmExAC6xPPj2-YSvpDW4sydMS6Jw1tLHwfITUfHHnoanszEichgkNXnABsXPK4pFPDtskmXbI9ZdLbXdwh0MKh0PInfCQL8cOqZK4vpyzaMZBx4TUFOZMf_CiVIBYXbh4pp8sIkutrgx9oU9Xi33P3RQwEoyCsfseMiZ2qieYU-xbJPKRa88s7Cn2fqJiWj42Gr3qtLPJ1FCxXNjvhsOdCK1wiM6CAgAv5uLsKB22MATBU",
+          "product_id": "B087F3BZXD",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B087F3BZXD"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JGeKW_g6HKyyLeoI6PYfjV0AAAGiNvBTXwEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICB0jg6u&w=0&bi=imv1c_ek_wm4sTDcDaiwCuF8cFp0T9ops7NMSj-GiJDzLRzZqwtDLq6rHCYrSrYn17htBIF9Dt9-myfWLQqbjYDazse8Ijp4RmJCh-iqT-OdsVmRvT6Ay9hlhiHzS_pC7nZrFxldk-RWrTRSsnEkg7A4irURVO9knsEvoCQQI0eVWUnolmdni-ibQQSOx4teRS9S4U5CI8Bb54QebvtkpCGgSfSj5RAIEaL8C63qRAhDGna9PZYxG-Qr8Bk5hVYapIzIlsMDWbjK0VIEFIxTYR4x2UP-3gr_LTcz2ks9i3xe3JYf5zXjSpqG9QdoVm8l-wPR3hn0GxhUPUTUikPBsLE-i0_Yq9AjqQDtAEH0E5vphlClwg583CeeWQ32Ayjk9QbIlFy4E6M184uMNn",
+          "product_id": "B0C9N2F7LM",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0C9N2F7LM"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JJrjOwzxm7cl9wz4-E-3vHYAAAGiNvBTXwEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICDdoSOX&w=0&bi=imv1c_ek8OQ_FyuM_xJJJtGFrI4YZPZi1ezuAu1Yl7ZZLO7hRUASAfvXK72Hql4To_X6svG1Kgx-FbQzvCVK_bwkDjWlcCLwbT1y6rDSCtPCAobIaBPfmsGnPbGjuidG7rOSFZsnOMMesCuQIUF7srVVL7bLeONEsFAQR-BFltrFLPWxmCwgC2JPiDhdMLyMSGBcA_RufOhNGhu82gZn2D5ha-owTdTAl5VRDsyi_T5Vce2jk-tLxel1ZbXEAiqlq6_WlG_Hv7AyrIphtIMqXjOe1Oefayf6C0kQfV2SdyC3ckRqVxD7lyPaiUIQCTogvLAWu1__E59u9OWek4bI3xN-9Wc9J93wxwZDfQqYgPyA1vEQMStuFFCi3MvyOBE818o03cbr1aEX9J0UqGNQA",
+          "product_id": "B0FFFWG21W",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0FFFWG21W"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JEynneL9I5tn_TJ0FKiFfPQAAAGiNvBTXwEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICDYggfP&w=0&bi=imv1c_ek8OQ_FyuM_xJJJtGFrI4YZPZi1ezuAu1Yl7ZZLO7hRUASAfvXK72Hql4To_X6svG1Kgx-FbQzvCVKjbApxYIhEibIEzS-goj-RuAgTtL4B5APqsGnPbGjuidG7rOSGpunN-OOv2QQwU4UwpWlL7kkmIxEoKCQyOCaKXWqzJr-94MAi-xPPj3cdbSvwX48ztFKWJ-2tLHwfITUfHHnoanszEichgkNXnABsXPK4pFPDtskmXbI9ZdLbXdwh0MKh0PInfCQL8cOqZK4vpyzaMZBx4TUFOZMf_CiVIBYXbh4pp8sIkutrgx9oU9Xi33P3RQwEoyCsfseMiZ2qieYU-xbJPKRa88s7Cn2fqJiWj42Gr3qtLPJ1FCxXNjvhsP2OLOi91aXTskg4YW7xBIQIPxYM",
+          "product_id": "B0CZRPPGNX",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0CZRPPGNX"
+        }
+      ],
+      "delivery_location": {
+        "city": "Roseville",
+        "postal_code": "95678",
+        "text": "Roseville 95678"
+      },
+      "top_reviews": []
+    }
+  },
+  "meta": {
+    "as_of": "2026-12-02T13:27:50.232Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 10092
+  }
+}

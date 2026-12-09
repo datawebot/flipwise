@@ -1,0 +1,623 @@
+{
+  "request_id": "c2b5ef6e-5eba-4887-9af6-f48a9e653fcd",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvTWVsaXNzYS1Eb3VnLVRvcC1hbmQtQmFrZS1Xb29kZW4tUGl6emEtQ291bnRlci1QbGF5LUZvb2QtU2V0LzQ1MzA5NDMzOA",
+    "title": "Melissa & Doug Top & Bake Wooden Pizza Counter Play Set (41 Pcs) - FSC Certified",
+    "url": "https://www.walmart.com/ip/Melissa-Doug-Top-and-Bake-Wooden-Pizza-Counter-Play-Food-Set/453094338",
+    "shop": "walmart.com",
+    "price": {
+      "amount": 25.1,
+      "currency": "USD",
+      "text": "$25.10"
+    },
+    "original_price": {
+      "amount": 59.99,
+      "currency": "USD",
+      "text": "$59.99"
+    },
+    "rating": 4.7,
+    "review_count": 856,
+    "image_url": "https://i5.walmartimages.com/seo/Melissa-Doug-Top-Bake-Wooden-Pizza-Counter-Play-Set-41-Pcs-FSC-Certified_ba8d0f14-eef0-4489-bc78-117bf62e1c0b.79725887e6a6b41892d83d33429a2534.jpeg",
+    "availability": "in_stock",
+    "sponsored": null,
+    "details": {
+      "brand": "Melissa & Doug",
+      "category_path": [
+        "Toys",
+        "Pretend Play",
+        "Kitchens, Playfood & Housekeeping",
+        "Play Food & Accessories",
+        "Play Food"
+      ],
+      "description": "Mama mia, its pizza time! Create fresh-baked pizza, made to order, with this deliciously unique 41-piece Melissa & Doug pizza making set for toddlers ages 3+. Start with felt sauce and cheese on the wooden crust, choose from wooden toppings (pepperoni, olives, mushrooms, and peppers), then bake in the pizza oven built in to the storage and serving counter. Pieces stick together with self-stick tabs and can be sliced with the rolling wooden cutter. The set comes with a grated cheese shaker, a wooden paddle, pizza box, a reusable menu for placing orders, a guide to help with pizza prep, and play money to pay for your order! This product is certified by the Forest Stewardship Council. FSC certification ensures that products come from responsibly managed forests that provide environmental, social, and economic benefits, and that forests are protected for future generations. Please note that FSC certification applies to new inventory only (FSC C156584)",
+      "feature_bullets": [
+        "Create made-the-way-you-like-it pretend pizza with 41-piece wooden play Melissa & Doug pizza-making set with counter/pizza oven",
+        "Ingredients include cheese shaker, felt sauce and cheese, wooden crust, and toppings; pieces stick with self-stick tabs",
+        "Also includes wooden pizza counter, pizza paddle, rolling cutter, delivery box, prep instructions and reusable menu, play money",
+        "Great for developing counting, sorting, imaginative play, storytelling, and fine motor skills",
+        "Makes a great gift for preschoolers, ages 3 to 6, for hands-on, screen-free play; product made with FSC-certified materials that support responsible forestry; applies to new inventory only (FSC C156584)"
+      ],
+      "price_min": null,
+      "price_max": null,
+      "discount_label": "SAVE $34.89",
+      "stock": null,
+      "sold_count": null,
+      "sold_count_basis": null,
+      "identifiers": [
+        {
+          "type": "walmart_item_id",
+          "value": "453094338"
+        },
+        {
+          "type": "gtin",
+          "value": "000772094658"
+        },
+        {
+          "type": "mpn",
+          "value": "9465"
+        }
+      ],
+      "specs_raw": [
+        {
+          "name": "Play food type",
+          "value": "Pizza"
+        },
+        {
+          "name": "Minimum recommended age",
+          "value": "3 years"
+        },
+        {
+          "name": "Material",
+          "value": "Wood"
+        },
+        {
+          "name": "Brand",
+          "value": "Melissa & Doug"
+        },
+        {
+          "name": "Piece count",
+          "value": "41"
+        },
+        {
+          "name": "Age range",
+          "value": "3 - 6 Years"
+        },
+        {
+          "name": "Maximum recommended age",
+          "value": "6 years"
+        },
+        {
+          "name": "Age group",
+          "value": "Child"
+        },
+        {
+          "name": "Color",
+          "value": "Red"
+        },
+        {
+          "name": "Occasion",
+          "value": "All Occasion, Birthday, Holiday, Gift, Christmas, Easter"
+        },
+        {
+          "name": "Manufacturer",
+          "value": "Melissa & Doug"
+        },
+        {
+          "name": "Product line",
+          "value": "Melissa & Doug"
+        },
+        {
+          "name": "Color category",
+          "value": "Multicolor"
+        },
+        {
+          "name": "Has written warranty",
+          "value": "No"
+        },
+        {
+          "name": "Global brand license",
+          "value": "Melissa & Doug"
+        },
+        {
+          "name": "Educational level",
+          "value": "Preschool"
+        }
+      ],
+      "images": [
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/seo/Melissa-Doug-Top-Bake-Wooden-Pizza-Counter-Play-Set-41-Pcs-FSC-Certified_ba8d0f14-eef0-4489-bc78-117bf62e1c0b.79725887e6a6b41892d83d33429a2534.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/5ac2b0f5-bccd-48af-9d94-41f37ad02d2e.322bf73c38a55f6314e9c22e638a19f8.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/9ea599d7-666b-4b69-83d4-ec5bceed0a15.2b7c1dbc7d78167f835701fb1b9185f8.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/ae46a3e2-97b9-45c6-9ee8-ebef401fa6fb.0e0c791f0204a9f8dda324d4ed558e82.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/a25157fb-e67f-475a-a114-40916dde837a.fb8e0b86329bfee97aab52bc5966d35f.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/141236d1-99be-45a4-9b16-e50f0211597c.e16c44a95725aafb0b7d21205544d843.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/b2d73f89-4765-43cd-9ce7-e5b0555b06b1.217fd2f4defcdf208a5312b1fb0ce58a.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/18e2daa3-13b6-4f56-baaa-a777f44a2711.6d1764305ca85853feb1de96d351aa5c.jpeg"
+        }
+      ],
+      "image_count": 8,
+      "option_names": [],
+      "variant_count": 0,
+      "variants": [],
+      "seller": {
+        "id": "F55CDC31AB754BB68FE0B39041159D63",
+        "name": "Walmart.com",
+        "rating": null,
+        "review_count": null,
+        "type": "official",
+        "url": "https://www.walmart.com"
+      },
+      "rating_scale": 5,
+      "warnings": [],
+      "condition": "new",
+      "dimensions": null,
+      "weight": null,
+      "model_number": "9465",
+      "manufacturer": "Melissa & Doug",
+      "best_seller_badge": null,
+      "deal_badge": null,
+      "unit_price": null,
+      "shipping_price": null,
+      "delivery": [
+        {
+          "condition": "Order by 2026-12-02T19:00:00.000Z",
+          "date": "2026-12-02T22:59:00.000Z",
+          "price": null,
+          "text": "Shipping, arrives by today to Sacramento, 95829"
+        }
+      ],
+      "return_policy": "Free 90-day returns",
+      "offers_count": 1,
+      "offers_min_price": 25.1,
+      "rating_distribution": {
+        "1": 3,
+        "2": 1,
+        "3": 2,
+        "4": 7,
+        "5": 87
+      },
+      "review_summary": "Quality: Made with materials that withstand frequent use.\nValue For Money: The product sells for less than comparable store listings.\nBirthday Gift: Suitable for children's birthdays and special occasions.\nRealistic Appearance: Pieces are sturdy and durable.\nToppings: Includes multiple options like mushrooms, peppers, and olives.\nSize: The dimensions match the real item and suit smaller grips.",
+      "important_information": [
+        {
+          "name": "State Chemical Disclosure",
+          "value": "None"
+        },
+        {
+          "name": "Warranty",
+          "value": "7190 Days Warranty"
+        }
+      ],
+      "videos": [
+        {
+          "duration_seconds": null,
+          "thumbnail": "https://images.salsify.com/video/upload/s--C7p2Ikjd--/vc_auto/c_limit,h_1024,w_1280/ad9c77c3fb28313c7dcb94864831d56afeaae938.jpg",
+          "title": null,
+          "url": "https://images.salsify.com/video/upload/q_auto:eco,h_480,c_limit/ad9c77c3fb28313c7dcb94864831d56afeaae938.mp4"
+        }
+      ],
+      "canonical_url": "https://www.walmart.com/ip/453094338",
+      "badges": [
+        "100+ bought since yesterday",
+        "Overall pick"
+      ],
+      "promotions": [
+        "Pay in 4 payments at <b>0% interest</b>"
+      ],
+      "pickup": {
+        "available": false,
+        "date": null,
+        "store": {
+          "city": "Sacramento",
+          "id": "3081",
+          "name": "Sacramento Supercenter",
+          "postal_code": "95829",
+          "state": "CA"
+        },
+        "text": "Pickup, not available"
+      },
+      "store": {
+        "city": "Sacramento",
+        "id": "3081",
+        "name": "Sacramento Supercenter",
+        "postal_code": "95829",
+        "state": "CA"
+      },
+      "recommended_percentage": 92,
+      "reviews_with_text_count": 218,
+      "review_topics": [
+        {
+          "mentions": 23,
+          "name": "Giftability",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 23,
+          "name": "Quality",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": "Made with materials that withstand frequent use."
+        },
+        {
+          "mentions": 15,
+          "name": "Value For Money",
+          "rating": 4,
+          "sentiment": "positive",
+          "summary": "The product sells for less than comparable store listings."
+        },
+        {
+          "mentions": 7,
+          "name": "Durability",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 4,
+          "name": "Birthday Gift",
+          "rating": 3.8,
+          "sentiment": "positive",
+          "summary": "Suitable for children's birthdays and special occasions."
+        },
+        {
+          "mentions": 5,
+          "name": "Box",
+          "rating": 3,
+          "sentiment": "neutral",
+          "summary": null
+        },
+        {
+          "mentions": 4,
+          "name": "Realistic Appearance",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": "Pieces are sturdy and durable."
+        },
+        {
+          "mentions": 4,
+          "name": "Toppings",
+          "rating": 3.8,
+          "sentiment": "positive",
+          "summary": "Includes multiple options like mushrooms, peppers, and olives."
+        },
+        {
+          "mentions": 3,
+          "name": "Size",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": "The dimensions match the real item and suit smaller grips."
+        },
+        {
+          "mentions": 3,
+          "name": "Menu",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": null
+        },
+        {
+          "mentions": 3,
+          "name": "Imaginative Play",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": null
+        },
+        {
+          "mentions": 3,
+          "name": "For Girls",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 3,
+          "name": "Sauces",
+          "rating": 1.7,
+          "sentiment": "negative",
+          "summary": null
+        }
+      ],
+      "top_reviews": [
+        {
+          "date": "2026-11-25",
+          "helpful_count": 0,
+          "id": "451496335",
+          "rating": 5,
+          "text": "This is a Christmas gift for my grandchild. The product seems sturdy and of good quality.",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2025-04-03",
+          "helpful_count": 0,
+          "id": "380801093",
+          "rating": 5,
+          "text": null,
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2024-12-08",
+          "helpful_count": 0,
+          "id": "366672989",
+          "rating": 5,
+          "text": "Bought for my son as a Christmas present. Arrived fast and great quality!",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2024-12-06",
+          "helpful_count": 0,
+          "id": "366358751",
+          "rating": 5,
+          "text": "Received my package and loved the item especially the Melissa and Doug item",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-17",
+          "helpful_count": 0,
+          "id": "450067863",
+          "rating": 5,
+          "text": "Availability, price and brand! Free next day delivery",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2025-12-10",
+          "helpful_count": 0,
+          "id": "408093553",
+          "rating": 5,
+          "text": "This item was specifically requested on my grandchildren's Christmas list.",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-20",
+          "helpful_count": 0,
+          "id": "450730459",
+          "rating": 5,
+          "text": "It was everything that my son wanted for his birthday.",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2025-12-09",
+          "helpful_count": 0,
+          "id": "407812250",
+          "rating": 3,
+          "text": "Still waiting for item so i have know idea about the quality.",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2024-12-04",
+          "helpful_count": 0,
+          "id": "366050403",
+          "rating": 2,
+          "text": "Arrived broken",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2024-12-09",
+          "helpful_count": 0,
+          "id": "366927092",
+          "rating": 1,
+          "text": "it never showed up.",
+          "title": "it never showed up...",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        }
+      ],
+      "top_positive_review": {
+        "date": "2025-12-10",
+        "helpful_count": 0,
+        "id": "408093553",
+        "rating": 5,
+        "text": "This item was specifically requested on my grandchildren's Christmas list.",
+        "title": null,
+        "unhelpful_count": 0,
+        "verified_purchase": true
+      },
+      "top_negative_review": {
+        "date": "2024-12-09",
+        "helpful_count": 0,
+        "id": "366927092",
+        "rating": 1,
+        "text": "it never showed up.",
+        "title": "it never showed up...",
+        "unhelpful_count": 0,
+        "verified_purchase": true
+      },
+      "colors": [
+        "Red"
+      ],
+      "infographics": [],
+      "view_360_images": [],
+      "related_pages": [
+        {
+          "group": "breadcrumb",
+          "name": "Toys",
+          "url": "https://www.walmart.com/cp/toys/4171"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Pretend Play",
+          "url": "https://www.walmart.com/shop/toy-shop/exploratory/roleplay"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Kitchens, Playfood & Housekeeping",
+          "url": "https://www.walmart.com/browse/toys/kitchens-playfood-housekeeping/4171_4173_3287807"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Play Food & Accessories",
+          "url": "https://www.walmart.com/browse/toys/play-food-accessories/4171_4173_3287807_133035"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Play Food",
+          "url": "https://www.walmart.com/browse/toys/play-food/4171_4173_3287807_133035_7695360"
+        },
+        {
+          "group": "related",
+          "name": "Best Sellers In Melissa And Doug Kitchen",
+          "url": "https://www.walmart.com/c/best-sellers/melissa-and-doug-kitchen"
+        },
+        {
+          "group": "related",
+          "name": "Melissa And Doug Cake",
+          "url": "https://www.walmart.com/c/kp/melissa-and-doug-cake"
+        },
+        {
+          "group": "related",
+          "name": "Doug Diner",
+          "url": "https://www.walmart.com/c/kp/doug-diner"
+        },
+        {
+          "group": "related",
+          "name": "Best Sellers In Melissa And Doug Pizza Play Set",
+          "url": "https://www.walmart.com/c/best-sellers/melissa-and-doug-pizza-play-set"
+        },
+        {
+          "group": "related",
+          "name": "Melissa Fruit",
+          "url": "https://www.walmart.com/c/kp/melissa-fruit"
+        },
+        {
+          "group": "related",
+          "name": "Melissa And Doug Food",
+          "url": "https://www.walmart.com/c/kp/melissa-and-doug-food"
+        },
+        {
+          "group": "related",
+          "name": "Melissa & Doug Play Food Sets",
+          "url": "https://www.walmart.com/browse/toys/melissa-doug-play-food-sets/4171_3438149_2535884_7845425"
+        },
+        {
+          "group": "related",
+          "name": "Play Shopping Baskets",
+          "url": "https://www.walmart.com/browse/toys/play-shopping-baskets/4171_4173_4651452_8379341"
+        },
+        {
+          "group": "related",
+          "name": "Kids Kitchen Appliances",
+          "url": "https://www.walmart.com/browse/toys/kids-kitchen-appliances/4171_4173_3287807_133035_9102257"
+        },
+        {
+          "group": "related",
+          "name": "Game Time Foods",
+          "url": "https://www.walmart.com/browse/food/game-time-foods/976759_1567409_3282877_7838128"
+        },
+        {
+          "group": "related",
+          "name": "Supermarket Playsets",
+          "url": "https://www.walmart.com/browse/toys/supermarket-playsets/4171_4173_4651452_4525696"
+        },
+        {
+          "group": "search",
+          "name": "food toys",
+          "url": "https://www.walmart.com/search?q=food+toys"
+        },
+        {
+          "group": "search",
+          "name": "melissa and doug pizza",
+          "url": "https://www.walmart.com/search?q=melissa+and+doug+pizza"
+        },
+        {
+          "group": "search",
+          "name": "pizza toys",
+          "url": "https://www.walmart.com/search?q=pizza+toys"
+        },
+        {
+          "group": "search",
+          "name": "melissa and doug",
+          "url": "https://www.walmart.com/search?q=melissa+and+doug"
+        },
+        {
+          "group": "search",
+          "name": "boys play cooking set",
+          "url": "https://www.walmart.com/search?q=boys+play+cooking+set"
+        },
+        {
+          "group": "search",
+          "name": "kids pizza oven playset",
+          "url": "https://www.walmart.com/search?q=kids+pizza+oven+playset"
+        },
+        {
+          "group": "search",
+          "name": "kids pizza set",
+          "url": "https://www.walmart.com/search?q=kids+pizza+set"
+        },
+        {
+          "group": "search",
+          "name": "melissa and doug food",
+          "url": "https://www.walmart.com/search?q=melissa+and+doug+food"
+        },
+        {
+          "group": "search",
+          "name": "kids cooking play set",
+          "url": "https://www.walmart.com/search?q=kids+cooking+play+set"
+        }
+      ],
+      "page_summary": [
+        {
+          "name": "Pieces Stick Together",
+          "value": "Self-stick tabs let kids slice the pizza with the wooden cutter."
+        },
+        {
+          "name": "Built-In Pizza Oven",
+          "value": "The counter has a built-in oven that also stores all the play pieces."
+        },
+        {
+          "name": "Includes 41 Play Pieces",
+          "value": "Comes with toppings, play money, a delivery box, and a reusable menu."
+        },
+        {
+          "name": "Responsibly Sourced Wood",
+          "value": "Made with FSC-certified materials that support healthy forests for future generations."
+        }
+      ]
+    }
+  },
+  "meta": {
+    "as_of": "2026-12-02T13:30:28.499Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 10083
+  }
+}

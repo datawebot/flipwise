@@ -1,0 +1,536 @@
+{
+  "request_id": "bd674da9-41d1-46b0-973f-d85ee1e89e91",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvQmFyYmllLUd5bW5hc3RpY3MtUGxheXNldC13aXRoLUJydW5ldHRlLUZhc2hpb24tRG9sbC1CYWxhbmNlLUJlYW0tMTAtQWNjZXNzb3JpZXMtRmxpcC1GZWF0dXJlLzUwMjAxODMxMDk",
+    "title": "Barbie Gymnastics Playset with Brunette Fashion Doll, Balance Beam, 10+ Accessories & Flip Feature",
+    "url": "https://www.walmart.com/ip/Barbie-Gymnastics-Playset-with-Brunette-Fashion-Doll-Balance-Beam-10-Accessories-Flip-Feature/5020183109",
+    "shop": "walmart.com",
+    "price": {
+      "amount": 15,
+      "currency": "USD",
+      "text": "$15.00"
+    },
+    "original_price": {
+      "amount": 32.39,
+      "currency": "USD",
+      "text": "$32.39"
+    },
+    "rating": 4.7,
+    "review_count": 377,
+    "image_url": "https://i5.walmartimages.com/seo/Barbie-Gymnastics-Playset-with-Brunette-Fashion-Doll-Balance-Beam-10-Accessories-Flip-Feature_d15e09bd-fd30-4c07-8459-2bff5ee40e6d.04fbcf013af3b080f0f0767b4c307535.jpeg",
+    "availability": "in_stock",
+    "sponsored": null,
+    "details": {
+      "brand": "Barbie",
+      "category_path": [
+        "Toys",
+        "Dolls & Dollhouses",
+        "Barbie Dolls & Dollhouses",
+        "Barbie Dolls",
+        "Barbie Careers"
+      ],
+      "description": "Kids will flip for this Barbie gymnastics playset with fashion doll, flipping feature and more than 10 accessories for fan-favorite events! Imaginations can create routines for the floor or balance beam and execute air moves with the c-clip mechanism -- simply snap onto the doll's waist for flips, cartwheels, jumps and more! Additional storytelling pieces includes batons, hoops, a trophy and a warm-up suit to really heat up the competition. With so much play opportunity, the Barbie doll and set makes a great gift for kids 3 years old and up. Doll cannot stand or flip alone. Colors and decorations may vary.",
+      "feature_bullets": [
+        "Kids will flip out imagining a career in gymnastics with Barbie doll and her balance beam -- the playset includes 10+ themed pieces to inspire winning stories!",
+        "Snap Barbie doll's waist into the c-clip and use to help her perform cartwheels, flips, leaps and more!",
+        "Dance a rockin' floor routine with a pair of hoops or batons -- they have handles so her hands can really hold them!",
+        "Tell stories before and after routines with additional accessories that include a trophy, medal, water bottle and snack!",
+        "Barbie gymnast doll wears a colorful iridescent leotard with her blonde hair in a ponytail and has a warm-up suit, sneakers and gym bag to let imaginations travel!",
+        "With so many pieces to inspire dreams, this Barbie playset makes a great gift for kids 3 years and older, especially those who love sports and gymnastics!"
+      ],
+      "price_min": null,
+      "price_max": null,
+      "discount_label": "SAVE $17.39",
+      "stock": null,
+      "sold_count": null,
+      "sold_count_basis": null,
+      "identifiers": [
+        {
+          "type": "walmart_item_id",
+          "value": "5020183109"
+        },
+        {
+          "type": "gtin",
+          "value": "194735176014"
+        },
+        {
+          "type": "mpn",
+          "value": "HRG53"
+        }
+      ],
+      "specs_raw": [
+        {
+          "name": "Brand",
+          "value": "Barbie"
+        },
+        {
+          "name": "Character",
+          "value": "Barbie"
+        },
+        {
+          "name": "Age group",
+          "value": "Child"
+        },
+        {
+          "name": "Age range",
+          "value": "4 - 12 Years"
+        },
+        {
+          "name": "Weight",
+          "value": "1.51 lb"
+        },
+        {
+          "name": "Media franchise",
+          "value": "Barbie"
+        },
+        {
+          "name": "Theme",
+          "value": "Friendship, Sports, Gymnastics"
+        },
+        {
+          "name": "Minimum recommended age",
+          "value": "4 years"
+        },
+        {
+          "name": "Maximum recommended age",
+          "value": "12 years"
+        },
+        {
+          "name": "Batteries req",
+          "value": "N"
+        },
+        {
+          "name": "Piece count",
+          "value": "6"
+        },
+        {
+          "name": "Color",
+          "value": "Multicolor"
+        },
+        {
+          "name": "Product line",
+          "value": "BARBIE CAREERS"
+        },
+        {
+          "name": "Manufacturer",
+          "value": "Mattel"
+        },
+        {
+          "name": "Is collectible",
+          "value": "N"
+        },
+        {
+          "name": "Retail packaging",
+          "value": "Pack"
+        },
+        {
+          "name": "Occasion",
+          "value": "Birthday, Christmas, Holiday, Gift"
+        },
+        {
+          "name": "Global brand license",
+          "value": "Barbie"
+        },
+        {
+          "name": "Compatibility",
+          "value": "Barbie"
+        },
+        {
+          "name": "Public figure",
+          "value": "Barbie"
+        },
+        {
+          "name": "Material",
+          "value": "Plastic, Polyester"
+        },
+        {
+          "name": "Has written warranty",
+          "value": "No"
+        },
+        {
+          "name": "Character group",
+          "value": "Barbie"
+        }
+      ],
+      "images": [
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/seo/Barbie-Gymnastics-Playset-with-Brunette-Fashion-Doll-Balance-Beam-10-Accessories-Flip-Feature_d15e09bd-fd30-4c07-8459-2bff5ee40e6d.04fbcf013af3b080f0f0767b4c307535.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/e7fee038-3028-4bf1-bf77-d8e51c8ce969.18c4e3a6c522ba6c37ed30540be38b53.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/92c842a2-2b74-418e-bcf6-6e453df0669f.abe82181acbe6a48dc909ceb8956b236.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/74c2b822-2e4f-4f63-b5bd-b180e69f724a.b1b584067db1ed219b4fcef4f00887eb.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/44e96a0c-8f6f-483c-9535-73661e5518fb.54276e3595dcfb41a16aa941753f6714.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/f0f318e1-4202-4f4f-b2e6-cf18e8779ef2.0f7cf0ebc80d62ed27fce8a3b2c1cd44.jpeg"
+        }
+      ],
+      "image_count": 6,
+      "option_names": [
+        "Pack Size"
+      ],
+      "variant_count": 2,
+      "variants": [
+        {
+          "available": true,
+          "discount_label": null,
+          "final_price": 15,
+          "id": "5020183109",
+          "image_url": "https://i5.walmartimages.com/seo/Barbie-Gymnastics-Playset-with-Brunette-Fashion-Doll-Balance-Beam-10-Accessories-Flip-Feature_d15e09bd-fd30-4c07-8459-2bff5ee40e6d.04fbcf013af3b080f0f0767b4c307535.jpeg",
+          "name": "Single",
+          "options": {
+            "Pack Size": "Single"
+          },
+          "price_before_discount": null,
+          "sku": "62XAN93A577M",
+          "stock": null
+        },
+        {
+          "available": false,
+          "discount_label": null,
+          "final_price": 56.17,
+          "id": "21490972920",
+          "image_url": "https://i5.walmartimages.com/seo/2-pack-Barbie-Gymnastics-Playset-with-Brunette-Fashion-Doll-Balance-Beam-10-Accessories-Flip-Feature_ee5989d8-4037-4b49-a5df-a044d62d1405.608821ef70d2c87929178a9526b98b6f.jpeg",
+          "name": "2 Pack",
+          "options": {
+            "Pack Size": "2 Pack"
+          },
+          "price_before_discount": null,
+          "sku": "4QUFU4TH2QTW",
+          "stock": null
+        }
+      ],
+      "seller": {
+        "id": "F55CDC31AB754BB68FE0B39041159D63",
+        "name": "Walmart.com",
+        "rating": null,
+        "review_count": null,
+        "type": "official",
+        "url": "https://www.walmart.com"
+      },
+      "rating_scale": 5,
+      "warnings": [],
+      "condition": "new",
+      "dimensions": null,
+      "weight": "1.51 lb",
+      "model_number": "HRG53",
+      "manufacturer": "Mattel",
+      "best_seller_badge": null,
+      "deal_badge": "Rollback",
+      "unit_price": null,
+      "shipping_price": null,
+      "delivery": [
+        {
+          "condition": "Order by 2026-12-02T19:00:00.000Z",
+          "date": "2026-12-02T22:59:00.000Z",
+          "price": null,
+          "text": "Shipping, arrives by today to Sacramento, 95829"
+        }
+      ],
+      "return_policy": "Free 90-day returns",
+      "offers_count": 18,
+      "offers_min_price": 15,
+      "rating_distribution": {
+        "1": 3,
+        "2": 1,
+        "3": 3,
+        "4": 6,
+        "5": 87
+      },
+      "review_summary": null,
+      "important_information": [
+        {
+          "name": "State Chemical Disclosure",
+          "value": "NA"
+        }
+      ],
+      "videos": [
+        {
+          "duration_seconds": null,
+          "thumbnail": "https://images.salsify.com/video/upload/s--J3OwHsx6--/c_limit,h_1024,w_1280/vlbgiinfmajtuaapqngx.jpg",
+          "title": null,
+          "url": "https://images.salsify.com/video/upload/q_auto:eco,h_480,c_limit/vlbgiinfmajtuaapqngx.mp4"
+        }
+      ],
+      "canonical_url": "https://www.walmart.com/ip/5020183109",
+      "badges": [
+        "Rollback",
+        "500+ bought since yesterday",
+        "Overall pick"
+      ],
+      "promotions": [
+        "See how to earn a $35 welcome bonus with the OnePay credit card."
+      ],
+      "pickup": {
+        "available": false,
+        "date": null,
+        "store": {
+          "city": "Sacramento",
+          "id": "3081",
+          "name": "Sacramento Supercenter",
+          "postal_code": "95829",
+          "state": "CA"
+        },
+        "text": "Pickup, not available"
+      },
+      "store": {
+        "city": "Sacramento",
+        "id": "3081",
+        "name": "Sacramento Supercenter",
+        "postal_code": "95829",
+        "state": "CA"
+      },
+      "recommended_percentage": 96,
+      "reviews_with_text_count": 63,
+      "review_topics": [],
+      "top_reviews": [
+        {
+          "date": "2026-11-28",
+          "helpful_count": 0,
+          "id": "452020113",
+          "rating": 5,
+          "text": "This is so adorable!! Well worth the money and so unique; perfect for my niece, who loves gymnastics and was signed up for it for a little while.  She will be so excited when she opens this at Christmas!",
+          "title": "Absolutely Worth the Money!",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-27",
+          "helpful_count": 0,
+          "id": "451822633",
+          "rating": 5,
+          "text": "Arrived on time.  My granddaughter will love it.",
+          "title": "Timely Arrival",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-25",
+          "helpful_count": 0,
+          "id": "451559439",
+          "rating": 5,
+          "text": "my niece will like! It has parts a gymnist would like to play and pretend",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-25",
+          "helpful_count": 0,
+          "id": "451495892",
+          "rating": 5,
+          "text": "The product is made of quality material and is human looking",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-24",
+          "helpful_count": 0,
+          "id": "451309236",
+          "rating": 5,
+          "text": "great barbie perfect for the child I have in mind",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-23",
+          "helpful_count": 0,
+          "id": "451133503",
+          "rating": 5,
+          "text": "Very good quality at a low price.",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-23",
+          "helpful_count": 0,
+          "id": "451132275",
+          "rating": 5,
+          "text": "Gift for my Great Granddaughter",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-22",
+          "helpful_count": 0,
+          "id": "451048016",
+          "rating": 5,
+          "text": "Christmas gift",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-21",
+          "helpful_count": 0,
+          "id": "450837335",
+          "rating": 5,
+          "text": "My daughter loves it",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-25",
+          "helpful_count": 0,
+          "id": "451452189",
+          "rating": 1,
+          "text": "Didn't receive my package was delivered to wrong address",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        }
+      ],
+      "top_positive_review": {
+        "date": "2026-11-28",
+        "helpful_count": 0,
+        "id": "452020113",
+        "rating": 5,
+        "text": "This is so adorable!! Well worth the money and so unique; perfect for my niece, who loves gymnastics and was signed up for it for a little while.  She will be so excited when she opens this at Christmas!",
+        "title": "Absolutely Worth the Money!",
+        "unhelpful_count": 0,
+        "verified_purchase": true
+      },
+      "top_negative_review": {
+        "date": "2026-11-14",
+        "helpful_count": 0,
+        "id": "449544461",
+        "rating": 1,
+        "text": "why was package delivered unwrapped it was for a present. it was left by the door open not a good delivery.",
+        "title": null,
+        "unhelpful_count": 0,
+        "verified_purchase": true
+      },
+      "colors": [
+        "Multicolor"
+      ],
+      "infographics": [
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/dfw/84bce68-b442/k2-_a1298913-2019-4358-b0bb-e58dd6fc4c7f.v1.webp"
+        }
+      ],
+      "view_360_images": [],
+      "related_pages": [
+        {
+          "group": "breadcrumb",
+          "name": "Toys",
+          "url": "https://www.walmart.com/cp/toys/4171"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Dolls & Dollhouses",
+          "url": "https://www.walmart.com/cp/dolls-dollhouses/4187"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Barbie Dolls & Dollhouses",
+          "url": "https://www.walmart.com/shop/toy-shop/dolls/barbie"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Barbie Dolls",
+          "url": "https://www.walmart.com/browse/toys/barbie-dolls/4171_4187_1953337_8898526"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Barbie Careers",
+          "url": "https://www.walmart.com/browse/toys/barbie-careers/4171_4187_1953337_8898526_1290769"
+        },
+        {
+          "group": "related",
+          "name": "Barbie Replacement Parts",
+          "url": "https://www.walmart.com/c/kp/barbie-replacement-parts"
+        },
+        {
+          "group": "related",
+          "name": "Barbie Musician Doll & Playset",
+          "url": "https://www.walmart.com/c/kp/barbie-musician-doll-&-playset"
+        },
+        {
+          "group": "related",
+          "name": "Barbie Gymnastics Playset Doll And Accessories",
+          "url": "https://www.walmart.com/c/kp/barbie-gymnastics-playset-doll-and-accessories"
+        },
+        {
+          "group": "related",
+          "name": "Barbie Metal",
+          "url": "https://www.walmart.com/c/kp/barbie-metal"
+        },
+        {
+          "group": "related",
+          "name": "Barbie Teacher Set",
+          "url": "https://www.walmart.com/c/kp/barbie-teacher-set"
+        },
+        {
+          "group": "related",
+          "name": "Barbie Airplane",
+          "url": "https://www.walmart.com/c/kp/barbie-airplane"
+        },
+        {
+          "group": "related",
+          "name": "Barbie Home",
+          "url": "https://www.walmart.com/browse/shop-by-brand/barbie-home/3734780_6107448_2862450_3303414"
+        },
+        {
+          "group": "related",
+          "name": "Barbie Sisters, Friends, & Pets",
+          "url": "https://www.walmart.com/browse/toys/barbie-sisters-friends-pets/4171_4187_1953337_8898526_6830678"
+        },
+        {
+          "group": "related",
+          "name": "Barbie Doll Car",
+          "url": "https://www.walmart.com/browse/toys/barbie-doll-car/4171_4187_1953337_4809844"
+        },
+        {
+          "group": "related",
+          "name": "Barbie Doll Playsets",
+          "url": "https://www.walmart.com/browse/toys/barbie-doll-playsets/4171_4187_1953337_8371277"
+        },
+        {
+          "group": "related",
+          "name": "Barbie Dollhouses & Vehicles",
+          "url": "https://www.walmart.com/browse/toys/barbie-dollhouses-vehicles/4171_4187_1953337_7832421"
+        }
+      ],
+      "page_summary": [
+        {
+          "name": "Easy To Do Flips",
+          "value": "Snap the clip onto Barbie's waist to help her perform flips and cartwheels."
+        },
+        {
+          "name": "Really Holds Her Gear",
+          "value": "The hoops and batons have built-in handles so Barbie can actually hold them."
+        },
+        {
+          "name": "Includes Ten Play Pieces",
+          "value": "Comes with a balance beam, trophy, gym bag, and more for complete storytelling."
+        }
+      ]
+    }
+  },
+  "meta": {
+    "as_of": "2026-12-02T13:38:24.660Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 10053
+  }
+}

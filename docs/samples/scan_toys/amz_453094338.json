@@ -1,0 +1,302 @@
+{
+  "request_id": "13cc59df-d3df-44ea-b633-54c2b4f6beb0",
+  "status": "done",
+  "products": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDc1S1g5TlM3",
+      "title": "Melissa & Doug Top & Bake Wooden Pizza Counter Pretend Play Set",
+      "url": "https://www.amazon.com/dp/B075KX9NS7",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 25.1,
+        "currency": "USD",
+        "text": "$25.10"
+      },
+      "original_price": {
+        "amount": 70.99,
+        "currency": "USD",
+        "text": "$70.99"
+      },
+      "rating": 4.8,
+      "review_count": 7900,
+      "image_url": "https://m.media-amazon.com/images/I/71dmCkrd4hL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENKTksyRjQ4",
+      "title": "WOODMAM Wooden Pizza Toy, 48 PCS Montessori Pretend Play Food for Ages 3+",
+      "url": "https://www.amazon.com/dp/B0CJNK2F48",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 39.99,
+        "currency": "USD",
+        "text": "$39.99"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 1000,
+      "image_url": "https://m.media-amazon.com/images/I/81Kmxje7LtL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENZR1cyNFdK",
+      "title": "Wooden Cookie Play Food Set for Kids Kitchen Accessories Food Toys",
+      "url": "https://www.amazon.com/dp/B0CYGW24WJ",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 21.99,
+        "currency": "USD",
+        "text": "$21.99"
+      },
+      "original_price": {
+        "amount": 31.99,
+        "currency": "USD",
+        "text": "$31.99"
+      },
+      "rating": 4.8,
+      "review_count": 2800,
+      "image_url": "https://m.media-amazon.com/images/I/81fLBSG7vNL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDk1MlZaUlQy",
+      "title": "Play Kitchen Accessories, Wooden Play Food, Cooking Set with Stainless Steel Cookware Pots and Pans Utensils, Apron, Chef Hat, ​Cutting Food Kitchen Playset for Girls and Boys",
+      "url": "https://www.amazon.com/dp/B0952VZRT2",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 26.99,
+        "currency": "USD",
+        "text": "$26.99"
+      },
+      "original_price": {
+        "amount": 29.96,
+        "currency": "USD",
+        "text": "$29.96"
+      },
+      "rating": 4.7,
+      "review_count": 1600,
+      "image_url": "https://m.media-amazon.com/images/I/81FOpSXbw+L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDhIOERUMzJD",
+      "title": "Tiny Land Play Kitchen for Kids – Real Lights, Sounds & Adjustable Height",
+      "url": "https://www.amazon.com/dp/B08H8DT32C",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 129.99,
+        "currency": "USD",
+        "text": "$129.99"
+      },
+      "original_price": {
+        "amount": 149.99,
+        "currency": "USD",
+        "text": "$149.99"
+      },
+      "rating": 4.6,
+      "review_count": 2200,
+      "image_url": "https://m.media-amazon.com/images/I/712xWlkXXRL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEJCVlBOU0tI",
+      "title": "Tiny Land Play Kitchen for Kids – Modern Home Design with Fabric Curtains",
+      "url": "https://www.amazon.com/dp/B0BBVPNSKH",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 189.99,
+        "currency": "USD",
+        "text": "$189.99"
+      },
+      "original_price": {
+        "amount": 229.99,
+        "currency": "USD",
+        "text": "$229.99"
+      },
+      "rating": 4.5,
+      "review_count": 2800,
+      "image_url": "https://m.media-amazon.com/images/I/71Au-iBg+oL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMERLNUdZRkY0",
+      "title": "Tiny Land Wooden Play Kitchen for Toddlers, Compact Cream Pretend Play Set",
+      "url": "https://www.amazon.com/dp/B0DK5GYFF4",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 79.99,
+        "currency": "USD",
+        "text": "$79.99"
+      },
+      "original_price": {
+        "amount": 99.99,
+        "currency": "USD",
+        "text": "$99.99"
+      },
+      "rating": 4.5,
+      "review_count": 555,
+      "image_url": "https://m.media-amazon.com/images/I/715tG64FcSL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEM2TUQyNFo3",
+      "title": "Tiny Land Wooden Play Kitchen for Kids with Toy Storage for Pretend Play",
+      "url": "https://www.amazon.com/dp/B0C6MD24Z7",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 169.99,
+        "currency": "USD",
+        "text": "$169.99"
+      },
+      "original_price": {
+        "amount": 189.99,
+        "currency": "USD",
+        "text": "$189.99"
+      },
+      "rating": 4.6,
+      "review_count": 719,
+      "image_url": "https://m.media-amazon.com/images/I/816vUvDrGYL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEc2MlhTMlpL",
+      "title": "Wooden Pizza Toy, Wooden Pizza Counter Playset with Bake Oven, Montessori Pretend Play Toys, Play Food and Accessories, Cooking Pretend Play Toys for Boys Girls Age 3+",
+      "url": "https://www.amazon.com/dp/B0G62XS2ZK",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 33.99,
+        "currency": "USD",
+        "text": "$33.99"
+      },
+      "original_price": null,
+      "rating": 4.4,
+      "review_count": 72,
+      "image_url": "https://m.media-amazon.com/images/I/81Vx15xc31L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAxNDZLMEk2",
+      "title": "Melissa & Doug Slice & Bake Cookie Set Wooden Pretend Play Food Toys",
+      "url": "https://www.amazon.com/dp/B00146K0I6",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 21.13,
+        "currency": "USD",
+        "text": "$21.13"
+      },
+      "original_price": {
+        "amount": 30.99,
+        "currency": "USD",
+        "text": "$30.99"
+      },
+      "rating": 4.9,
+      "review_count": 18400,
+      "image_url": "https://m.media-amazon.com/images/I/71Go-ywlovL.jpg",
+      "availability": null,
+      "sponsored": false
+    }
+  ],
+  "sponsored": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAwTlY5Rzg4",
+      "title": "Melissa & Doug Wooden Cutting Fruit",
+      "url": "https://www.amazon.com/dp/B000NV9G88",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 21.65,
+        "currency": "USD",
+        "text": "$21.65"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 10500,
+      "image_url": "https://m.media-amazon.com/images/I/8120LCgtq8L.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZLWTgyMUw1",
+      "title": "Kids Play Kitchen, Large Wooden Toy Kitchen Set with 41Pcs Food & Cookware",
+      "url": "https://www.amazon.com/dp/B0FKY821L5",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 139.99,
+        "currency": "USD",
+        "text": "$139.99"
+      },
+      "original_price": null,
+      "rating": 3.9,
+      "review_count": 89,
+      "image_url": "https://m.media-amazon.com/images/I/71KpIp+sEaL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZLR1o5UFFN",
+      "title": "Wooden Ice Cream Toy, Ice Cream Counter Playset with Apron for Kids",
+      "url": "https://www.amazon.com/dp/B0FKGZ9PQM",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 29.99,
+        "currency": "USD",
+        "text": "$29.99"
+      },
+      "original_price": null,
+      "rating": 4.6,
+      "review_count": 164,
+      "image_url": "https://m.media-amazon.com/images/I/81Ycu2x-EaL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEYxOTdTMTFS",
+      "title": "Kids Play Kitchen Toys, Kids BBQ Grill Playset, Play Grill Toys",
+      "url": "https://www.amazon.com/dp/B0F197S11R",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 45.99,
+        "currency": "USD",
+        "text": "$45.99"
+      },
+      "original_price": null,
+      "rating": 4.5,
+      "review_count": 376,
+      "image_url": "https://m.media-amazon.com/images/I/81P41HF+1VL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEQ1NDJDUFdO",
+      "title": "6 Pcs Play Restaurant Menus for Kids Pretend Restaurant Order Pad Food Menu",
+      "url": "https://www.amazon.com/dp/B0D542CPWN",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 14.99,
+        "currency": "USD",
+        "text": "$14.99"
+      },
+      "original_price": null,
+      "rating": 4.5,
+      "review_count": 97,
+      "image_url": "https://m.media-amazon.com/images/I/81+QXHylRrL.jpg",
+      "availability": null,
+      "sponsored": true
+    }
+  ],
+  "next_cursor": null,
+  "meta": {
+    "as_of": "2026-12-02T13:31:10.712Z",
+    "country": "US",
+    "credits_used": 5,
+    "credits_left": 10078
+  }
+}

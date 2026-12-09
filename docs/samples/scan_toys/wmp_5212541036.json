@@ -1,0 +1,725 @@
+{
+  "request_id": "4f484878-e27a-4d89-aa4c-81df43832bdd",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvQmFyYmllLVNraXBwZXItQmFieXNpdHRlci1Eb2xsLXdpdGgtVHdpbi1OdXJzZXJ5LVBsYXlzZXQtd2l0aC1DcmliLVN3aW5nLVNlZS1TYXctQWNjZXNzb3JpZXMvNTIxMjU0MTAzNg",
+    "title": "Barbie Skipper Babysitter Doll with Twin Nursery Playset with Crib, Swing, See-Saw & Accessories",
+    "url": "https://www.walmart.com/ip/Barbie-Skipper-Babysitter-Doll-with-Twin-Nursery-Playset-with-Crib-Swing-See-Saw-Accessories/5212541036",
+    "shop": "walmart.com",
+    "price": {
+      "amount": 15,
+      "currency": "USD",
+      "text": "$15.00"
+    },
+    "original_price": {
+      "amount": 32.39,
+      "currency": "USD",
+      "text": "$32.39"
+    },
+    "rating": 4.6,
+    "review_count": 1260,
+    "image_url": "https://i5.walmartimages.com/seo/Barbie-Skipper-Babysitter-Doll-with-Twin-Nursery-Playset-with-Crib-Swing-See-Saw-Accessories_13466541-1a18-4b64-866a-8d70b0d0740d.7c8e76eb61ee6c285c91672f74176a9d.jpeg",
+    "availability": "in_stock",
+    "sponsored": null,
+    "details": {
+      "brand": "Barbie",
+      "category_path": [
+        "Toys",
+        "Dolls & Dollhouses",
+        "Barbie Dolls & Dollhouses",
+        "Barbie Doll Playsets"
+      ],
+      "description": "It's double the fun and cuteness with this Barbie twinning nursery playset! Skipper -- the teenage sister of Barbie -- has two of everything to babysit the twin dolls, both wearing removable diapers. There's a crib for two that really rocks, a rainbow swing with a seat for the twins, a bouncing baby see-saw, and a play arch that can fit on the crib or used on the ground. With additional accessories like bottles, blankets, bibs, toy trains, and teddy bears, Skipper has everything she needs to take care of the adorable twins! Doll cannot stand alone. Colors and decorations may vary.",
+      "feature_bullets": [
+        "It's double the fun and cuteness with this Barbie Skipper Twin Nursery playset!",
+        "Skipper doll is included along with twin baby dolls, nursery furniture like a crib, see-saw, play arch, rainbow swing and 10 accessories!",
+        "There's a crib that sleeps two and really rocks, a swing made for the twin babies, and a bouncing baby see-saw!",
+        "A play arch fits on the crib or can be used on the ground for more 2-in-1 play!",
+        "Skipper doll has double of everything to babysit the twin dolls -- like 2 bottles, 2 blankets, 2 bibs, 2 toys, and more!",
+        "Kids can play out adventures with these Skipper's Babysitting Inc. playsets!"
+      ],
+      "price_min": null,
+      "price_max": null,
+      "discount_label": "SAVE $17.39",
+      "stock": null,
+      "sold_count": null,
+      "sold_count_basis": null,
+      "identifiers": [
+        {
+          "type": "walmart_item_id",
+          "value": "5212541036"
+        },
+        {
+          "type": "gtin",
+          "value": "194735234639"
+        },
+        {
+          "type": "mpn",
+          "value": "HXM99"
+        }
+      ],
+      "specs_raw": [
+        {
+          "name": "Brand",
+          "value": "Barbie"
+        },
+        {
+          "name": "Character",
+          "value": "Skipper"
+        },
+        {
+          "name": "Age group",
+          "value": "Child"
+        },
+        {
+          "name": "Age range",
+          "value": "4 - 12 Years"
+        },
+        {
+          "name": "Weight",
+          "value": "1.89 lb"
+        },
+        {
+          "name": "Media franchise",
+          "value": "Barbie"
+        },
+        {
+          "name": "Theme",
+          "value": "Friendship, Family, Babsitting, Nurturing"
+        },
+        {
+          "name": "Minimum recommended age",
+          "value": "4 years"
+        },
+        {
+          "name": "Maximum recommended age",
+          "value": "12 years"
+        },
+        {
+          "name": "Batteries req",
+          "value": "N"
+        },
+        {
+          "name": "Piece count",
+          "value": "17"
+        },
+        {
+          "name": "Color",
+          "value": "Multicolor"
+        },
+        {
+          "name": "Product line",
+          "value": "BARBIE FAMILY"
+        },
+        {
+          "name": "Manufacturer",
+          "value": "Mattel"
+        },
+        {
+          "name": "Is collectible",
+          "value": "Y"
+        },
+        {
+          "name": "Retail packaging",
+          "value": "Collection"
+        },
+        {
+          "name": "Occasion",
+          "value": "Birthday, Christmas, Holiday, Gift, Easter"
+        },
+        {
+          "name": "Global brand license",
+          "value": "Barbie"
+        },
+        {
+          "name": "Compatibility",
+          "value": "Barbie"
+        },
+        {
+          "name": "Material",
+          "value": "Plastic"
+        },
+        {
+          "name": "Has written warranty",
+          "value": "No"
+        },
+        {
+          "name": "Character group",
+          "value": "Barbie"
+        }
+      ],
+      "images": [
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/seo/Barbie-Skipper-Babysitter-Doll-with-Twin-Nursery-Playset-with-Crib-Swing-See-Saw-Accessories_13466541-1a18-4b64-866a-8d70b0d0740d.7c8e76eb61ee6c285c91672f74176a9d.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/24d7801a-91b2-4676-8a38-429233ee03fb.44baf6fff7d6f3e15932c01ce24900ff.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/df6e0e80-edbe-43bf-8858-d080229e92f8.c7d0e200d88c5445411466a26305f6e5.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/b72347cd-5bbe-40d3-b1ba-f884fdc98414.b340651cf4fa65aae93e6665509a8f96.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/f38954c0-1284-404c-b1bf-6044ff3aeee0.1b766acaf61d8a78406626640cbb931c.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/af7870e7-e3ed-4770-a4b9-eef4ec719d52.bb56fdd766dded8d54a853e747db5a4a.jpeg"
+        }
+      ],
+      "image_count": 6,
+      "option_names": [
+        "Count"
+      ],
+      "variant_count": 1,
+      "variants": [
+        {
+          "available": true,
+          "discount_label": null,
+          "final_price": 15,
+          "id": "5212541036",
+          "image_url": "https://i5.walmartimages.com/seo/Barbie-Skipper-Babysitter-Doll-with-Twin-Nursery-Playset-with-Crib-Swing-See-Saw-Accessories_13466541-1a18-4b64-866a-8d70b0d0740d.7c8e76eb61ee6c285c91672f74176a9d.jpeg",
+          "name": "1",
+          "options": {
+            "Count": "1"
+          },
+          "price_before_discount": null,
+          "sku": "0X74Q2690QLN",
+          "stock": null
+        }
+      ],
+      "seller": {
+        "id": "F55CDC31AB754BB68FE0B39041159D63",
+        "name": "Walmart.com",
+        "rating": null,
+        "review_count": null,
+        "type": "official",
+        "url": "https://www.walmart.com"
+      },
+      "rating_scale": 5,
+      "warnings": [],
+      "condition": "new",
+      "dimensions": null,
+      "weight": "1.89 lb",
+      "model_number": "HXM99",
+      "manufacturer": "Mattel",
+      "best_seller_badge": null,
+      "deal_badge": "Rollback",
+      "unit_price": null,
+      "shipping_price": null,
+      "delivery": [
+        {
+          "condition": "Order by 2026-12-02T19:00:00.000Z",
+          "date": "2026-12-02T22:59:00.000Z",
+          "price": null,
+          "text": "Shipping, arrives by today to Sacramento, 95829"
+        },
+        {
+          "condition": null,
+          "date": "2026-12-02T17:00:00.000Z",
+          "price": "$7.95",
+          "text": "Delivery from store to Sacramento, 95829"
+        }
+      ],
+      "return_policy": "Free 90-day returns",
+      "offers_count": 24,
+      "offers_min_price": 15,
+      "rating_distribution": {
+        "1": 5,
+        "2": 2,
+        "3": 2,
+        "4": 8,
+        "5": 83
+      },
+      "review_summary": "Accessories: Includes many small items for play.\nValue For Money: Offers lower prices than similar products.\nGift: Ideal for kids aged 3+ and special occasions.\nTwin Dolls: Comes with two dolls and matching accessories.\nEase Of Assembly: Comes with everything needed for minimal assembly.\nPosable Legs: The doll's limbs stiffen and snap during normal handling.",
+      "important_information": [
+        {
+          "name": "Warranty",
+          "value": "None"
+        }
+      ],
+      "videos": [
+        {
+          "duration_seconds": null,
+          "thumbnail": null,
+          "title": null,
+          "url": "https://content.syndigo.com/asset/c527ef40-3feb-4827-8745-6df343a21ab4/videos/1080.mp4"
+        }
+      ],
+      "canonical_url": "https://www.walmart.com/ip/5212541036",
+      "badges": [
+        "Rollback",
+        "1K+ bought since yesterday",
+        "Overall pick"
+      ],
+      "promotions": [
+        "See how to earn a $35 welcome bonus with the OnePay credit card."
+      ],
+      "pickup": {
+        "available": true,
+        "date": "2026-12-02T09:00:00.000-08:00",
+        "store": {
+          "city": "Sacramento",
+          "id": "3081",
+          "name": "Sacramento Supercenter",
+          "postal_code": "95829",
+          "state": "CA"
+        },
+        "text": "Pickup, today"
+      },
+      "store": {
+        "city": "Sacramento",
+        "id": "3081",
+        "name": "Sacramento Supercenter",
+        "postal_code": "95829",
+        "state": "CA"
+      },
+      "recommended_percentage": 97,
+      "reviews_with_text_count": 207,
+      "review_topics": [
+        {
+          "mentions": 26,
+          "name": "Accessories",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": "Includes many small items for play."
+        },
+        {
+          "mentions": 26,
+          "name": "Value For Money",
+          "rating": 4.2,
+          "sentiment": "positive",
+          "summary": "Offers lower prices than similar products."
+        },
+        {
+          "mentions": 20,
+          "name": "Gift",
+          "rating": 4.8,
+          "sentiment": "positive",
+          "summary": "Ideal for kids aged 3+ and special occasions."
+        },
+        {
+          "mentions": 13,
+          "name": "Build Quality",
+          "rating": 4.6,
+          "sentiment": "positive",
+          "summary": null
+        },
+        {
+          "mentions": 12,
+          "name": "Twin Dolls",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": "Comes with two dolls and matching accessories."
+        },
+        {
+          "mentions": 10,
+          "name": "For Girls",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 10,
+          "name": "Ease Of Assembly",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": "Comes with everything needed for minimal assembly."
+        },
+        {
+          "mentions": 6,
+          "name": "Packaging",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 6,
+          "name": "Baby Bottle",
+          "rating": 4.2,
+          "sentiment": "positive",
+          "summary": null
+        },
+        {
+          "mentions": 4,
+          "name": "Posable Legs",
+          "rating": 5,
+          "sentiment": "negative",
+          "summary": "The doll's limbs stiffen and snap during normal handling."
+        },
+        {
+          "mentions": 4,
+          "name": "Hair Styling",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": null
+        },
+        {
+          "mentions": 4,
+          "name": "Creativity",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": null
+        },
+        {
+          "mentions": 4,
+          "name": "Bib",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 3,
+          "name": "Durability",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 3,
+          "name": "Skipper Doll",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        }
+      ],
+      "top_reviews": [
+        {
+          "date": "2026-11-26",
+          "helpful_count": 0,
+          "id": "451694146",
+          "rating": 5,
+          "text": "super cute baby sitting doll. babies are bigger than i thought",
+          "title": "great deal for babies",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-26",
+          "helpful_count": 0,
+          "id": "451706562",
+          "rating": 5,
+          "text": "My Barbie obsessed daughter loves this set!",
+          "title": "So cute.",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-29",
+          "helpful_count": 0,
+          "id": "452264600",
+          "rating": 5,
+          "text": "My granddaughter will love this.",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-20",
+          "helpful_count": 0,
+          "id": "450696645",
+          "rating": 5,
+          "text": "Great grandchildren love these.\nages 5, 6 %26 8",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-20",
+          "helpful_count": 0,
+          "id": "450658993",
+          "rating": 5,
+          "text": "I know my great niece is gonna love it! I actually ordered the wrong thing but definitely keeping it for her.",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-19",
+          "helpful_count": 0,
+          "id": "450557015",
+          "rating": 5,
+          "text": "Barbie Skipper babysitter playset is absolutely cute! The twins are adorable with all the extra little toys my 5yo daughter is obsessed with this playset! Highly recommend buying this set.",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-19",
+          "helpful_count": 0,
+          "id": "450422824",
+          "rating": 5,
+          "text": "This was an item my granddaughter wanted for Christmas.  This price was the lowest I have seen for it.",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-16",
+          "helpful_count": 0,
+          "id": "449849893",
+          "rating": 5,
+          "text": "Purchased on sale so it was an excellent purchase for the little in my life",
+          "title": "Perfect for the price",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-19",
+          "helpful_count": 0,
+          "id": "450421678",
+          "rating": 4,
+          "text": "Looks like I got the ugliest one off the shelf. I hope it was the last one and that's why they gave me such a mangled box. It's Christmas time, this is very obviously a gift.",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-27",
+          "helpful_count": 0,
+          "id": "451896345",
+          "rating": 1,
+          "text": "this was not in my delivery. I only received the popcorn tin.",
+          "title": "missing delivery item.",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        }
+      ],
+      "top_positive_review": {
+        "date": "2026-11-07",
+        "helpful_count": 0,
+        "id": "448351816",
+        "rating": 5,
+        "text": "It looks fine. I ordered it for a granddaughter. Her mother sent the link to me. So I have no idea about this style, but it looks pretty, and it was a good buy",
+        "title": null,
+        "unhelpful_count": 0,
+        "verified_purchase": true
+      },
+      "top_negative_review": {
+        "date": "2025-12-20",
+        "helpful_count": 0,
+        "id": "409551472",
+        "rating": 1,
+        "text": "was a Christmas present for my daughter that i got on sale. waited a week for it to come for ontrac the people that deliver this from this third party place to drop it off at the wrong house in the wrong town. then to be told by walmart that they wont just replace the order. they just want to refuns me the money because they dont want to honor the sale i got and they want me to pay almost 40 bucks for it. 👌",
+        "title": null,
+        "unhelpful_count": 0,
+        "verified_purchase": true
+      },
+      "colors": [
+        "Multicolor"
+      ],
+      "infographics": [
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/dfw/84bce68-1e64/k2-_a1075488-0657-4162-8e3f-512106e69f2d.v1.webp"
+        }
+      ],
+      "view_360_images": [
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_1.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_2.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_3.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_4.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_5.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_6.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_7.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_8.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_9.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_10.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_11.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_12.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_13.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_14.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_15.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_16.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_17.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_18.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_19.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_20.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_21.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_22.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_23.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/5249274c-76b3-4dd5-8f17-295af08a6733_360_store_merchant_24.jpg"
+        }
+      ],
+      "related_pages": [
+        {
+          "group": "breadcrumb",
+          "name": "Toys",
+          "url": "https://www.walmart.com/cp/toys/4171"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Dolls & Dollhouses",
+          "url": "https://www.walmart.com/cp/dolls-dollhouses/4187"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Barbie Dolls & Dollhouses",
+          "url": "https://www.walmart.com/shop/toy-shop/dolls/barbie"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Barbie Doll Playsets",
+          "url": "https://www.walmart.com/browse/toys/barbie-doll-playsets/4171_4187_1953337_8371277"
+        },
+        {
+          "group": "related",
+          "name": "Skipper Doll Vintage",
+          "url": "https://www.walmart.com/c/kp/skipper-doll-vintage"
+        },
+        {
+          "group": "related",
+          "name": "Stacie And Skipper Dolls",
+          "url": "https://www.walmart.com/c/kp/stacie-and-skipper-dolls"
+        },
+        {
+          "group": "related",
+          "name": "Babysitter Barbie",
+          "url": "https://www.walmart.com/c/kp/babysitter-barbie"
+        },
+        {
+          "group": "related",
+          "name": "Barbie Skipper Dolls",
+          "url": "https://www.walmart.com/c/kp/Barbie-Skipper-dolls"
+        },
+        {
+          "group": "related",
+          "name": "Baby Barbie",
+          "url": "https://www.walmart.com/c/kp/baby-barbie"
+        },
+        {
+          "group": "related",
+          "name": "Barbie Baby",
+          "url": "https://www.walmart.com/c/kp/barbie-baby"
+        },
+        {
+          "group": "related",
+          "name": "Barbie Home",
+          "url": "https://www.walmart.com/browse/shop-by-brand/barbie-home/3734780_6107448_2862450_3303414"
+        },
+        {
+          "group": "related",
+          "name": "Barbie Sisters, Friends, & Pets",
+          "url": "https://www.walmart.com/browse/toys/barbie-sisters-friends-pets/4171_4187_1953337_8898526_6830678"
+        },
+        {
+          "group": "related",
+          "name": "Barbie Doll Car",
+          "url": "https://www.walmart.com/browse/toys/barbie-doll-car/4171_4187_1953337_4809844"
+        },
+        {
+          "group": "related",
+          "name": "Barbie Dollhouses & Vehicles",
+          "url": "https://www.walmart.com/browse/toys/barbie-dollhouses-vehicles/4171_4187_1953337_7832421"
+        },
+        {
+          "group": "related",
+          "name": "Barbie Camper",
+          "url": "https://www.walmart.com/browse/toys/barbie-camper/4171_4187_1953337_3965888"
+        }
+      ],
+      "page_summary": [
+        {
+          "name": "Comes With Three Dolls",
+          "value": "Includes Skipper and twin baby dolls so kids can start playing right away."
+        },
+        {
+          "name": "Furniture That Actually Moves",
+          "value": "The crib rocks, the see-saw bounces, and the swing holds both twins."
+        },
+        {
+          "name": "Double of Every Accessory",
+          "value": "Includes two bottles, blankets, and bibs so both twins are taken care of."
+        },
+        {
+          "name": "Two-Way Play Arch",
+          "value": "The toy arch easily clips onto the crib or sits on the floor."
+        }
+      ]
+    }
+  },
+  "meta": {
+    "as_of": "2026-12-02T13:36:19.698Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 10061
+  }
+}

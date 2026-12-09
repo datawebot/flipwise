@@ -1,0 +1,282 @@
+{
+  "request_id": "34a392e3-f50a-4800-b25d-704e2eec4265",
+  "status": "done",
+  "products": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEJMSlJEVERK",
+      "title": "Barbie Skipper Babysitters Inc Ultimate Daycare Playset",
+      "url": "https://www.amazon.com/dp/B0BLJRDTDJ",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 27.49,
+        "currency": "USD",
+        "text": "$27.49"
+      },
+      "original_price": {
+        "amount": 39.97,
+        "currency": "USD",
+        "text": "$39.97"
+      },
+      "rating": 4.8,
+      "review_count": 887,
+      "image_url": "https://m.media-amazon.com/images/I/71vlD7R4ywL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEI2MjZRRjE4",
+      "title": "Barbie Skipper Babysitters, Inc. Crib Playset with Doll, Baby Doll with Sleepy Eyes, Furniture & Accessories",
+      "url": "https://www.amazon.com/dp/B0B626QF18",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 21.28,
+        "currency": "USD",
+        "text": "$21.28"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 1800,
+      "image_url": "https://m.media-amazon.com/images/I/61lT+TJOBKL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDdOQzc5M1hL",
+      "title": "Barbie Skipper Babysitters Inc Dolls & Playset, Nap 'n Nurture Nursery, Skipper Doll, Baby Doll, Crib & 10+ Accessories, Working Toy Bouncer",
+      "url": "https://www.amazon.com/dp/B07NC793XK",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 107.17,
+        "currency": "USD",
+        "text": "$107.17"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 17100,
+      "image_url": "https://m.media-amazon.com/images/I/71pwCua4SML.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEI2Mjc5SFJN",
+      "title": "Barbie Skipper Babysitters Inc Baby Small Doll & Accessories",
+      "url": "https://www.amazon.com/dp/B0B6279HRM",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 9.99,
+        "currency": "USD",
+        "text": "$9.99"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 1700,
+      "image_url": "https://m.media-amazon.com/images/I/514mjDtm-BL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZKVFEzUlQz",
+      "title": "Barbie Careers Baby Doctor Dolls, Playset, and Accessories",
+      "url": "https://www.amazon.com/dp/B0FJTQ3RT3",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 12.79,
+        "currency": "USD",
+        "text": "$12.79"
+      },
+      "original_price": {
+        "amount": 19.99,
+        "currency": "USD",
+        "text": "$19.99"
+      },
+      "rating": 4.9,
+      "review_count": 625,
+      "image_url": "https://m.media-amazon.com/images/I/71cQUInz92L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZKVE01Rk5U",
+      "title": "​Barbie Skipper Babysitters Inc. Playset with Brunette Doll",
+      "url": "https://www.amazon.com/dp/B0FJTM5FNT",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 19.99,
+        "currency": "USD",
+        "text": "$19.99"
+      },
+      "original_price": null,
+      "rating": 4.9,
+      "review_count": 100,
+      "image_url": "https://m.media-amazon.com/images/I/71gqbpipzYL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEhONk5CVlNS",
+      "title": "Replacement Twins Baby Swing Barbie Doll Skipper Babysitting Playset HXM99",
+      "url": "https://www.amazon.com/dp/B0HN6NBVSR",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 19.99,
+        "currency": "USD",
+        "text": "$19.99"
+      },
+      "original_price": null,
+      "rating": null,
+      "review_count": null,
+      "image_url": "https://m.media-amazon.com/images/I/51vuCnzQY+L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENCTk5TQjZD",
+      "title": "Barbie Skipper Doll & Playset with Accessories, Babysitting Set Themed to Mealtime, Color-Change Toy Play",
+      "url": "https://www.amazon.com/dp/B0CBNNSB6C",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 20.49,
+        "currency": "USD",
+        "text": "$20.49"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 888,
+      "image_url": "https://m.media-amazon.com/images/I/71mxOl6SanL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMERZSjRNOU1M",
+      "title": "ebuddy Family Dolls Playset with Slide Swing and Baby Stroller - 7 People, Pets & Accessories for 3-12 Years Old Toddler Gift",
+      "url": "https://www.amazon.com/dp/B0DYJ4M9ML",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 30.99,
+        "currency": "USD",
+        "text": "$30.99"
+      },
+      "original_price": null,
+      "rating": 4,
+      "review_count": 739,
+      "image_url": "https://m.media-amazon.com/images/I/81Xl1UGNoaL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMERNV0g3NDdW",
+      "title": "Barbie Chelsea Toy Dollhouse and House Accessories",
+      "url": "https://www.amazon.com/dp/B0DMWH747V",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 38.99,
+        "currency": "USD",
+        "text": "$38.99"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 1300,
+      "image_url": "https://m.media-amazon.com/images/I/81k4j-LlpHL.jpg",
+      "availability": null,
+      "sponsored": false
+    }
+  ],
+  "sponsored": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEgyWFpDMlla",
+      "title": "96 Pcs Doll Playset with Doll, Clothes and Accessories Set",
+      "url": "https://www.amazon.com/dp/B0H2XZC2YZ",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 27.99,
+        "currency": "USD",
+        "text": "$27.99"
+      },
+      "original_price": {
+        "amount": 29.99,
+        "currency": "USD",
+        "text": "$29.99"
+      },
+      "rating": 4.5,
+      "review_count": 585,
+      "image_url": "https://m.media-amazon.com/images/I/81I1vIEfdVL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEg0UU42UFZC",
+      "title": "Family Dolls Playset Include Total 6pcs People: 11.5 inch Pregnant Mom, Dad, a Small Baby in Mommy's Tummy and Two Kids,one Baby with Accessories Like Pets, Swing, Slid Present for Kids 3+",
+      "url": "https://www.amazon.com/dp/B0H4QN6PVB",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 32.99,
+        "currency": "USD",
+        "text": "$32.99"
+      },
+      "original_price": null,
+      "rating": 4.1,
+      "review_count": 12,
+      "image_url": "https://m.media-amazon.com/images/I/81FQf7SetTL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMERSRlRLUk4x",
+      "title": "Dolls Family Playset with Baby Stroller Set- 6 People, Pets & Accessories for 3-12 Years Old | Toddler Gift with Pregnant Mom, Dad, 3 Kids, Dogs, and Interactive Play",
+      "url": "https://www.amazon.com/dp/B0DRFTKRN1",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 36.99,
+        "currency": "USD",
+        "text": "$36.99"
+      },
+      "original_price": null,
+      "rating": 4,
+      "review_count": 327,
+      "image_url": "https://m.media-amazon.com/images/I/81IBQ2uaQrL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEJaR1g5Q1I4",
+      "title": "150 Pcs Doll Clothes and Accessories with Doll,Doll Playset for Girls",
+      "url": "https://www.amazon.com/dp/B0BZGX9CR8",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 19.99,
+        "currency": "USD",
+        "text": "$19.99"
+      },
+      "original_price": null,
+      "rating": 4.4,
+      "review_count": 3100,
+      "image_url": "https://m.media-amazon.com/images/I/A1yogLhE3QL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEdDOVpYS0w0",
+      "title": "Rainbow High Jr. High Bestie Babysitters – Stella Monroe, 9” Fashion Doll",
+      "url": "https://www.amazon.com/dp/B0GC9ZXKL4",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 22.99,
+        "currency": "USD",
+        "text": "$22.99"
+      },
+      "original_price": null,
+      "rating": 5,
+      "review_count": 49,
+      "image_url": "https://m.media-amazon.com/images/I/81ScvTv6fqL.jpg",
+      "availability": null,
+      "sponsored": true
+    }
+  ],
+  "next_cursor": null,
+  "meta": {
+    "as_of": "2026-12-02T13:36:45.723Z",
+    "country": "US",
+    "credits_used": 5,
+    "credits_left": 10056
+  }
+}

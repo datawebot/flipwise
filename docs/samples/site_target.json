@@ -1,0 +1,19 @@
+{
+  "site": "target.com",
+  "site_reachable": true,
+  "search": {
+    "available": true,
+    "credits": 5,
+    "store_endpoint": true,
+    "shopping_search": true
+  },
+  "product": {
+    "available": true,
+    "credits": 1
+  },
+  "catalog": {
+    "available": false,
+    "credits": null
+  },
+  "raw_available": true
+}

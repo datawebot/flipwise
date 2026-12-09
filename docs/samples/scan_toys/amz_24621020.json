@@ -1,0 +1,310 @@
+{
+  "request_id": "392c5f9c-5f2c-419b-8471-5c0ff40a316c",
+  "status": "done",
+  "products": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAwMDk2UUpR",
+      "title": "Melissa & Doug Farm Wooden Cube Puzzle with Storage Tray",
+      "url": "https://www.amazon.com/dp/B000096QJQ",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 8.53,
+        "currency": "USD",
+        "text": "$8.53"
+      },
+      "original_price": {
+        "amount": 17.99,
+        "currency": "USD",
+        "text": "$17.99"
+      },
+      "rating": 4.4,
+      "review_count": 7600,
+      "image_url": "https://m.media-amazon.com/images/I/71yhFRwujTL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAwRlVMT0JF",
+      "title": "Melissa & Doug Pets Wooden Cube Puzzle With Storage Tray (16 pcs)",
+      "url": "https://www.amazon.com/dp/B000FULOBE",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 12.99,
+        "currency": "USD",
+        "text": "$12.99"
+      },
+      "original_price": {
+        "amount": 17.99,
+        "currency": "USD",
+        "text": "$17.99"
+      },
+      "rating": 4.4,
+      "review_count": 1200,
+      "image_url": "https://m.media-amazon.com/images/I/81cMYmkuZcL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEJXMVpNN1JY",
+      "title": "Melissa & Doug National Parks Alphabet & Animals 24-Piece Cube Puzzle (Everglades, Arches, Yellowstone) - FSC Certified",
+      "url": "https://www.amazon.com/dp/B0BW1ZM7RX",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 19.21,
+        "currency": "USD",
+        "text": "$19.21"
+      },
+      "original_price": {
+        "amount": 24.99,
+        "currency": "USD",
+        "text": "$24.99"
+      },
+      "rating": 4.6,
+      "review_count": 112,
+      "image_url": "https://m.media-amazon.com/images/I/71jPEstQ43L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZKWk1LVkJZ",
+      "title": "Fisher-Price Wood Farm Blocks Puzzle Toddler Toy",
+      "url": "https://www.amazon.com/dp/B0FJZMKVBY",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 10.49,
+        "currency": "USD",
+        "text": "$10.49"
+      },
+      "original_price": {
+        "amount": 21.99,
+        "currency": "USD",
+        "text": "$21.99"
+      },
+      "rating": 4.8,
+      "review_count": 29,
+      "image_url": "https://m.media-amazon.com/images/I/71fmVQWeeKL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDhYVFI0WldU",
+      "title": "Melissa & Doug Blue's Clues & You! Wooden Cube Puzzle (16 Pieces)",
+      "url": "https://www.amazon.com/dp/B08XTR4ZWT",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 13.4,
+        "currency": "USD",
+        "text": "$13.40"
+      },
+      "original_price": null,
+      "rating": 4.7,
+      "review_count": 1500,
+      "image_url": "https://m.media-amazon.com/images/I/5158g1bYWqL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAyOU5GU01R",
+      "title": "Melissa & Doug Farm Animals Wooden Sound Peg Puzzle 8-Piece Set",
+      "url": "https://www.amazon.com/dp/B0029NFSMQ",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 10.49,
+        "currency": "USD",
+        "text": "$10.49"
+      },
+      "original_price": {
+        "amount": 18.99,
+        "currency": "USD",
+        "text": "$18.99"
+      },
+      "rating": 4.4,
+      "review_count": 6800,
+      "image_url": "https://m.media-amazon.com/images/I/81N2GQfA+2L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENGVkdHUUxG",
+      "title": "Jumbo Floor Puzzle for Kids,48 Piece Farm Animal Jigsaw Puzzle Ages 3-8",
+      "url": "https://www.amazon.com/dp/B0CFVGGQLF",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 20.89,
+        "currency": "USD",
+        "text": "$20.89"
+      },
+      "original_price": {
+        "amount": 21.99,
+        "currency": "USD",
+        "text": "$21.99"
+      },
+      "rating": 4.8,
+      "review_count": 324,
+      "image_url": "https://m.media-amazon.com/images/I/81Ci1VCWJ5L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAwRTlEUENX",
+      "title": "Melissa & Doug Farm Animals Wooden Chunky Puzzle 8-Piece Set",
+      "url": "https://www.amazon.com/dp/B000E9DPCW",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 9.99,
+        "currency": "USD",
+        "text": "$9.99"
+      },
+      "original_price": null,
+      "rating": 4.9,
+      "review_count": 7800,
+      "image_url": "https://m.media-amazon.com/images/I/81v9FZzXE-L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAwUTc4QVg2",
+      "title": "Melissa & Doug 4‑in‑1 Wooden Construction Vehicles Jigsaw Puzzle Set, 48 Pieces with Storage Box, Toddler Puzzle Toy for Kids Ages 3+ - FSC Certified",
+      "url": "https://www.amazon.com/dp/B000Q78AX6",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 11.81,
+        "currency": "USD",
+        "text": "$11.81"
+      },
+      "original_price": {
+        "amount": 17.99,
+        "currency": "USD",
+        "text": "$17.99"
+      },
+      "rating": 4.7,
+      "review_count": 5500,
+      "image_url": "https://m.media-amazon.com/images/I/714O0irWFpL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAwRUs1QUVD",
+      "title": "Melissa & Doug Vehicles Wooden Chunky Puzzle (9 pcs), Educational Screen Free Activity for Toddler, Preschoolers And Kids Ages 2+- FSC Certified",
+      "url": "https://www.amazon.com/dp/B000EK5AEC",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 12.99,
+        "currency": "USD",
+        "text": "$12.99"
+      },
+      "original_price": {
+        "amount": 13.99,
+        "currency": "USD",
+        "text": "$13.99"
+      },
+      "rating": 4.8,
+      "review_count": 2000,
+      "image_url": "https://m.media-amazon.com/images/I/71m7tnS4wIL.jpg",
+      "availability": null,
+      "sponsored": false
+    }
+  ],
+  "sponsored": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAwUkVRSEZH",
+      "title": "Melissa & Doug 4‑in‑1 Wooden Farm Jigsaw Puzzle Set, 48 Pieces with Storage Box, Toddler Puzzle Toy for Kids Ages 3+",
+      "url": "https://www.amazon.com/dp/B000REQHFG",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 15.99,
+        "currency": "USD",
+        "text": "$15.99"
+      },
+      "original_price": {
+        "amount": 17.99,
+        "currency": "USD",
+        "text": "$17.99"
+      },
+      "rating": 4.7,
+      "review_count": 1200,
+      "image_url": "https://m.media-amazon.com/images/I/81mJsYKnPQL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMERMVjlaV1FI",
+      "title": "Wooden Cube Puzzle for Kids, North American Animals, Montessori Ages 3+",
+      "url": "https://www.amazon.com/dp/B0DLV9ZWQH",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 16.5,
+        "currency": "USD",
+        "text": "$16.50"
+      },
+      "original_price": {
+        "amount": 22.5,
+        "currency": "USD",
+        "text": "$22.50"
+      },
+      "rating": 4.5,
+      "review_count": 70,
+      "image_url": "https://m.media-amazon.com/images/I/81Ob5zfyOVL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDdRRzYxOFFU",
+      "title": "Wooden Toddler Puzzles Montessori Toys: Gifts for 1 2 3 Year Old Boys Girls",
+      "url": "https://www.amazon.com/dp/B07QG618QT",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 19.99,
+        "currency": "USD",
+        "text": "$19.99"
+      },
+      "original_price": null,
+      "rating": 4.7,
+      "review_count": 5500,
+      "image_url": "https://m.media-amazon.com/images/I/719NvhWTyLL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENMTDlGWjZQ",
+      "title": "Wooden Puzzles Toys for Kids Ages 3-5, Set of 4 Packs with 20-Piece Farm, Animals Theme Wood Jigsaw Puzzles, Preschool Educational Brain Teaser Toys for Boys and Girls 3-6 Years Old.",
+      "url": "https://www.amazon.com/dp/B0CLL9FZ6P",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 9.99,
+        "currency": "USD",
+        "text": "$9.99"
+      },
+      "original_price": null,
+      "rating": 4.5,
+      "review_count": 2900,
+      "image_url": "https://m.media-amazon.com/images/I/71qe6xwc-FL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZRNUhOTVdT",
+      "title": "SYNARRY Wooden Puzzles for Toddlers 2-4, Farm Jungle Ocean Animals Puzzles for Kids Ages 3-5, Cube Puzzle with Storage Tray, Montessori Toys for 2 3 4 Year Old, Christmas Birthday Gifts for Kids",
+      "url": "https://www.amazon.com/dp/B0FQ5HNMWS",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 21.99,
+        "currency": "USD",
+        "text": "$21.99"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 37,
+      "image_url": "https://m.media-amazon.com/images/I/91-yF3n7kdL.jpg",
+      "availability": null,
+      "sponsored": true
+    }
+  ],
+  "next_cursor": null,
+  "meta": {
+    "as_of": "2026-12-02T13:27:22.949Z",
+    "country": "US",
+    "credits_used": 5,
+    "credits_left": 10093
+  }
+}

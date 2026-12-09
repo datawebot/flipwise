@@ -1,0 +1,286 @@
+{
+  "request_id": "885ae67a-e34a-4b11-953a-91bb91db5889",
+  "status": "done",
+  "products": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDBOSFFGQTFJ",
+      "title": "LEGO Classic Medium Creative Brick Box 10696",
+      "url": "https://www.amazon.com/dp/B00NHQFA1I",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 21.42,
+        "currency": "USD",
+        "text": "$21.42"
+      },
+      "original_price": {
+        "amount": 34.99,
+        "currency": "USD",
+        "text": "$34.99"
+      },
+      "rating": 4.8,
+      "review_count": 58500,
+      "image_url": "https://m.media-amazon.com/images/I/8160QjpuoOL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDFOOUROUUFV",
+      "title": "LEGO Classic Creative Vehicles 11036",
+      "url": "https://www.amazon.com/dp/B01N9DNQAU",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 54.99,
+        "currency": "USD",
+        "text": "$54.99"
+      },
+      "original_price": null,
+      "rating": 4.9,
+      "review_count": 1000,
+      "image_url": "https://m.media-amazon.com/images/I/81XriT2FdKL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEcyVDE5Szg1",
+      "title": "LEGO DUPLO Classic Colorful Creative Box 10479",
+      "url": "https://www.amazon.com/dp/B0G2T19K85",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 15.99,
+        "currency": "USD",
+        "text": "$15.99"
+      },
+      "original_price": {
+        "amount": 19.99,
+        "currency": "USD",
+        "text": "$19.99"
+      },
+      "rating": 4.9,
+      "review_count": 161,
+      "image_url": "https://m.media-amazon.com/images/I/814jDRGFlQL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDlYMVlDQlE0",
+      "title": "HUIZDQ 1500 Pieces Building Bricks, Classic Bulk Small Blocks",
+      "url": "https://www.amazon.com/dp/B09X1YCBQ4",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 24.29,
+        "currency": "USD",
+        "text": "$24.29"
+      },
+      "original_price": null,
+      "rating": 4.6,
+      "review_count": 2000,
+      "image_url": "https://m.media-amazon.com/images/I/81Ov-aZhq6L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMERKMUM0NDhR",
+      "title": "LEGO Classic Magical Transparent Box 11040",
+      "url": "https://www.amazon.com/dp/B0DJ1C448Q",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 15,
+        "currency": "USD",
+        "text": "$15.00"
+      },
+      "original_price": {
+        "amount": 24.99,
+        "currency": "USD",
+        "text": "$24.99"
+      },
+      "rating": 4.8,
+      "review_count": 704,
+      "image_url": "https://m.media-amazon.com/images/I/81Di-hINU5L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEgyNkIxSFND",
+      "title": "1200 PCS Building Blocks Bulk Set, Classic Building Bricks",
+      "url": "https://www.amazon.com/dp/B0H26B1HSC",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 16.14,
+        "currency": "USD",
+        "text": "$16.14"
+      },
+      "original_price": null,
+      "rating": 4.6,
+      "review_count": 179,
+      "image_url": "https://m.media-amazon.com/images/I/713h68yaR7L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMERaMlBHOE1H",
+      "title": "HUIZDQ 500 Piece Classic Building Bricks and 1 Gray Baseplate, 8 Colors",
+      "url": "https://www.amazon.com/dp/B0DZ2PG8MG",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 26.99,
+        "currency": "USD",
+        "text": "$26.99"
+      },
+      "original_price": null,
+      "rating": 4.6,
+      "review_count": 2000,
+      "image_url": "https://m.media-amazon.com/images/I/81xwpkyj+LL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMERaMlRWQlpW",
+      "title": "HUIZDQ 500 Piece Classic Building Bricks and 1 Gray Baseplate, 7 Colors",
+      "url": "https://www.amazon.com/dp/B0DZ2TVBZV",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 26.99,
+        "currency": "USD",
+        "text": "$26.99"
+      },
+      "original_price": null,
+      "rating": 4.6,
+      "review_count": 2000,
+      "image_url": "https://m.media-amazon.com/images/I/81nlysGJQvL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDFNM05TUVg0",
+      "title": "LEGO Classic Set of 2 10696 & 10700 Building Blocks Box + Green Base Plate - Creative Construction Toy for Children, Promotes Fine Motor Skills and Imagination, Ideal for Construction Projects and",
+      "url": "https://www.amazon.com/dp/B01M3NSQX4",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 69.27,
+        "currency": "USD",
+        "text": "$69.27"
+      },
+      "original_price": null,
+      "rating": 4.4,
+      "review_count": 968,
+      "image_url": "https://m.media-amazon.com/images/I/812p8VTPyVL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMERKMTlCNUZO",
+      "title": "LEGO Classic Creative Dinosaurs Toy - Building Blocks for Kids, Boys and Girls, Ages 5+ - Learning and Educational Toy for Preschool - Gift Idea for Birthdays - 11041",
+      "url": "https://www.amazon.com/dp/B0DJ19B5FN",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 33.99,
+        "currency": "USD",
+        "text": "$33.99"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 412,
+      "image_url": "https://m.media-amazon.com/images/I/81i7FguXJ8L.jpg",
+      "availability": null,
+      "sponsored": false
+    }
+  ],
+  "sponsored": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZUMkdZRk5U",
+      "title": "500 Pieces Building Blocks Set STEM Construction Toys for Kids",
+      "url": "https://www.amazon.com/dp/B0FT2GYFNT",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 21.99,
+        "currency": "USD",
+        "text": "$21.99"
+      },
+      "original_price": null,
+      "rating": 4,
+      "review_count": 33,
+      "image_url": "https://m.media-amazon.com/images/I/81fKjT51+IL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEM2OE40VDRU",
+      "title": "1000 PCS Building Bricks Storage Box Bag Compatible with Lego Classic",
+      "url": "https://www.amazon.com/dp/B0C68N4T4T",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 26.99,
+        "currency": "USD",
+        "text": "$26.99"
+      },
+      "original_price": null,
+      "rating": 4.7,
+      "review_count": 220,
+      "image_url": "https://m.media-amazon.com/images/I/81syaQPJAyL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEQ1ODVXU1ZD",
+      "title": "100 Piece Classic Building Blocks, Compatible with Lego, Green Bricks",
+      "url": "https://www.amazon.com/dp/B0D585WSVC",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 9.99,
+        "currency": "USD",
+        "text": "$9.99"
+      },
+      "original_price": null,
+      "rating": 4.6,
+      "review_count": 269,
+      "image_url": "https://m.media-amazon.com/images/I/81KKsm2liuL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEJSTjRQWkRT",
+      "title": "1200 Pieces Classic Building Bricks Set – Bulk Basic Blocks in 12 Colors & 14 Shapes, Compatible Bulk Block, STEM Educational Toy Suitable for Boys & Girls Ages 6+, Packed in Box.",
+      "url": "https://www.amazon.com/dp/B0BRN4PZDS",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 18.99,
+        "currency": "USD",
+        "text": "$18.99"
+      },
+      "original_price": {
+        "amount": 20.99,
+        "currency": "USD",
+        "text": "$20.99"
+      },
+      "rating": 4.5,
+      "review_count": 3000,
+      "image_url": "https://m.media-amazon.com/images/I/811GKznFxgL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEQ3WlJIN1ZG",
+      "title": "100 Piece Black Bricks Bulk Assortment Pack, 9 Size Black Classic Building Blocks Bricks, Compatible with Lego Parts and Pieces(Color: Black)",
+      "url": "https://www.amazon.com/dp/B0D7ZRH7VF",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 9.99,
+        "currency": "USD",
+        "text": "$9.99"
+      },
+      "original_price": null,
+      "rating": 4.5,
+      "review_count": 148,
+      "image_url": "https://m.media-amazon.com/images/I/51Xlza2qZDL.jpg",
+      "availability": null,
+      "sponsored": true
+    }
+  ],
+  "next_cursor": null,
+  "meta": {
+    "as_of": "2026-12-02T11:28:38.935Z",
+    "country": "US",
+    "credits_used": 5,
+    "credits_left": 190
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "request_id": "70e33f90-206a-428f-bb91-237f2f106f36",
+  "status": "done",
+  "products": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENKWkZCOFlR",
+      "title": "Nerf Minecraft Firebrand Dart-Blasting Axe, 6 Elite Foam Darts, Pull Down Priming, Minecraft Toys, Ages 8+",
+      "url": "https://www.amazon.com/dp/B0CJZFB8YQ",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 18.99,
+        "currency": "USD",
+        "text": "$18.99"
+      },
+      "original_price": {
+        "amount": 22.99,
+        "currency": "USD",
+        "text": "$22.99"
+      },
+      "rating": 4.8,
+      "review_count": 2200,
+      "image_url": "https://m.media-amazon.com/images/I/712MFEdXReL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDlIMjdGU1I4",
+      "title": "Nerf Minecraft Stormlander Dart-Blasting Hammer, Fires 3 Darts, Includes 3 Official Elite Darts, Pull-Back Priming Handle (Amazon Exclusive)",
+      "url": "https://www.amazon.com/dp/B09H27FSR8",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 24.99,
+        "currency": "USD",
+        "text": "$24.99"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 3400,
+      "image_url": "https://m.media-amazon.com/images/I/61mD+WNq9DL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMERLN1kyUlQx",
+      "title": "Nerf Minecraft Sword Dart Blaster, Pull Back Priming, Foam Edge, 8 N1 Darts, Ages 8+",
+      "url": "https://www.amazon.com/dp/B0DK7Y2RT1",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 24.88,
+        "currency": "USD",
+        "text": "$24.88"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 435,
+      "image_url": "https://m.media-amazon.com/images/I/61P2A5+0IvL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEIyOTlER1E2",
+      "title": "Nerf MicroShots Minecraft Ghast Mini Blaster, Minecraft Ghast Mob Design, Includes 2 Official Nerf Elite Darts, Pull-Down Priming Handle, Multicolor",
+      "url": "https://www.amazon.com/dp/B0B299DGQ6",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 19.99,
+        "currency": "USD",
+        "text": "$19.99"
+      },
+      "original_price": null,
+      "rating": 4.4,
+      "review_count": 60,
+      "image_url": "https://m.media-amazon.com/images/I/51VrKovP-qL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDlCMTYzOVlZ",
+      "title": "Nerf Minecraft Stormlander Dart-Blasting Hammer, Fires 3 Darts, Includes 3 Nerf Elite Darts, Pull-Back Priming Handle Multicolor 5010993948758",
+      "url": "https://www.amazon.com/dp/B09B1639YY",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 54.15,
+        "currency": "USD",
+        "text": "$54.15"
+      },
+      "original_price": null,
+      "rating": 4.7,
+      "review_count": 1600,
+      "image_url": "https://m.media-amazon.com/images/I/81QdsBgl5SL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEc0M1ZMTDlM",
+      "title": "Mattel Minecraft Minecart RC with Steve",
+      "url": "https://www.amazon.com/dp/B0G43VLL9L",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 24.99,
+        "currency": "USD",
+        "text": "$24.99"
+      },
+      "original_price": {
+        "amount": 54.99,
+        "currency": "USD",
+        "text": "$54.99"
+      },
+      "rating": 4.7,
+      "review_count": 45,
+      "image_url": "https://m.media-amazon.com/images/I/81UqrwDF0ML.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEY0NEZNOTFR",
+      "title": "Nerf Minecraft Pillager's Dart-Blasting Crossbow, Includes 3 Elite Darts, Real Crossbow Action, Toys for 8 Year Old Boys and Girls and Up",
+      "url": "https://www.amazon.com/dp/B0F44FM91Q",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 35.07,
+        "currency": "USD",
+        "text": "$35.07"
+      },
+      "original_price": null,
+      "rating": 4.9,
+      "review_count": 12,
+      "image_url": "https://m.media-amazon.com/images/I/612XKlTIYtL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZLMUxEMUNG",
+      "title": "Mattel Minecraft Iron Pickaxe Battle Toy, Kid-Sized Accessory",
+      "url": "https://www.amazon.com/dp/B0FK1LD1CF",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 13.93,
+        "currency": "USD",
+        "text": "$13.93"
+      },
+      "original_price": null,
+      "rating": 4.7,
+      "review_count": 212,
+      "image_url": "https://m.media-amazon.com/images/I/71Plh5sS4WL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZIUjQ1M0JQ",
+      "title": "Nerf Fortnite DG Dart Blaster - 15-Dart Rotating Drum, Pump Action, 15 Official Nerf Darts",
+      "url": "https://www.amazon.com/dp/B0FHR453BP",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 41,
+        "currency": "USD",
+        "text": "$41.00"
+      },
+      "original_price": null,
+      "rating": 4.6,
+      "review_count": 168,
+      "image_url": "https://m.media-amazon.com/images/I/612P0bEKG6L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMERZOFpKMjFN",
+      "title": "Mattel Minecraft 4-inch A Minecraft Movie Steve in Diamond Armor with Man's Best Wolf Dennis",
+      "url": "https://www.amazon.com/dp/B0DY8ZJ21M",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 17.95,
+        "currency": "USD",
+        "text": "$17.95"
+      },
+      "original_price": null,
+      "rating": 4.6,
+      "review_count": 201,
+      "image_url": "https://m.media-amazon.com/images/I/618W3lRBK7L.jpg",
+      "availability": null,
+      "sponsored": false
+    }
+  ],
+  "next_cursor": null,
+  "meta": {
+    "as_of": "2026-12-02T11:38:49.816Z",
+    "country": "US",
+    "credits_used": 5,
+    "credits_left": 156
+  }
+}

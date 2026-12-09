@@ -1,0 +1,31 @@
+{
+  "request_id": "c51630b9-ffaf-40ba-8664-38b476660030",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvTWVsaXNzYS1Eb3VnLVNsaWNlLWFuZC1CYWtlLVdvb2Rlbi1Db29raWUtUGxheS1Gb29kLVNldC8xNzM4NzI0Mw",
+    "title": "Melissa & Doug Slice and Bake Wooden Cookie Play Food Set",
+    "url": "https://www.walmart.com/ip/Melissa-Doug-Slice-and-Bake-Wooden-Cookie-Play-Food-Set/17387243",
+    "shop": "walmart.com",
+    "price": {
+      "amount": 24.97,
+      "currency": "USD",
+      "text": "$24.97"
+    },
+    "original_price": {
+      "amount": 49.98,
+      "currency": "USD",
+      "text": "$49.98"
+    },
+    "rating": 4.8,
+    "review_count": 1089,
+    "image_url": "https://i5.walmartimages.com/seo/Melissa-Doug-Slice-and-Bake-Wooden-Cookie-Play-Food-Set_da0b34ec-81e4-4cd9-912d-2ba8ffeddf7d.15a34a19e6bb44b71b03ad24979e02bd.jpeg",
+    "availability": "in_stock",
+    "sponsored": null
+  },
+  "meta": {
+    "as_of": "2026-12-02T13:41:43.500Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 10045
+  }
+}

@@ -1,0 +1,601 @@
+{
+  "request_id": "ff7f47e0-cc33-45d7-a1e6-5e4c68dc78a5",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDFNM01QWFA1",
+    "title": "Best Choice Products Kids Guitar Toy Set with Microphone & Amp, Blue",
+    "url": "https://www.amazon.com/dp/B01M3MPXP5",
+    "shop": "amazon.com",
+    "price": {
+      "amount": 49.99,
+      "currency": "USD",
+      "text": "$49.99"
+    },
+    "original_price": {
+      "amount": 59.99,
+      "currency": "USD",
+      "text": "$59.99"
+    },
+    "rating": 3.9,
+    "review_count": 4036,
+    "image_url": "https://m.media-amazon.com/images/I/71RNxO3jSCL._AC_SL1500_.jpg",
+    "availability": "in_stock",
+    "sponsored": null,
+    "details": {
+      "brand": "Best Choice Products",
+      "category_path": [
+        "Toys & Games",
+        "Learning & Education",
+        "Musical Instruments",
+        "Guitars & Strings"
+      ],
+      "description": null,
+      "feature_bullets": [
+        "START THE SHOW RIGHT AWAY: Complete playset includes a guitar, amp, microphone, and sticker sheets so kids can customize their own rock star setup and jump into imaginative performance play right out of the box",
+        "MADE FOR LITTLE ROCK STARS: Pretend strings, built-in music, and a fun whammy bar help beginners explore rhythm, creativity, and musical confidence while encouraging hands-on, screen-free fun",
+        "PRESS PLAY & JAM OUT: Connect the guitar to the amp and play along to 6 demo songs with interactive lights and sounds that create an exciting, immersive concert-style experience",
+        "PLAY THEIR FAVORITE SONGS: AUX input lets you connect compatible devices so kids can sing along, perform, and rock out to their favorite music while developing a love for sound and rhythm",
+        "SAFE PLAY YOU CAN TRUST: Long-lasting construction with smooth, beveled edges helps reduce the risk of injury, making it a reliable and kid-friendly choice for everyday play; GUITAR DIMENSIONS: 9.5\"(L) x 1\"(W) x 27.25\"(H)"
+      ],
+      "price_min": null,
+      "price_max": null,
+      "discount_label": "-17%",
+      "stock": null,
+      "sold_count": 600,
+      "sold_count_basis": "monthly",
+      "identifiers": [
+        {
+          "type": "asin",
+          "value": "B01M3MPXP5"
+        },
+        {
+          "type": "parent_asin",
+          "value": "B0GQ5N7T1F"
+        },
+        {
+          "type": "mpn",
+          "value": "SKY3018"
+        },
+        {
+          "type": "gtin",
+          "value": "816586023216"
+        }
+      ],
+      "specs_raw": [
+        {
+          "name": "Brand Name",
+          "value": "Best Choice Products"
+        },
+        {
+          "name": "Age Range Description",
+          "value": "Kid"
+        },
+        {
+          "name": "Instrument",
+          "value": "Guitar"
+        },
+        {
+          "name": "Sub Brand",
+          "value": "Best Choice Products"
+        },
+        {
+          "name": "UPC",
+          "value": "816586023216"
+        },
+        {
+          "name": "Unit Count",
+          "value": "1 Count"
+        },
+        {
+          "name": "Item Highlight",
+          "value": "Toddler Electric Guitar Musical Toy w/ Microphone, 6 Demo Songs, Lights & Sounds, Whammy Bar, AUX Input & DIY Stickers"
+        },
+        {
+          "name": "Manufacturer Warranty Description",
+          "value": "60 DAY WARRANTY: All returns are shipped back to a Best Choice Products Return Center at the customer's expense within 60 days of delivery; however, we will send a pre-paid return shipping label via email if the return is a result of our error. Please note that it is at the company's discretion to decide if the item may be returned to a Best Choice Products Return Center. Unauthorized returns may not be accepted. Once your claim is processed and approved, please allow 5-7 business days for the request to be completed. If a replacement unit or replacement parts are requested, please be aware that the fulfillment time-frame is based on product availability."
+        },
+        {
+          "name": "Number of Items",
+          "value": "1"
+        },
+        {
+          "name": "Number of Packs",
+          "value": "1"
+        },
+        {
+          "name": "Included Components",
+          "value": "Toy Guitar, Microphone, and Amp"
+        },
+        {
+          "name": "Item Type Name",
+          "value": "Toy Guitar Set"
+        },
+        {
+          "name": "Manufacturer",
+          "value": "Best Choice Products"
+        },
+        {
+          "name": "Model Number",
+          "value": "SKY3018"
+        },
+        {
+          "name": "Manufacturer Part Number",
+          "value": "FBA_SKY3018"
+        },
+        {
+          "name": "Set Name",
+          "value": "Kids Electric Guitar Toy Play Set"
+        },
+        {
+          "name": "Best Sellers Rank",
+          "value": "#2,894 in Toys & Games ( See Top 100 in Toys & Games ) #4 in Kids' Guitars & Strings"
+        },
+        {
+          "name": "ASIN",
+          "value": "B01M3MPXP5"
+        },
+        {
+          "name": "Customer Reviews",
+          "value": "3.9 3.9 out of 5 stars (4,036) 3.9 out of 5 stars"
+        },
+        {
+          "name": "Manufacturer recommended age",
+          "value": "36 months - 8 years"
+        },
+        {
+          "name": "Size",
+          "value": "27.5in"
+        },
+        {
+          "name": "Item Dimensions",
+          "value": "9.5 x 1 x 27.25 inches"
+        },
+        {
+          "name": "Item Weight",
+          "value": "2.7 pounds"
+        },
+        {
+          "name": "Battery Description",
+          "value": "Alkaline"
+        },
+        {
+          "name": "Number of Batteries",
+          "value": "6 AA batteries required."
+        },
+        {
+          "name": "Number of settings",
+          "value": "1"
+        },
+        {
+          "name": "Educational Objective",
+          "value": "Gross Motor Skills"
+        },
+        {
+          "name": "Number of Players",
+          "value": "1"
+        },
+        {
+          "name": "Operation Mode",
+          "value": "Manual"
+        },
+        {
+          "name": "Power Source",
+          "value": "Battery operated"
+        },
+        {
+          "name": "Color",
+          "value": "Blue"
+        },
+        {
+          "name": "Theme",
+          "value": "Music"
+        },
+        {
+          "name": "Material Type",
+          "value": "Metal, Plastic"
+        }
+      ],
+      "images": [
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71RNxO3jSCL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81sYWmkq5HL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71HXofz3bjL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/61Yee3nbr-L._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71Wg3T86+FL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/516iKql1EEL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71Po8qW9opL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": "Black",
+          "url": "https://m.media-amazon.com/images/I/71lI4hf1RPL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": "Pink",
+          "url": "https://m.media-amazon.com/images/I/716kZGCNm+L._AC_SL1500_.jpg"
+        },
+        {
+          "alt": "Red",
+          "url": "https://m.media-amazon.com/images/I/71ZQzn4kbnL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": "Soft Blue",
+          "url": "https://m.media-amazon.com/images/I/71GZxRl3t+L._AC_SL1500_.jpg"
+        },
+        {
+          "alt": "Soft Pink",
+          "url": "https://m.media-amazon.com/images/I/71TuJLHq7GL._AC_SL1500_.jpg"
+        }
+      ],
+      "image_count": 12,
+      "option_names": [
+        "Color"
+      ],
+      "variant_count": 6,
+      "variants": [
+        {
+          "available": null,
+          "discount_label": null,
+          "final_price": null,
+          "id": "B0CNN12J2V",
+          "image_url": "https://m.media-amazon.com/images/I/71lI4hf1RPL._AC_SL1500_.jpg",
+          "name": "Black",
+          "options": {
+            "Color": "Black"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        },
+        {
+          "available": true,
+          "discount_label": null,
+          "final_price": 49.99,
+          "id": "B01M3MPXP5",
+          "image_url": "https://m.media-amazon.com/images/I/71RNxO3jSCL._AC_SL1500_.jpg",
+          "name": "Blue",
+          "options": {
+            "Color": "Blue"
+          },
+          "price_before_discount": 59.99,
+          "sku": null,
+          "stock": null
+        },
+        {
+          "available": null,
+          "discount_label": null,
+          "final_price": null,
+          "id": "B01M584GAS",
+          "image_url": "https://m.media-amazon.com/images/I/716kZGCNm+L._AC_SL1500_.jpg",
+          "name": "Pink",
+          "options": {
+            "Color": "Pink"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        },
+        {
+          "available": null,
+          "discount_label": null,
+          "final_price": null,
+          "id": "B0CNMVN2H2",
+          "image_url": "https://m.media-amazon.com/images/I/71ZQzn4kbnL._AC_SL1500_.jpg",
+          "name": "Red",
+          "options": {
+            "Color": "Red"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        },
+        {
+          "available": null,
+          "discount_label": null,
+          "final_price": null,
+          "id": "B0DP63ZRMH",
+          "image_url": "https://m.media-amazon.com/images/I/71GZxRl3t+L._AC_SL1500_.jpg",
+          "name": "Soft Blue",
+          "options": {
+            "Color": "Soft Blue"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        },
+        {
+          "available": null,
+          "discount_label": null,
+          "final_price": null,
+          "id": "B0DP62YQNF",
+          "image_url": "https://m.media-amazon.com/images/I/71TuJLHq7GL._AC_SL1500_.jpg",
+          "name": "Soft Pink",
+          "options": {
+            "Color": "Soft Pink"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        }
+      ],
+      "seller": {
+        "id": "A2GUMCXR7HBXM2",
+        "name": "Best Choice Products Inc",
+        "type": "marketplace",
+        "url": "https://www.amazon.com/sp?seller=A2GUMCXR7HBXM2"
+      },
+      "rating_scale": 5,
+      "warnings": [
+        "variant_prices_missing"
+      ],
+      "best_sellers_rank": [
+        {
+          "category": "Toys & Games",
+          "rank": 2894
+        },
+        {
+          "category": "Kids' Guitars & Strings",
+          "rank": 4
+        }
+      ],
+      "condition": "new",
+      "dimensions": null,
+      "weight": "2.7 pounds",
+      "model_number": "SKY3018",
+      "manufacturer": "Best Choice Products",
+      "date_first_available": null,
+      "ships_from": "Best Choice Products Inc",
+      "fulfilled_by_amazon": false,
+      "prime": null,
+      "amazons_choice": false,
+      "best_seller_badge": null,
+      "deal_badge": null,
+      "coupon": null,
+      "unit_price": null,
+      "subscribe_save_price": null,
+      "shipping_price": 0,
+      "delivery": [
+        {
+          "condition": null,
+          "date": "Friday, December 4",
+          "price": "FREE",
+          "text": "FREE delivery Friday, December 4 . Order within 8 hrs 24 mins . Details"
+        }
+      ],
+      "return_policy": "FREE refund/replacement until Jan 31, 2027",
+      "offers_count": null,
+      "offers_min_price": null,
+      "max_order_quantity": 20,
+      "brand_store_url": "https://www.amazon.com/stores/BestChoiceProducts/page/CA9B1139-406C-4CAE-B77E-5F0B3096C8E0",
+      "rating_distribution": {
+        "1": 14,
+        "2": 6,
+        "3": 10,
+        "4": 13,
+        "5": 57
+      },
+      "review_summary": "Customers find the guitar toy cute and enjoyable, with their children having fun playing with it. However, the build quality is criticized for being cheaply made with flimsy plastic, and the functionality is poor with the amp not working properly. Moreover, the durability is concerning as it breaks within days of use, and the sound quality receives negative feedback, with customers describing it as horrible. Additionally, the value for money is questioned, with customers saying it's not worth the price.",
+      "product_overview": [],
+      "whats_in_the_box": [
+        "Toy Guitar, Microphone, and Amp"
+      ],
+      "important_information": [
+        {
+          "name": "Safety Information",
+          "value": "Not for children under 3 years old"
+        },
+        {
+          "name": "Directions",
+          "value": "1. Remove the guitar, amp, and microphone from their packaging. 2. Connect the guitar to the amp using the provided wire. 3. Insert batteries into the amp (not included). 4. Press the button on the guitar to play any of the six demo songs. 5. Use the whammy bar on the guitar to remix the tunes. 6. Plug in your favorite media device into the AUX input on the amp to play your own music and jam along. 7. For kids aged 3 and above."
+        }
+      ],
+      "videos": [
+        {
+          "duration_seconds": 17,
+          "thumbnail": "https://m.media-amazon.com/images/I/81AOZHZZsIL.SX522_.jpg",
+          "title": "Kids Electric Musical Guitar Toy Play Set SKY3017",
+          "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/519e4864-6ed7-4429-a68c-ec760b69fafe/default.jobtemplate.hls.m3u8"
+        },
+        {
+          "duration_seconds": 17,
+          "thumbnail": "https://m.media-amazon.com/images/I/91ClepjmjdL.SX522_.jpg",
+          "title": "Kids Electric Musical Guitar Toy Play Set",
+          "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/36b5a31e-2fa4-4796-aa55-7ec9244b22a7/default.jobtemplate.hls.m3u8"
+        }
+      ],
+      "related_products": [
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/6185Bl1k-dL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0F7QZNZXJ",
+          "sponsored": true,
+          "title": "Lexibook, Spider-Man, My First Guitar for Children, 6 Nylon Strings, 21\" Long, Guide Included, Blue/red, K200SP",
+          "url": "https://www.amazon.com/dp/B0F7QZNZXJ"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/61anaOZxjCL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B07XXHW6N4",
+          "sponsored": true,
+          "title": "Costzon Classical Kids Piano, 30 Keys Wood Toy Grand Piano with Music Stand and Bench, Mini Musical Toy for Child, Ideal for Children's Room, Toy Room, Best Gifts (Straight Leg, Pink)",
+          "url": "https://www.amazon.com/dp/B07XXHW6N4"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/61saewy+NJL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0C916SLJX",
+          "sponsored": true,
+          "title": "Costzon Kids Piano, 31 Key Mini Grand Piano Toy Keyboard with Microphone, Stool & Lights, Portable Electronic Piano Educational Musical Instrument Toy, Birthday Gift for Toddler Boys Girls (Pink)",
+          "url": "https://www.amazon.com/dp/B0C916SLJX"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/715jgCnzKnL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0G19KLFDH",
+          "sponsored": true,
+          "title": "OLAKIDS 6V Kids Ride On Train, Circus Theme, 2 Seaters | Trackless Electric Toy Car with Carriage, Storage, Train Whistle, Music, Lights, Battery Powered, Gift for Toddler Boys Girls",
+          "url": "https://www.amazon.com/dp/B0G19KLFDH"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71CmUHwSLIL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FFSKS62W",
+          "sponsored": true,
+          "title": "Costzon Ride on Fire Truck, 12V Toddler Fire Toy Kids Car w/Shovel & Wrench, Fire Extinguisher, Ladder, Safety Hat, 4 Anti-Slip Wheels, Music, Alarm, Horn, Electric Vehicle Gift for Toddlers (Red)",
+          "url": "https://www.amazon.com/dp/B0FFSKS62W"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/61aRnOKqUTL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B08BXGZ1Q4",
+          "sponsored": true,
+          "title": "Costzon Ride on Car, Excavator Toy w/Front Loader, Horn, Forward/Backward, Controllable Digging Bucket, Digger, 6V Battery Powered Electric Vehicle Construction Tractor, Electric Car for Kids",
+          "url": "https://www.amazon.com/dp/B08BXGZ1Q4"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/51UVfYMdDNL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0G2JYRM1V",
+          "sponsored": true,
+          "title": "Costzon Ukulele for Kids, 21 Inch 4 Strings Basswood Ukelele for Beginners, Hawaiian Guitar Musical Instruments Educational Toy Birthday Christmas Gift for Toddlers Boys Girls Students",
+          "url": "https://www.amazon.com/dp/B0G2JYRM1V"
+        }
+      ],
+      "part_number": "FBA_SKY3018",
+      "ingredients": null,
+      "from_the_manufacturer": null,
+      "from_the_brand": null,
+      "documents": [
+        {
+          "name": "Instructions for Use (IFU) (PDF)",
+          "url": "https://m.media-amazon.com/images/I/719MmE6KviL.pdf"
+        },
+        {
+          "name": "User Guide (PDF)",
+          "url": "https://m.media-amazon.com/images/I/71bclHoPgqL.pdf"
+        }
+      ],
+      "warranty_and_support": [
+        {
+          "name": "Warranty & Support",
+          "value": "Amazon.com Return Policy : Amazon.com Voluntary 30-Day Return Guarantee: You can return many items you have purchased within 30 days following delivery of the item to you. Our Voluntary 30-Day Return Guarantee does not affect your legal right of withdrawal in any way. You can find out more about the exceptions and conditions here ."
+        },
+        {
+          "name": "Manufacturer Warranty Description",
+          "value": "60 DAY WARRANTY: All returns are shipped back to a Best Choice Products Return Center at the customer's expense within 60 days of delivery; however, we will send a pre-paid return shipping label via email if the return is a result of our error. Please note that it is at the company's discretion to decide if the item may be returned to a Best Choice Products Return Center. Unauthorized returns may not be accepted. Once your claim is processed and approved, please allow 5-7 business days for the request to be completed. If a replacement unit or replacement parts are requested, please be aware that the fulfillment time-frame is based on product availability."
+        }
+      ],
+      "sustainability_features": [],
+      "protection_plans": [
+        {
+          "name": "2-Year Protection Plan",
+          "price": 5.99,
+          "price_text": "$5.99",
+          "product_id": "B07Q58NSVW"
+        },
+        {
+          "name": "3-Year Protection Plan",
+          "price": 7.99,
+          "price_text": "$7.99",
+          "product_id": "B07Q58HK6H"
+        },
+        {
+          "name": "Complete Protect: One plan covers all past and future eligible purchases (Best Value)",
+          "price": 16.99,
+          "price_text": "$16.99/month",
+          "product_id": "B07RZ3LSHM"
+        }
+      ],
+      "other_sellers": [],
+      "newer_model": null,
+      "sponsored_products": [
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/6185Bl1k-dL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0F7QZNZXJ",
+          "sponsored": true,
+          "title": "Lexibook, Spider-Man, My First Guitar for Children, 6 Nylon Strings, 21\" Long, Guide Included, Blue/red, K200SP",
+          "url": "https://www.amazon.com/dp/B0F7QZNZXJ"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/61anaOZxjCL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B07XXHW6N4",
+          "sponsored": true,
+          "title": "Costzon Classical Kids Piano, 30 Keys Wood Toy Grand Piano with Music Stand and Bench, Mini Musical Toy for Child, Ideal for Children's Room, Toy Room, Best Gifts (Straight Leg, Pink)",
+          "url": "https://www.amazon.com/dp/B07XXHW6N4"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/61saewy+NJL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0C916SLJX",
+          "sponsored": true,
+          "title": "Costzon Kids Piano, 31 Key Mini Grand Piano Toy Keyboard with Microphone, Stool & Lights, Portable Electronic Piano Educational Musical Instrument Toy, Birthday Gift for Toddler Boys Girls (Pink)",
+          "url": "https://www.amazon.com/dp/B0C916SLJX"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/715jgCnzKnL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0G19KLFDH",
+          "sponsored": true,
+          "title": "OLAKIDS 6V Kids Ride On Train, Circus Theme, 2 Seaters | Trackless Electric Toy Car with Carriage, Storage, Train Whistle, Music, Lights, Battery Powered, Gift for Toddler Boys Girls",
+          "url": "https://www.amazon.com/dp/B0G19KLFDH"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71CmUHwSLIL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FFSKS62W",
+          "sponsored": true,
+          "title": "Costzon Ride on Fire Truck, 12V Toddler Fire Toy Kids Car w/Shovel & Wrench, Fire Extinguisher, Ladder, Safety Hat, 4 Anti-Slip Wheels, Music, Alarm, Horn, Electric Vehicle Gift for Toddlers (Red)",
+          "url": "https://www.amazon.com/dp/B0FFSKS62W"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/61aRnOKqUTL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B08BXGZ1Q4",
+          "sponsored": true,
+          "title": "Costzon Ride on Car, Excavator Toy w/Front Loader, Horn, Forward/Backward, Controllable Digging Bucket, Digger, 6V Battery Powered Electric Vehicle Construction Tractor, Electric Car for Kids",
+          "url": "https://www.amazon.com/dp/B08BXGZ1Q4"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/51UVfYMdDNL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0G2JYRM1V",
+          "sponsored": true,
+          "title": "Costzon Ukulele for Kids, 21 Inch 4 Strings Basswood Ukelele for Beginners, Hawaiian Guitar Musical Instruments Educational Toy Birthday Christmas Gift for Toddlers Boys Girls Students",
+          "url": "https://www.amazon.com/dp/B0G2JYRM1V"
+        }
+      ],
+      "delivery_location": {
+        "city": "Manhasset",
+        "postal_code": "11030",
+        "text": "Manhasset 11030"
+      },
+      "top_reviews": []
+    }
+  },
+  "meta": {
+    "as_of": "2026-12-02T11:36:14.309Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 167
+  }
+}

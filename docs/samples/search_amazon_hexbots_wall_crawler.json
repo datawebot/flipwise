@@ -1,0 +1,294 @@
+{
+  "request_id": "b59ac0ec-3dbb-43fa-9acc-bc19df8f0542",
+  "status": "done",
+  "products": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEYxRFAxR1lH",
+      "title": "HEX BOTS Glow-in-the-Dark Wall Crawler Gecko Remote Control Toy",
+      "url": "https://www.amazon.com/dp/B0F1DP1GYG",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 29.97,
+        "currency": "USD",
+        "text": "$29.97"
+      },
+      "original_price": null,
+      "rating": 4.3,
+      "review_count": 1500,
+      "image_url": "https://m.media-amazon.com/images/I/71zUEKFg3mL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEdZV1ZMRzZN",
+      "title": "RC Wall Climbing Gecko, Rechargeable Remote Control Robot for Kids",
+      "url": "https://www.amazon.com/dp/B0GYWVLG6M",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 35.99,
+        "currency": "USD",
+        "text": "$35.99"
+      },
+      "original_price": null,
+      "rating": 4.4,
+      "review_count": 247,
+      "image_url": "https://m.media-amazon.com/images/I/814CMtJtUkL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZXSlEyNjc5",
+      "title": "HEX Bots Wall Crawler Chameleon – Glow-in-The-Dark RC Toy Lizard with Wall Crawling Action, LED Eyes, Full Function Remote, USB Charging –Multi Color",
+      "url": "https://www.amazon.com/dp/B0FWJQ2679",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 49.97,
+        "currency": "USD",
+        "text": "$49.97"
+      },
+      "original_price": null,
+      "rating": 3.8,
+      "review_count": 20,
+      "image_url": "https://m.media-amazon.com/images/I/813zraX4O6L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEgxQzY4UldE",
+      "title": "RC Wall Climbing Gecko, Rechargeable Remote Control Lizard for Kids Ages 3+",
+      "url": "https://www.amazon.com/dp/B0H1C68RWD",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 38.47,
+        "currency": "USD",
+        "text": "$38.47"
+      },
+      "original_price": {
+        "amount": 49.99,
+        "currency": "USD",
+        "text": "$49.99"
+      },
+      "rating": 4.5,
+      "review_count": 622,
+      "image_url": "https://m.media-amazon.com/images/I/81-rDKjbh2L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEc2TDJaQkwy",
+      "title": "KETIEE RC Wall Crawler Gecko: Wall Climbing Gecko Toy for Kids",
+      "url": "https://www.amazon.com/dp/B0G6L2ZBL2",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 27.27,
+        "currency": "USD",
+        "text": "$27.27"
+      },
+      "original_price": {
+        "amount": 35.51,
+        "currency": "USD",
+        "text": "$35.51"
+      },
+      "rating": 4.4,
+      "review_count": 454,
+      "image_url": "https://m.media-amazon.com/images/I/710UortjxzL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEg4N05GMzRK",
+      "title": "RC Wall Crawler Gecko, Wall Climbing Gecko Toy for Kids 360° Rotating",
+      "url": "https://www.amazon.com/dp/B0H87NF34J",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 28.99,
+        "currency": "USD",
+        "text": "$28.99"
+      },
+      "original_price": {
+        "amount": 32.99,
+        "currency": "USD",
+        "text": "$32.99"
+      },
+      "rating": 4.6,
+      "review_count": 2100,
+      "image_url": "https://m.media-amazon.com/images/I/81HQiCe15RL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEdHVlExWlBQ",
+      "title": "HEX BOTS Explodapede Robotic Centipede Remote Control Toy",
+      "url": "https://www.amazon.com/dp/B0GGVQ1ZPP",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 29.97,
+        "currency": "USD",
+        "text": "$29.97"
+      },
+      "original_price": null,
+      "rating": 4.4,
+      "review_count": 85,
+      "image_url": "https://m.media-amazon.com/images/I/81xD6qrnBDL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEg3UzZTNUxN",
+      "title": "Wall Climbing Gecko, Remote Control Toys for Kids Ages 3-12, Birthday Gift",
+      "url": "https://www.amazon.com/dp/B0H7S6S5LM",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 29.99,
+        "currency": "USD",
+        "text": "$29.99"
+      },
+      "original_price": null,
+      "rating": 4.4,
+      "review_count": 16,
+      "image_url": "https://m.media-amazon.com/images/I/71bG3NvbBpL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEdZWFJHSjJQ",
+      "title": "RC Wall Climbing Gecko, Rechargeable Remote Control Robot for Kids",
+      "url": "https://www.amazon.com/dp/B0GYXRGJ2P",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 35.99,
+        "currency": "USD",
+        "text": "$35.99"
+      },
+      "original_price": null,
+      "rating": 4.4,
+      "review_count": 247,
+      "image_url": "https://m.media-amazon.com/images/I/81OHNKeH6LL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEdYVlFSUFlO",
+      "title": "Wall Crawler Gecko, Rechargeable Remote Control Lizard",
+      "url": "https://www.amazon.com/dp/B0GXVQRPYN",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 19.59,
+        "currency": "USD",
+        "text": "$19.59"
+      },
+      "original_price": null,
+      "rating": 3.8,
+      "review_count": 81,
+      "image_url": "https://m.media-amazon.com/images/I/71ydSvYAuXL.jpg",
+      "availability": null,
+      "sponsored": false
+    }
+  ],
+  "sponsored": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENTRlBMNkpO",
+      "title": "HEX BOTS Wall Crawler Gecko Rechargeable Remote Control Toy",
+      "url": "https://www.amazon.com/dp/B0CSFPL6JN",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 30.79,
+        "currency": "USD",
+        "text": "$30.79"
+      },
+      "original_price": null,
+      "rating": 4.2,
+      "review_count": 4000,
+      "image_url": "https://m.media-amazon.com/images/I/813jL06kWyL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEg5OFQ4MjhN",
+      "title": "Wall Climbing Gecko Toy for Boys, Remote Control Lizard That Climbs Walls, Ceilings and Floors, Rechargeable Wall Crawler Robot with Strong Suction and LED Eyes, Fun Birthday Gift for Kids Ages 4-12",
+      "url": "https://www.amazon.com/dp/B0H98T828M",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 29.99,
+        "currency": "USD",
+        "text": "$29.99"
+      },
+      "original_price": {
+        "amount": 32.99,
+        "currency": "USD",
+        "text": "$32.99"
+      },
+      "rating": 5,
+      "review_count": 5,
+      "image_url": "https://m.media-amazon.com/images/I/71vUCShYo6L.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEg0R0NLWFhU",
+      "title": "Wall Climbing Gecko Toy Birthday Gift for Boy Age 4 5 6 7 8 9 10+ Year Old",
+      "url": "https://www.amazon.com/dp/B0H4GCKXXT",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 26.99,
+        "currency": "USD",
+        "text": "$26.99"
+      },
+      "original_price": {
+        "amount": 39.99,
+        "currency": "USD",
+        "text": "$39.99"
+      },
+      "rating": 4.5,
+      "review_count": 155,
+      "image_url": "https://m.media-amazon.com/images/I/711tl3X9FHL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEg3OTlOWERN",
+      "title": "RC Wall Climbing Gecko Toy, Birthday Gift for Boys 3 4 5 6 7 8+Years Old",
+      "url": "https://www.amazon.com/dp/B0H799NXDM",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 49.99,
+        "currency": "USD",
+        "text": "$49.99"
+      },
+      "original_price": null,
+      "rating": 4.2,
+      "review_count": 43,
+      "image_url": "https://m.media-amazon.com/images/I/71hvHJwrARL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEhLVko2MkxD",
+      "title": "RC Wall Climbing Gecko Remote Control Toy, Glow in the Dark",
+      "url": "https://www.amazon.com/dp/B0HKVJ62LC",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 29.99,
+        "currency": "USD",
+        "text": "$29.99"
+      },
+      "original_price": {
+        "amount": 49.99,
+        "currency": "USD",
+        "text": "$49.99"
+      },
+      "rating": 4.6,
+      "review_count": 24,
+      "image_url": "https://m.media-amazon.com/images/I/81tfoHpzomL.jpg",
+      "availability": null,
+      "sponsored": true
+    }
+  ],
+  "next_cursor": null,
+  "meta": {
+    "as_of": "2026-12-02T13:16:38.667Z",
+    "country": "US",
+    "credits_used": 5,
+    "credits_left": 10150
+  }
+}

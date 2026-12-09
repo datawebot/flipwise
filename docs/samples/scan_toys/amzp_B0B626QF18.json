@@ -1,0 +1,624 @@
+{
+  "request_id": "49cc8d25-8733-4f34-a3f7-f34d4ae7ca85",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEI2MjZRRjE4",
+    "title": "Barbie Skipper Babysitters, Inc. Crib Playset with Doll, Baby Doll with Sleepy Eyes, Furniture & Accessories",
+    "url": "https://www.amazon.com/dp/B0B626QF18",
+    "shop": "amazon.com",
+    "price": {
+      "amount": 21.28,
+      "currency": "USD",
+      "text": "$21.28"
+    },
+    "original_price": null,
+    "rating": 4.8,
+    "review_count": 1872,
+    "image_url": "https://m.media-amazon.com/images/I/61lT+TJOBKL._AC_SL1500_.jpg",
+    "availability": "in_stock",
+    "sponsored": null,
+    "details": {
+      "brand": "Barbie",
+      "category_path": [
+        "Toys & Games",
+        "Dolls & Accessories",
+        "Playsets"
+      ],
+      "description": "This bedtime-themed Barbie Skipper Babysitters Inc. playset inspired by the movie lets kids explore their nurturing side with Skipper doll, a baby doll -with dreamy sleep feature -a crib and storytelling pieces. Help give baby a bottle or pacifier and watch their eyes grow sleepy! Kids can collect all the Babysitters Inc. dolls and toys for endless Barbie babysitting adventures (each sold separately, subject to availability). Dolls cannot stand alone. Colors and decorations may vary.",
+      "feature_bullets": [
+        "Play out bedtime babysitting stories with the Barbie Skipper Babysitters Inc. doll and accessories playset inspired by the movie Barbie Skipper & The Big Babysitting Adventure",
+        "This dreamy set features Skipper friend doll, a baby doll with cool action, a crib with mobile and 4 storytelling pieces",
+        "Give the baby doll the bottle or pacifier and watch the little cutie's eyes grow sleepy and close -remove to 'wake' back up",
+        "Dream up all kinds of babysitting adventures with additional pieces that include a mobile for the crib, teddy bear, storybook and blanket for caretaking fun",
+        "Skipper friend doll wears her signature outfit as seen in the film and has blue streaks in her long hair",
+        "With so many pieces, the playset makes a great toy for young nurturers, aspiring babysitters and new siblings",
+        "Kids can collect all the Barbie babysitting dolls and inspire real-world play for kids ages 3 years and older (each sold separately, subject to availability)"
+      ],
+      "price_min": null,
+      "price_max": null,
+      "discount_label": null,
+      "stock": null,
+      "sold_count": 100,
+      "sold_count_basis": "monthly",
+      "identifiers": [
+        {
+          "type": "asin",
+          "value": "B0B626QF18"
+        },
+        {
+          "type": "parent_asin",
+          "value": "B0C7WN8Z46"
+        },
+        {
+          "type": "mpn",
+          "value": "HJY34"
+        },
+        {
+          "type": "gtin",
+          "value": "194735098309"
+        },
+        {
+          "type": "gtin",
+          "value": "194735112159"
+        }
+      ],
+      "specs_raw": [
+        {
+          "name": "Brand Name",
+          "value": "Barbie"
+        },
+        {
+          "name": "Included Components",
+          "value": "Includes 1 Skipper babysitter doll, 1 baby doll with eye feature, 1 crib with mobile, 1 bottle, 1 pacifier, 1 storybook, a teddy bear and 1 blanket. Doll cannot stand alone. Colors and decorations may vary."
+        },
+        {
+          "name": "Age Range Description",
+          "value": "Kid"
+        },
+        {
+          "name": "character",
+          "value": "Skipper"
+        },
+        {
+          "name": "Manufacturer Warranty Description",
+          "value": "No Warranty"
+        },
+        {
+          "name": "UPC",
+          "value": "194735098309 194735112159"
+        },
+        {
+          "name": "Global Trade Identification Number",
+          "value": "00194735098309"
+        },
+        {
+          "name": "Toy Figure Type",
+          "value": "Doll"
+        },
+        {
+          "name": "Unit Count",
+          "value": "1 Count"
+        },
+        {
+          "name": "Item Type Name",
+          "value": "Toy"
+        },
+        {
+          "name": "Manufacturer",
+          "value": "Mattel"
+        },
+        {
+          "name": "Model Number",
+          "value": "HJY34"
+        },
+        {
+          "name": "Manufacturer Part Number",
+          "value": "HJY34"
+        },
+        {
+          "name": "Set Name",
+          "value": "Barbie Skipper Babysitters Inc. Crib Playset"
+        },
+        {
+          "name": "Best Sellers Rank",
+          "value": "#67,039 in Toys & Games ( See Top 100 in Toys & Games ) #381 in Doll Playsets"
+        },
+        {
+          "name": "ASIN",
+          "value": "B0B626QF18"
+        },
+        {
+          "name": "Customer Reviews",
+          "value": "4.8 4.8 out of 5 stars (1,872) 4.8 out of 5 stars"
+        },
+        {
+          "name": "Manufacturer recommended age",
+          "value": "3 years and up"
+        },
+        {
+          "name": "Item Dimensions",
+          "value": "1.18 x 3.39 x 10.47 inches"
+        },
+        {
+          "name": "Item Weight",
+          "value": "143 g"
+        },
+        {
+          "name": "Number of Pieces",
+          "value": "4"
+        },
+        {
+          "name": "Color",
+          "value": "Multicolor"
+        },
+        {
+          "name": "Theme",
+          "value": "Movie"
+        },
+        {
+          "name": "Material Type",
+          "value": "Plastic"
+        }
+      ],
+      "images": [
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/61lT+TJOBKL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71kp0HAG8EL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71m9yGzrc6L._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71fZG0kxU+L._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71JvFmGGq0L._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71G4tPVRpiL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71sEfjRKLML._AC_SL1500_.jpg"
+        },
+        {
+          "alt": "Multicolor / Purple Hair",
+          "url": "https://m.media-amazon.com/images/I/61ZxRGZGBBL._AC_SL1500_.jpg"
+        }
+      ],
+      "image_count": 8,
+      "option_names": [
+        "Color",
+        "Style"
+      ],
+      "variant_count": 2,
+      "variants": [
+        {
+          "available": true,
+          "discount_label": null,
+          "final_price": 21.28,
+          "id": "B0B626QF18",
+          "image_url": "https://m.media-amazon.com/images/I/61lT+TJOBKL._AC_SL1500_.jpg",
+          "name": "Multicolor / Blue Hair",
+          "options": {
+            "Color": "Multicolor",
+            "Style": "Blue Hair"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        },
+        {
+          "available": null,
+          "discount_label": null,
+          "final_price": null,
+          "id": "B0B626JYKQ",
+          "image_url": "https://m.media-amazon.com/images/I/61ZxRGZGBBL._AC_SL1500_.jpg",
+          "name": "Multicolor / Purple Hair",
+          "options": {
+            "Color": "Multicolor",
+            "Style": "Purple Hair"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        }
+      ],
+      "seller": {
+        "id": "A9Z0ME1WH123A",
+        "name": "Chewys Toy Chest",
+        "type": "marketplace",
+        "url": "https://www.amazon.com/sp?seller=A9Z0ME1WH123A"
+      },
+      "rating_scale": 5,
+      "warnings": [
+        "variant_prices_missing"
+      ],
+      "best_sellers_rank": [
+        {
+          "category": "Toys & Games",
+          "rank": 67039
+        },
+        {
+          "category": "Doll Playsets",
+          "rank": 381
+        }
+      ],
+      "condition": "new",
+      "dimensions": null,
+      "weight": "143 g",
+      "model_number": "HJY34",
+      "manufacturer": "Mattel",
+      "date_first_available": null,
+      "ships_from": "Amazon",
+      "fulfilled_by_amazon": true,
+      "prime": true,
+      "amazons_choice": false,
+      "best_seller_badge": null,
+      "deal_badge": null,
+      "coupon": null,
+      "unit_price": null,
+      "subscribe_save_price": null,
+      "shipping_price": 0,
+      "delivery": [
+        {
+          "condition": "on orders shipped by Amazon over $35",
+          "date": "Monday, December 7",
+          "price": "FREE",
+          "text": "FREE delivery Monday, December 7 on orders shipped by Amazon over $35"
+        },
+        {
+          "condition": null,
+          "date": "Friday, December 4",
+          "price": "FREE",
+          "text": "Or Prime members get FREE delivery Friday, December 4 . Join Prime"
+        }
+      ],
+      "return_policy": "FREE refund/replacement until Jan 31, 2027",
+      "offers_count": 56,
+      "offers_min_price": 20.99,
+      "max_order_quantity": 30,
+      "brand_store_url": null,
+      "rating_distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 4,
+        "4": 10,
+        "5": 86
+      },
+      "review_summary": "Customers find the Barbie Skipper Babysitters Inc playset adorable and worth the price, with one noting it provides endless opportunities for imaginative play and role-playing. Customers report their children were happy and thrilled with the toy, and one mentions the opening and closing eyes on the baby doll are very sweet. The small parts receive mixed feedback, with several customers noting they are very tiny.",
+      "product_overview": [],
+      "whats_in_the_box": [
+        "Includes 1 Skipper babysitter doll, 1 baby doll with eye feature, 1 crib with mobile, 1 bottle, 1 pacifier, 1 storybook, a teddy bear and 1 blanket. Doll cannot stand alone. Colors and decorations may vary."
+      ],
+      "important_information": [
+        {
+          "name": "Safety Information",
+          "value": "WARNING: CHOKING HAZARD - Small Parts. Not for children under 3 yrs."
+        }
+      ],
+      "videos": [
+        {
+          "duration_seconds": 20,
+          "thumbnail": "https://m.media-amazon.com/images/I/51S4X-5WYRL.SX522_.jpg",
+          "title": "FHY97 - Barbie Babysitter - Demo",
+          "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/cf48ee34-d908-42d4-8c9b-84339d53aee4/default.jobtemplate.hls.m3u8"
+        },
+        {
+          "duration_seconds": 57,
+          "thumbnail": "https://m.media-amazon.com/images/I/71ZFBWQ1CBL.SX522_.jpg",
+          "title": "Product Overview Video",
+          "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/99493916-b329-4f73-b012-f31b63c1f429/default.vertical.jobtemplate.hls.m3u8"
+        }
+      ],
+      "related_products": [
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/A1TDRJ+zZlL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B082N2TFZG",
+          "sponsored": true,
+          "title": "199 Pcs Doll Clothes and Accessories, 5 Wedding Gowns 9 Fashion Dresses 3 Tops 3 Pants 3 Bikini Swimsuits 20 Shoes for 11.5 inch Doll Christmas Stocking Stuffers Girls Gift Age 5-7 8-10",
+          "url": "https://www.amazon.com/dp/B082N2TFZG"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81FQf7SetTL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0H4QN6PVB",
+          "sponsored": true,
+          "title": "Family Dolls Playset Include Total 6pcs People: 11.5 inch Pregnant Mom, Dad, a Smal...",
+          "url": "https://www.amazon.com/dp/B0H4QN6PVB"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/A1Rs+azbUhL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B087G8GNSS",
+          "sponsored": true,
+          "title": "219 Pcs Doll Clothes and Accessories Kit, Include Princess Gowns, Fashion Skirt, Slip Dresses, Tops, Pants, Bikini Swimsuits, Shoes, Crowns, Necklaces, Glasses, Hangers in Gift Box for 11\"-12\" Dolls",
+          "url": "https://www.amazon.com/dp/B087G8GNSS"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/812Cf7QtUiL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GBZDV9XY",
+          "sponsored": true,
+          "title": "Barbie Weekend Escape House Playset | 10 Accessories Including Cookies to \"Bake\", Kitten, 4 Play Areas, 2 Bunk Beds & 360-degree Play",
+          "url": "https://www.amazon.com/dp/B0GBZDV9XY"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/91DgDWXg5gL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0CKQJ2V1Y",
+          "sponsored": true,
+          "title": "Style Shine Foldable 1-Story Dollhouse, Doll House Playset for Kid Age 3-10 | Playhouse Include 60+ PCS Furnitures & Accessories, Bedroom Bathroom Slide & Swing Playset Gift Toys for Kid Girls",
+          "url": "https://www.amazon.com/dp/B0CKQJ2V1Y"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81TXC+PX-jL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DDHDVQ5D",
+          "sponsored": true,
+          "title": "76 Pcs Doll Car Playset Clothes and Accessories with 11.5 Inch Doll | Includes pink...",
+          "url": "https://www.amazon.com/dp/B0DDHDVQ5D"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/9167RhnF9GL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GMP7Q1ZD",
+          "sponsored": true,
+          "title": "Style Shine 3-Story Dollhouse, Foldable Doll House Playset for Kid Age 3+ | Playhouse with 60+ PCS Furnitures & Accessories, 5 Rooms and Elevator Playset Toys Gift for Kid Girls",
+          "url": "https://www.amazon.com/dp/B0GMP7Q1ZD"
+        },
+        {
+          "group": "Featured items you may like",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/71b-DF-0VYL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B09T3DCGBP",
+          "sponsored": false,
+          "title": "Amazon Basics 8-Piece Pretend Play Purse Toy with Accessories for Girls Ages 3 and Up, Kids Toy Handbag Gift Set Including Smartphone, Sunglasses, Pretend Makeup Kit, Keys and Credit Card, Pink",
+          "url": "https://www.amazon.com/dp/B09T3DCGBP"
+        },
+        {
+          "group": "Featured items you may like",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/71mxOl6SanL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B0CBNNSB6C",
+          "sponsored": false,
+          "title": "Barbie Skipper Doll & Playset with Accessories, Babysitting Set Themed to Mealtime, Color-Change Toy Play",
+          "url": "https://www.amazon.com/dp/B0CBNNSB6C"
+        },
+        {
+          "group": "Featured items you may like",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/514mjDtm-BL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B0B6279HRM",
+          "sponsored": false,
+          "title": "Barbie Skipper Babysitters Inc Baby Small Doll & Accessories | First Tooth Playset with Appearing & Disappearing Tooth, Gift for Barbie Fans",
+          "url": "https://www.amazon.com/dp/B0B6279HRM"
+        },
+        {
+          "group": "Featured items you may like",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/81A+B7pgALL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B0FDGZDRGS",
+          "sponsored": false,
+          "title": "Barbie Skipper Babysitters Inc. Playset with Brunette Doll | Blonde Baby Doll, Stroller with Removable Car Seat and 7 Accessories",
+          "url": "https://www.amazon.com/dp/B0FDGZDRGS"
+        },
+        {
+          "group": "Featured items you may like",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/71vlD7R4ywL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B0BLJRDTDJ",
+          "sponsored": false,
+          "title": "Barbie Skipper Babysitters Inc Ultimate Daycare Playset | with 3 Dolls, Furniture and 15 or more Accessories, Includes Bunk Beds and Color-Change Easel",
+          "url": "https://www.amazon.com/dp/B0BLJRDTDJ"
+        },
+        {
+          "group": "Featured items you may like",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/71oUJn1U+qL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B07XD6F537",
+          "sponsored": false,
+          "title": "Barbie Skipper Babysitters Inc Doll & Accessories, Feeding & Bath Set with Color-Change Baby Doll, Tub & Accessories",
+          "url": "https://www.amazon.com/dp/B07XD6F537"
+        },
+        {
+          "group": "Brands you might like",
+          "image_url": "https://m.media-amazon.com/images/I/71PKMliIqiL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0G42RDWFP",
+          "sponsored": true,
+          "title": "Barbie Malibu Family & Friends Limitless Adventure Blonde Fashion Doll | with Baggage Claim, Luggage, Trolly, Conveyer Belt and Carry-On",
+          "url": "https://www.amazon.com/dp/B0G42RDWFP"
+        },
+        {
+          "group": "Brands you might like",
+          "image_url": "https://m.media-amazon.com/images/I/71wdLaj999L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0HGPWJ33H",
+          "sponsored": true,
+          "title": "Large Foldable Doll House for Girls, Dollhouse with Working Elevator | 11.5 Inch Do...",
+          "url": "https://www.amazon.com/dp/B0HGPWJ33H"
+        },
+        {
+          "group": "Brands you might like",
+          "image_url": "https://m.media-amazon.com/images/I/81pdkoK8TML._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0HJXC9DH7",
+          "sponsored": true,
+          "title": "Barbie™ Deluxe Pet Pram Play Set | Foldable Pretend Play Stroller with Plush Puppy & Pet Care Accessories - Pet Parent Role Play Toy for Kids",
+          "url": "https://www.amazon.com/dp/B0HJXC9DH7"
+        },
+        {
+          "group": "Brands you might like",
+          "image_url": "https://m.media-amazon.com/images/I/71NWpd9hcbL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B083YV595D",
+          "sponsored": true,
+          "title": "BETTINA Magical Lights Unicom and Princess Doll, Horse Toys Playset, Unicorn Toys Princess Gifts for 3 to 7 Year Olds Girls Kids",
+          "url": "https://www.amazon.com/dp/B083YV595D"
+        },
+        {
+          "group": "Brands you might like",
+          "image_url": "https://m.media-amazon.com/images/I/81pu503U8vL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0HG4SNBJQ",
+          "sponsored": true,
+          "title": "Large Doll House W/Elevator, Foldable Dollhouse Playhouse with Spacious Rooms & Big Furnitures, Girls Dolls House Toys Gifts for Kids Ages 3+",
+          "url": "https://www.amazon.com/dp/B0HG4SNBJQ"
+        },
+        {
+          "group": "Brands you might like",
+          "image_url": "https://m.media-amazon.com/images/I/818tH2IFtYL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0C7GST7SJ",
+          "sponsored": true,
+          "title": "BETTINA Princess Doll with Color Changing Unicorn Toys, Unicorn Changes Color Under Sunshine, 11.5 Inch Doll with Princess Dress&Acessories, Xmas Birthday Toys Gifts for Girls 3-12",
+          "url": "https://www.amazon.com/dp/B0C7GST7SJ"
+        }
+      ],
+      "part_number": "HJY34",
+      "ingredients": null,
+      "from_the_manufacturer": {
+        "images": [
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/8682b4bb-a7cb-4403-b4b5-736e9295c1d7.__CR0,0,2000,619_PT0_SX970_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/51187797-1527-4c0b-b479-07d45c2216c6.__CR0,0,2000,619_PT0_SX970_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/c3300efe-466d-4de7-b860-4b9a1161089b.__CR0,0,2000,2000_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/ea46cd9a-05a8-43d7-8255-b303270509a5.__CR0,0,2000,2000_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/37860153-757d-42be-8cd6-476471212864.__CR0,0,2000,2000_PT0_SX300_V1___.jpg"
+        ],
+        "text": "Babysitting Adventures Ahead! Kids can give this sweet baby sweet dreams with this dolls and crib playset inspired by Skipper and the Big Babysitting Adventure. It comes with Skipper doll and a baby doll whose eyes really close! It's easy to put this little one to sleep -- the baby doll's eyes close whenever given a pacifier or bottle. Baby can sleep in the crib, where an adorable mobile offers entertainment with 3 colorful hanging shapes. Additional accessories let aspiring babysitters role-play feeding, naptime and other care stories for both daytime and nighttime adventures. Be the Babysitter with Skipper Babysitting Playsets! Skipper babysitting dolls and playsets encourage kids to join the squad in trying out new things and achieving their goals. Kids can collect them all to explore even more dreams and storytelling fun (each sold separately, subject to availability)."
+      },
+      "from_the_brand": null,
+      "documents": [],
+      "warranty_and_support": [
+        {
+          "name": "Warranty & Support",
+          "value": "Amazon.com Return Policy : Amazon.com Voluntary 30-Day Return Guarantee: You can return many items you have purchased within 30 days following delivery of the item to you. Our Voluntary 30-Day Return Guarantee does not affect your legal right of withdrawal in any way. You can find out more about the exceptions and conditions here ."
+        },
+        {
+          "name": "Manufacturer Warranty Description",
+          "value": "No Warranty"
+        }
+      ],
+      "sustainability_features": [],
+      "protection_plans": [],
+      "other_sellers": [],
+      "newer_model": null,
+      "sponsored_products": [
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/A1TDRJ+zZlL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B082N2TFZG",
+          "sponsored": true,
+          "title": "199 Pcs Doll Clothes and Accessories, 5 Wedding Gowns 9 Fashion Dresses 3 Tops 3 Pants 3 Bikini Swimsuits 20 Shoes for 11.5 inch Doll Christmas Stocking Stuffers Girls Gift Age 5-7 8-10",
+          "url": "https://www.amazon.com/dp/B082N2TFZG"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81FQf7SetTL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0H4QN6PVB",
+          "sponsored": true,
+          "title": "Family Dolls Playset Include Total 6pcs People: 11.5 inch Pregnant Mom, Dad, a Smal...",
+          "url": "https://www.amazon.com/dp/B0H4QN6PVB"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/A1Rs+azbUhL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B087G8GNSS",
+          "sponsored": true,
+          "title": "219 Pcs Doll Clothes and Accessories Kit, Include Princess Gowns, Fashion Skirt, Slip Dresses, Tops, Pants, Bikini Swimsuits, Shoes, Crowns, Necklaces, Glasses, Hangers in Gift Box for 11\"-12\" Dolls",
+          "url": "https://www.amazon.com/dp/B087G8GNSS"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/812Cf7QtUiL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GBZDV9XY",
+          "sponsored": true,
+          "title": "Barbie Weekend Escape House Playset | 10 Accessories Including Cookies to \"Bake\", Kitten, 4 Play Areas, 2 Bunk Beds & 360-degree Play",
+          "url": "https://www.amazon.com/dp/B0GBZDV9XY"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/91DgDWXg5gL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0CKQJ2V1Y",
+          "sponsored": true,
+          "title": "Style Shine Foldable 1-Story Dollhouse, Doll House Playset for Kid Age 3-10 | Playhouse Include 60+ PCS Furnitures & Accessories, Bedroom Bathroom Slide & Swing Playset Gift Toys for Kid Girls",
+          "url": "https://www.amazon.com/dp/B0CKQJ2V1Y"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81TXC+PX-jL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DDHDVQ5D",
+          "sponsored": true,
+          "title": "76 Pcs Doll Car Playset Clothes and Accessories with 11.5 Inch Doll | Includes pink...",
+          "url": "https://www.amazon.com/dp/B0DDHDVQ5D"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/9167RhnF9GL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GMP7Q1ZD",
+          "sponsored": true,
+          "title": "Style Shine 3-Story Dollhouse, Foldable Doll House Playset for Kid Age 3+ | Playhouse with 60+ PCS Furnitures & Accessories, 5 Rooms and Elevator Playset Toys Gift for Kid Girls",
+          "url": "https://www.amazon.com/dp/B0GMP7Q1ZD"
+        },
+        {
+          "group": "Brands you might like",
+          "image_url": "https://m.media-amazon.com/images/I/71PKMliIqiL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0G42RDWFP",
+          "sponsored": true,
+          "title": "Barbie Malibu Family & Friends Limitless Adventure Blonde Fashion Doll | with Baggage Claim, Luggage, Trolly, Conveyer Belt and Carry-On",
+          "url": "https://www.amazon.com/dp/B0G42RDWFP"
+        },
+        {
+          "group": "Brands you might like",
+          "image_url": "https://m.media-amazon.com/images/I/71wdLaj999L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0HGPWJ33H",
+          "sponsored": true,
+          "title": "Large Foldable Doll House for Girls, Dollhouse with Working Elevator | 11.5 Inch Do...",
+          "url": "https://www.amazon.com/dp/B0HGPWJ33H"
+        },
+        {
+          "group": "Brands you might like",
+          "image_url": "https://m.media-amazon.com/images/I/81pdkoK8TML._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0HJXC9DH7",
+          "sponsored": true,
+          "title": "Barbie™ Deluxe Pet Pram Play Set | Foldable Pretend Play Stroller with Plush Puppy & Pet Care Accessories - Pet Parent Role Play Toy for Kids",
+          "url": "https://www.amazon.com/dp/B0HJXC9DH7"
+        },
+        {
+          "group": "Brands you might like",
+          "image_url": "https://m.media-amazon.com/images/I/71NWpd9hcbL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B083YV595D",
+          "sponsored": true,
+          "title": "BETTINA Magical Lights Unicom and Princess Doll, Horse Toys Playset, Unicorn Toys Princess Gifts for 3 to 7 Year Olds Girls Kids",
+          "url": "https://www.amazon.com/dp/B083YV595D"
+        },
+        {
+          "group": "Brands you might like",
+          "image_url": "https://m.media-amazon.com/images/I/81pu503U8vL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0HG4SNBJQ",
+          "sponsored": true,
+          "title": "Large Doll House W/Elevator, Foldable Dollhouse Playhouse with Spacious Rooms & Big Furnitures, Girls Dolls House Toys Gifts for Kids Ages 3+",
+          "url": "https://www.amazon.com/dp/B0HG4SNBJQ"
+        },
+        {
+          "group": "Brands you might like",
+          "image_url": "https://m.media-amazon.com/images/I/818tH2IFtYL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0C7GST7SJ",
+          "sponsored": true,
+          "title": "BETTINA Princess Doll with Color Changing Unicorn Toys, Unicorn Changes Color Under Sunshine, 11.5 Inch Doll with Princess Dress&Acessories, Xmas Birthday Toys Gifts for Girls 3-12",
+          "url": "https://www.amazon.com/dp/B0C7GST7SJ"
+        }
+      ],
+      "delivery_location": {
+        "city": "Sunnyside",
+        "postal_code": "11104",
+        "text": "Sunnyside 11104"
+      },
+      "top_reviews": []
+    }
+  },
+  "meta": {
+    "as_of": "2026-12-02T13:37:12.922Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 10055
+  }
+}

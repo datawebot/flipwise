@@ -1,0 +1,683 @@
+{
+  "request_id": "775aad9e-c159-488c-9396-feee5c2d5af3",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvQmVzdC1DaG9pY2UtUHJvZHVjdHMtMTlpbi1LaWRzLUZsYXNoLUd1aXRhci1QcmV0ZW5kLVBsYXktTXVzaWNhbC1JbnN0cnVtZW50LVRveS1mb3ItVG9kZGxlcnMtdy1NaWMtU3RhbmQtUGluay8zMTk1MDY3ODI",
+    "title": "Best Choice Products 19in Kids Flash Guitar, Pretend Play Musical Instrument Toy for Toddlers w/ Mic, Stand - Pink",
+    "url": "https://www.walmart.com/ip/Best-Choice-Products-19in-Kids-Flash-Guitar-Pretend-Play-Musical-Instrument-Toy-for-Toddlers-w-Mic-Stand-Pink/319506782",
+    "shop": "walmart.com",
+    "price": {
+      "amount": 20.99,
+      "currency": "USD",
+      "text": "$20.99"
+    },
+    "original_price": {
+      "amount": 49.99,
+      "currency": "USD",
+      "text": "$49.99"
+    },
+    "rating": 4.2,
+    "review_count": 5438,
+    "image_url": "https://i5.walmartimages.com/seo/Best-Choice-Products-19in-Kids-Flash-Guitar-Pretend-Play-Musical-Instrument-Toy-for-Toddlers-w-Mic-Stand-Pink_56a772dc-39ba-4fe4-9869-76b9eb78d185.6db3bf7ab685d5e49ac34790e7e902be.jpeg",
+    "availability": "in_stock",
+    "sponsored": null,
+    "details": {
+      "brand": "Best Choice Products",
+      "category_path": [
+        "Toys",
+        "Pretend Play",
+        "Play Home & Garden",
+        "Kids Musical Instruments"
+      ],
+      "description": "Let your child rock out to the strum of their own guitar! Complete with an easy-to-use mini electric guitar, working microphone, and adjustable mic stand, this fun set gives little ones the confidence to be the star of the show. Kids can jam to 12 preset tunes or plug in an iPod, smartphone, or other media to pretend they're the mastermind behind their favorite music. With bright-shining lights built into the body, this guitar will keep any toddler at the center of attention! Requires 3 AA batteries, sold separately.",
+      "feature_bullets": [
+        "COMPLETE SET: Enjoy a musical toy complete with a guitar, strap, microphone, stand, and media cord for inspiration and fun for ages 3 years and up",
+        "BATTERY POWERED: Use three AA batteries (not included) and watch your little one transform any outing into a musical performance on the go",
+        "MUSICAL VARIETY: Includes 8 musical note buttons, plus a demo mode with 12 preset songs and flashing lights to brighten the show",
+        "CONNECT & PLAY: Easily connects to smartphones and any other audio device, fostering imaginative thinking by letting kids pretend they're playing their favorite tunes (compatible media not included)",
+        "ADJUSTABLE MIC STAND: Raise and lower the microphone stand to fit children of all sizes and help them perform as they grow up; OVERALL DIMENSIONS: 19\"(L) x 7.5\"(W) x 1.75\"(H)"
+      ],
+      "price_min": null,
+      "price_max": null,
+      "discount_label": "SAVE $29.00",
+      "stock": null,
+      "sold_count": null,
+      "sold_count_basis": null,
+      "identifiers": [
+        {
+          "type": "walmart_item_id",
+          "value": "319506782"
+        },
+        {
+          "type": "gtin",
+          "value": "842957113088"
+        },
+        {
+          "type": "mpn",
+          "value": "SKY4920"
+        }
+      ],
+      "specs_raw": [
+        {
+          "name": "Toy musical instrument type",
+          "value": "Toy Guitars"
+        },
+        {
+          "name": "Age range",
+          "value": "All Ages"
+        },
+        {
+          "name": "Brand",
+          "value": "Best Choice Products"
+        },
+        {
+          "name": "Color",
+          "value": "Pink"
+        },
+        {
+          "name": "Color category",
+          "value": "Pink"
+        },
+        {
+          "name": "Age group",
+          "value": "Child"
+        },
+        {
+          "name": "Power type",
+          "value": "Battery"
+        },
+        {
+          "name": "Items included",
+          "value": "Guitar, strap, microphone, stand, and media cord"
+        },
+        {
+          "name": "Weight",
+          "value": "1 lb"
+        },
+        {
+          "name": "Piece count",
+          "value": "5"
+        },
+        {
+          "name": "Theme",
+          "value": "Pink"
+        },
+        {
+          "name": "Has written warranty",
+          "value": "No"
+        }
+      ],
+      "images": [
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/seo/Best-Choice-Products-19in-Kids-Flash-Guitar-Pretend-Play-Musical-Instrument-Toy-for-Toddlers-w-Mic-Stand-Pink_56a772dc-39ba-4fe4-9869-76b9eb78d185.6db3bf7ab685d5e49ac34790e7e902be.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/e7ffc3ad-7afc-42d2-9664-810b99027a50.df3673597b28a0255bc91a665e8da472.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/dfd265d2-5768-40b0-bc14-37b32d2c58e9.7b595beadff889456f8778d2821efe1f.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/08400caf-529b-43d5-bd2b-c1f74712c85c.300ed2914fe4fcb330c009aa8e7ba3c5.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/6f33728d-358f-4a51-8478-47348f0ca5fe.e264d7a3c2c6cfa1976295c9a2bd655c.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/868b087f-e883-4bc2-86c5-ff9bd276da14.82afff5c6588a389806fdf09c04a015d.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/7207aff1-18ef-4e4b-a9f4-450adf5f1907.7706ccc0952fa8096373eb1b3c992678.jpeg"
+        }
+      ],
+      "image_count": 7,
+      "option_names": [
+        "Theme"
+      ],
+      "variant_count": 6,
+      "variants": [
+        {
+          "available": true,
+          "discount_label": null,
+          "final_price": 20.99,
+          "id": "319506782",
+          "image_url": "https://i5.walmartimages.com/seo/Best-Choice-Products-19in-Kids-Flash-Guitar-Pretend-Play-Musical-Instrument-Toy-for-Toddlers-w-Mic-Stand-Pink_56a772dc-39ba-4fe4-9869-76b9eb78d185.6db3bf7ab685d5e49ac34790e7e902be.jpeg",
+          "name": "Pink",
+          "options": {
+            "Theme": "Pink"
+          },
+          "price_before_discount": null,
+          "sku": "6IJP6ZSBG5MW",
+          "stock": null
+        },
+        {
+          "available": true,
+          "discount_label": null,
+          "final_price": 20.99,
+          "id": "5311609670",
+          "image_url": "https://i5.walmartimages.com/seo/Best-Choice-Products-19in-Kids-Flash-Guitar-Pretend-Play-Musical-Instrument-Toy-for-Toddlers-w-Mic-Stand-Navy_2573d5bb-50bb-46d3-bd5d-22c686d14cc1.c88615396746525b5523dc9f2ca0434a.jpeg",
+          "name": "Soft Blue",
+          "options": {
+            "Theme": "Soft Blue"
+          },
+          "price_before_discount": null,
+          "sku": "4K18RPM14HVR",
+          "stock": null
+        },
+        {
+          "available": true,
+          "discount_label": null,
+          "final_price": 20.99,
+          "id": "14237616206",
+          "image_url": "https://i5.walmartimages.com/seo/Best-Choice-Products-19in-Kids-Flash-Guitar-Pretend-Play-Musical-Instrument-Toy-for-Toddlers-w-Mic-Stand-Royal-Blue_acfab115-b757-47b8-94fd-947bcaf6f642.7f040602c285d97a850208214ce24f8e.jpeg",
+          "name": "Blue",
+          "options": {
+            "Theme": "Blue"
+          },
+          "price_before_discount": null,
+          "sku": "3YFQH7KGJOSH",
+          "stock": null
+        },
+        {
+          "available": false,
+          "discount_label": null,
+          "final_price": 20.99,
+          "id": "14278061055",
+          "image_url": "https://i5.walmartimages.com/seo/Best-Choice-Products-19in-Kids-Flash-Guitar-Pretend-Play-Musical-Instrument-Toy-for-Toddlers-w-Mic-Stand-Black_b96b18c2-80fb-47ce-bdbf-815e422d68cb.3c1eb87baaf64fcd5a35f69504690a58.jpeg",
+          "name": "Black",
+          "options": {
+            "Theme": "Black"
+          },
+          "price_before_discount": null,
+          "sku": "3Z3R16A8BMZ4",
+          "stock": null
+        },
+        {
+          "available": true,
+          "discount_label": null,
+          "final_price": 20.99,
+          "id": "14242351668",
+          "image_url": "https://i5.walmartimages.com/seo/Best-Choice-Products-19in-Kids-Flash-Guitar-Pretend-Play-Musical-Instrument-Toy-for-Toddlers-w-Mic-Stand-Light-Pink_dab35fc7-74bf-4bc2-84e8-a4281d2fd5ae.08fc5cab7aea1e34e9bb40d519ee7158.jpeg",
+          "name": "Soft Pink",
+          "options": {
+            "Theme": "Soft Pink"
+          },
+          "price_before_discount": null,
+          "sku": "474N4MCT8HXC",
+          "stock": null
+        },
+        {
+          "available": true,
+          "discount_label": null,
+          "final_price": 20.99,
+          "id": "14278011129",
+          "image_url": "https://i5.walmartimages.com/seo/Best-Choice-Products-19in-Kids-Flash-Guitar-Pretend-Play-Musical-Instrument-Toy-for-Toddlers-w-Mic-Stand-Purple_98229c8d-984c-4332-a9b0-09d90e638660.4148186a0a95353d604751ce6f7de35e.jpeg",
+          "name": "Purple",
+          "options": {
+            "Theme": "Purple"
+          },
+          "price_before_discount": null,
+          "sku": "3RRFMX8RUFLG",
+          "stock": null
+        }
+      ],
+      "seller": {
+        "id": "383B5563306442998C17D05136494ED3",
+        "name": "Best Choice Products",
+        "rating": 4.3,
+        "review_count": 65946,
+        "type": "marketplace",
+        "url": "https://www.walmart.com/global/seller/1381"
+      },
+      "rating_scale": 5,
+      "warnings": [],
+      "condition": "new",
+      "dimensions": null,
+      "weight": "1 lb",
+      "model_number": null,
+      "manufacturer": null,
+      "best_seller_badge": null,
+      "deal_badge": "Deal",
+      "unit_price": null,
+      "shipping_price": null,
+      "delivery": [
+        {
+          "condition": null,
+          "date": "2026-12-03T22:59:00.000Z",
+          "price": null,
+          "text": "Shipping, arrives by tomorrow to Sacramento, 95829"
+        }
+      ],
+      "return_policy": "Free 90-day returns",
+      "offers_count": 1,
+      "offers_min_price": 20.99,
+      "rating_distribution": {
+        "1": 11,
+        "2": 5,
+        "3": 7,
+        "4": 12,
+        "5": 65
+      },
+      "review_summary": "For Gifting: Often given as a gift to young children, especially music lovers.\nValue For Money: Offers good value considering the cost.\nBuild Quality: Can be sturdy, but also prone to breakage.\nSize: Suitable for small hands and easy to handle.\nMusic: It plays demo/phone audio but may be silent, choppy or pick up radio.",
+      "important_information": [
+        {
+          "name": "Warranty",
+          "value": "60 day warranty"
+        }
+      ],
+      "videos": [
+        {
+          "duration_seconds": null,
+          "thumbnail": null,
+          "title": "Best Choice Products 19in Kids Toddlers Flash Guitar Pretend Musical Instrument Toy w/ Mic, MP3 Compatible - Pink",
+          "url": "https://i5-richmedia.walmartimages.com/asr-rm/3d1376ef-955e-4584-a47e-eff43f0e985f_video_sky_billiards_best_choice_product.mp4"
+        }
+      ],
+      "canonical_url": "https://www.walmart.com/ip/319506782",
+      "badges": [
+        "Deal",
+        "Online only",
+        "500+ bought since yesterday"
+      ],
+      "promotions": [
+        "See how to earn a $35 welcome bonus with the OnePay credit card."
+      ],
+      "pickup": {
+        "available": false,
+        "date": null,
+        "store": {
+          "city": "Sacramento",
+          "id": "3081",
+          "name": "Sacramento Supercenter",
+          "postal_code": "95829",
+          "state": "CA"
+        },
+        "text": "Pickup, not available"
+      },
+      "store": {
+        "city": "Sacramento",
+        "id": "3081",
+        "name": "Sacramento Supercenter",
+        "postal_code": "95829",
+        "state": "CA"
+      },
+      "recommended_percentage": 73,
+      "reviews_with_text_count": 1330,
+      "review_topics": [
+        {
+          "mentions": 187,
+          "name": "Microphone Functionality",
+          "rating": 0.9,
+          "sentiment": "negative",
+          "summary": null
+        },
+        {
+          "mentions": 136,
+          "name": "For Gifting",
+          "rating": 4.7,
+          "sentiment": "positive",
+          "summary": "Often given as a gift to young children, especially music lovers."
+        },
+        {
+          "mentions": 97,
+          "name": "Value For Money",
+          "rating": 3.8,
+          "sentiment": "positive",
+          "summary": "Offers good value considering the cost."
+        },
+        {
+          "mentions": 84,
+          "name": "Build Quality",
+          "rating": 2.1,
+          "sentiment": "neutral",
+          "summary": "Can be sturdy, but also prone to breakage."
+        },
+        {
+          "mentions": 48,
+          "name": "Singing",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 44,
+          "name": "Durability",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 40,
+          "name": "Size",
+          "rating": 4.8,
+          "sentiment": "positive",
+          "summary": "Suitable for small hands and easy to handle."
+        },
+        {
+          "mentions": 40,
+          "name": "Sound Quality",
+          "rating": 2.3,
+          "sentiment": "neutral",
+          "summary": null
+        },
+        {
+          "mentions": 39,
+          "name": "Cord Length",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 26,
+          "name": "Plastic Quality",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 22,
+          "name": "Music",
+          "rating": 3.6,
+          "sentiment": "neutral",
+          "summary": "It plays demo/phone audio but may be silent, choppy or pick up radio."
+        },
+        {
+          "mentions": 21,
+          "name": "For Kids",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 21,
+          "name": "Batteries",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 20,
+          "name": "For Girls",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 17,
+          "name": "Light Effects",
+          "rating": 4.4,
+          "sentiment": "positive",
+          "summary": null
+        },
+        {
+          "mentions": 15,
+          "name": "Color",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": null
+        },
+        {
+          "mentions": 10,
+          "name": "Entertainment For Kids",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 9,
+          "name": "Ease Of Assembly",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 8,
+          "name": "Show Theme",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        }
+      ],
+      "top_reviews": [
+        {
+          "date": "2026-11-23",
+          "helpful_count": 0,
+          "id": "451268646",
+          "rating": 5,
+          "text": "It's a gift for my grandson",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-27",
+          "helpful_count": 0,
+          "id": "451885335",
+          "rating": 5,
+          "text": "Brought item for Christmas.  He has not opened the item yet.",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-27",
+          "helpful_count": 0,
+          "id": "451787250",
+          "rating": 5,
+          "text": "Very pleased. Good quality",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-20",
+          "helpful_count": 0,
+          "id": "450650520",
+          "rating": 5,
+          "text": "Absolutely adorable for the kids. Sturdy and going to last through a few fits. Or fights. ha-ha\nGreat for Christmas, birthday gift.   Delivered fast too. My four and five year old love it. Actually the twins play as well and they are eight.",
+          "title": "Guitar and microphone.",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-28",
+          "helpful_count": 0,
+          "id": "451953744",
+          "rating": 3,
+          "text": "cheaply made",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-28",
+          "helpful_count": 0,
+          "id": "451932033",
+          "rating": 2,
+          "text": "very small abd cheap looking",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-27",
+          "helpful_count": 0,
+          "id": "451775332",
+          "rating": 1,
+          "text": "It shows with a microphone and stand but it did not come with it. Looks and feels like a toy from the dollar store.  Sending back",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-28",
+          "helpful_count": 0,
+          "id": "451932181",
+          "rating": 1,
+          "text": "Very small - looks like a Dollar Tree toy",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-23",
+          "helpful_count": 0,
+          "id": "451249401",
+          "rating": 1,
+          "text": "This microphone does not work.",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-21",
+          "helpful_count": 0,
+          "id": "450771923",
+          "rating": 1,
+          "text": "Not at all what I expected 😕",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        }
+      ],
+      "top_positive_review": {
+        "date": "2026-11-20",
+        "helpful_count": 0,
+        "id": "450650520",
+        "rating": 5,
+        "text": "Absolutely adorable for the kids. Sturdy and going to last through a few fits. Or fights. ha-ha\nGreat for Christmas, birthday gift.   Delivered fast too. My four and five year old love it. Actually the twins play as well and they are eight.",
+        "title": "Guitar and microphone.",
+        "unhelpful_count": 0,
+        "verified_purchase": true
+      },
+      "top_negative_review": {
+        "date": "2026-08-07",
+        "helpful_count": 0,
+        "id": "435546254",
+        "rating": 1,
+        "text": "Thin and cheap. I ordered two and one came with a broken battery compartment. Microphones do not stay in stand and when tje guitar and mic get close holt Moses the squeals! And they have to be close because the dang child is 2ft long. So, I have one without a battery compartment in working order and the other just squeals.",
+        "title": null,
+        "unhelpful_count": 0,
+        "verified_purchase": true
+      },
+      "colors": [
+        "Pink"
+      ],
+      "infographics": [
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/dfw/84bce68-aa4c/k2-_1723899b-6b27-4a5e-b644-eb8d9b0fc559.v1.webp"
+        }
+      ],
+      "view_360_images": [],
+      "related_pages": [
+        {
+          "group": "breadcrumb",
+          "name": "Toys",
+          "url": "https://www.walmart.com/cp/toys/4171"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Pretend Play",
+          "url": "https://www.walmart.com/shop/toy-shop/exploratory/roleplay"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Play Home & Garden",
+          "url": "https://www.walmart.com/browse/toys/play-home-garden/4171_4173_3426779"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Kids Musical Instruments",
+          "url": "https://www.walmart.com/browse/toys/kids-musical-instruments/4171_4173_3426779_7166990"
+        },
+        {
+          "group": "related",
+          "name": "Boy And Guitar",
+          "url": "https://www.walmart.com/c/kp/boy-and-guitar"
+        },
+        {
+          "group": "related",
+          "name": "Toy Guitar For Boys",
+          "url": "https://www.walmart.com/c/kp/toy-guitar-for-boys"
+        },
+        {
+          "group": "related",
+          "name": "Violin Toddlers",
+          "url": "https://www.walmart.com/c/kp/violin-toddlers"
+        },
+        {
+          "group": "related",
+          "name": "Funny Guitar",
+          "url": "https://www.walmart.com/c/kp/funny-guitar"
+        },
+        {
+          "group": "related",
+          "name": "Child Learning Guitar",
+          "url": "https://www.walmart.com/c/kp/child-learning-guitar"
+        },
+        {
+          "group": "related",
+          "name": "Instrument Set for Kids",
+          "url": "https://www.walmart.com/c/kp/instrument-set-for-kids"
+        },
+        {
+          "group": "related",
+          "name": "Kids Drum Sets",
+          "url": "https://www.walmart.com/browse/musical-instruments/kids-drum-sets/7796869_6789055_4839538_8937076_5619813"
+        },
+        {
+          "group": "related",
+          "name": "Kids Instruments",
+          "url": "https://www.walmart.com/browse/toys/kids-instruments/4171_4173_1143273"
+        },
+        {
+          "group": "related",
+          "name": "Kids Electric Guitars",
+          "url": "https://www.walmart.com/browse/musical-instruments/kids-electric-guitars/7796869_6789055_4839538_7416933_3948666"
+        },
+        {
+          "group": "related",
+          "name": "Kids Guitars",
+          "url": "https://www.walmart.com/browse/musical-instruments/kids-guitars/7796869_1097870_9293077"
+        },
+        {
+          "group": "related",
+          "name": "Kids Classical Guitars",
+          "url": "https://www.walmart.com/browse/musical-instruments/kids-classical-guitars/7796869_6789055_4839538_7416933_9826703"
+        }
+      ],
+      "page_summary": [
+        {
+          "name": "Plays Your Own Music",
+          "value": "Plug in a smartphone with the included cord to play any favorite song."
+        },
+        {
+          "name": "Grows With Your Child",
+          "value": "The microphone stand raises and lowers to easily fit kids of different heights."
+        },
+        {
+          "name": "Includes Mic And Stand",
+          "value": "Includes guitar, strap, mic, stand, and media cord."
+        },
+        {
+          "name": "Play On The Go",
+          "value": "Runs on three AA batteries so kids can perform anywhere without being plugged in."
+        }
+      ]
+    }
+  },
+  "meta": {
+    "as_of": "2026-12-02T11:35:46.638Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 168
+  }
+}

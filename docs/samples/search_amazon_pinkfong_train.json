@@ -1,0 +1,207 @@
+{
+  "request_id": "d89671ef-a3d1-4443-9138-ab1c2f47f2cc",
+  "status": "done",
+  "products": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMERCTFFRUVY1",
+      "title": "Spin Master Games Pinkfong Baby Shark Chunky Sound Puzzle for Kids",
+      "url": "https://www.amazon.com/dp/B0DBLQQQV5",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 13.48,
+        "currency": "USD",
+        "text": "$13.48"
+      },
+      "original_price": {
+        "amount": 14.47,
+        "currency": "USD",
+        "text": "$14.47"
+      },
+      "rating": 4.4,
+      "review_count": 139,
+      "image_url": "https://m.media-amazon.com/images/I/81ou+NaiywL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDlLUzdTV0pQ",
+      "title": "Transparent Sensory Train Toy -Interactive Light up Toys for Kids- Musical Train Toys with LED Light & Colorful Moving Gears- Tummy Time Crawling Toy",
+      "url": "https://www.amazon.com/dp/B09KS7SWJP",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 25.98,
+        "currency": "USD",
+        "text": "$25.98"
+      },
+      "original_price": null,
+      "rating": 4.5,
+      "review_count": 295,
+      "image_url": "https://m.media-amazon.com/images/I/71u3aHPTXdL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENCVDIyTDQ1",
+      "title": "Robo Alive Junior Baby Shark New Silicon Fins Version Singing and Swimming Mommy Shark (Pink) by ZURU",
+      "url": "https://www.amazon.com/dp/B0CBT22L45",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 14.99,
+        "currency": "USD",
+        "text": "$14.99"
+      },
+      "original_price": null,
+      "rating": 4.5,
+      "review_count": 1800,
+      "image_url": "https://m.media-amazon.com/images/I/61EHbhgdOCL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEdaMlBEU0tQ",
+      "title": "Pinkfong Baby Shark Singing Plush Toy, 13-Inch Musical Stuffed Animal, 18M+",
+      "url": "https://www.amazon.com/dp/B0GZ2PDSKP",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 34.19,
+        "currency": "USD",
+        "text": "$34.19"
+      },
+      "original_price": {
+        "amount": 35.99,
+        "currency": "USD",
+        "text": "$35.99"
+      },
+      "rating": 4.8,
+      "review_count": 197,
+      "image_url": "https://m.media-amazon.com/images/I/51MzTzwnRXL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDdXRkhSWjU1",
+      "title": "Pinkfong Baby Shark ABC Alphabet Learning Toy, Light-Up Phonics Bus, 18M+",
+      "url": "https://www.amazon.com/dp/B07WFHRZ55",
+      "shop": "amazon.com",
+      "price": null,
+      "original_price": null,
+      "rating": 4.6,
+      "review_count": 2200,
+      "image_url": "https://m.media-amazon.com/images/I/710buayfXDL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEJDUFZZUkc1",
+      "title": "Pinkfong Baby Shark Potty Training Sound Book for Toddlers, Potty Time Book",
+      "url": "https://www.amazon.com/dp/B0BCPVYRG5",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 9.99,
+        "currency": "USD",
+        "text": "$9.99"
+      },
+      "original_price": {
+        "amount": 11.99,
+        "currency": "USD",
+        "text": "$11.99"
+      },
+      "rating": 4.8,
+      "review_count": 1500,
+      "image_url": "https://m.media-amazon.com/images/I/71zottVirGL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDdLV1lYSDNK",
+      "title": "Pinkfong Baby Shark Melody Pad, Light-Up Musical Toy for Toddlers 18M+",
+      "url": "https://www.amazon.com/dp/B07KWYXH3J",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 36.99,
+        "currency": "USD",
+        "text": "$36.99"
+      },
+      "original_price": {
+        "amount": 39.99,
+        "currency": "USD",
+        "text": "$39.99"
+      },
+      "rating": 4.7,
+      "review_count": 2200,
+      "image_url": "https://m.media-amazon.com/images/I/51jZTmqDU-L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDlCUTZRTFRG",
+      "title": "Pinkfong Baby Shark Animal Songs Sound Book for Toddlers, 10-Button Book",
+      "url": "https://www.amazon.com/dp/B09BQ6QLTF",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 17.07,
+        "currency": "USD",
+        "text": "$17.07"
+      },
+      "original_price": {
+        "amount": 19.99,
+        "currency": "USD",
+        "text": "$19.99"
+      },
+      "rating": 4.7,
+      "review_count": 875,
+      "image_url": "https://m.media-amazon.com/images/I/71DFYwb7mcL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDlCUFg0VDQ1",
+      "title": "Pinkfong Baby Shark Bedtime Songs Sound Book for Toddlers, 10-Button Book",
+      "url": "https://www.amazon.com/dp/B09BPX4T45",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 17.07,
+        "currency": "USD",
+        "text": "$17.07"
+      },
+      "original_price": {
+        "amount": 17.97,
+        "currency": "USD",
+        "text": "$17.97"
+      },
+      "rating": 4.7,
+      "review_count": 804,
+      "image_url": "https://m.media-amazon.com/images/I/71Wuh1tsRML.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENMS0s3Vkcz",
+      "title": "Pinkfong Baby Shark Talking Flash Cards for Toddlers 12M+, 100 First Words",
+      "url": "https://www.amazon.com/dp/B0CLKK7VG3",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 22.99,
+        "currency": "USD",
+        "text": "$22.99"
+      },
+      "original_price": {
+        "amount": 26.99,
+        "currency": "USD",
+        "text": "$26.99"
+      },
+      "rating": 4.4,
+      "review_count": 75,
+      "image_url": "https://m.media-amazon.com/images/I/71gZkGfnf2L.jpg",
+      "availability": null,
+      "sponsored": false
+    }
+  ],
+  "next_cursor": null,
+  "meta": {
+    "as_of": "2026-12-02T11:34:35.159Z",
+    "country": "US",
+    "credits_used": 5,
+    "credits_left": 174
+  }
+}

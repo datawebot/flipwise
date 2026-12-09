@@ -1,0 +1,394 @@
+{
+  "request_id": "08e40e0e-a84c-438b-92b0-604692cbc82d",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvSEVYLUJPVFMtV2FsbC1DcmF3bGVyLUNoYW1lbGVvbi1Sb2JvdC1Ub3ktZm9yLUtpZHMtQWdlcy00LWFuZC11cC1QdXJwbGUvMTk1MjE5MjE0NTQ",
+    "title": "HEX BOTS Wall Crawler Chameleon Robot Toy for Kids Ages 4 and up, Purple",
+    "url": "https://www.walmart.com/ip/HEX-BOTS-Wall-Crawler-Chameleon-Robot-Toy-for-Kids-Ages-4-and-up-Purple/19521921454",
+    "shop": "walmart.com",
+    "price": {
+      "amount": 15,
+      "currency": "USD",
+      "text": "$15.00"
+    },
+    "original_price": {
+      "amount": 29.97,
+      "currency": "USD",
+      "text": "$29.97"
+    },
+    "rating": 4.8,
+    "review_count": 38,
+    "image_url": "https://i5.walmartimages.com/seo/HEX-BOTS-Wall-Crawler-Chameleon-Robot-Toy-for-Kids-Ages-4-and-up-Purple_f9dcf6ff-3e8f-4928-86a7-3bffccfc70ce.ac82a494511251f9085338bc45ee8668.jpeg",
+    "availability": "in_stock",
+    "sponsored": null,
+    "details": {
+      "brand": "Hex Bots",
+      "category_path": [
+        "Toys",
+        "Electronics for Kids",
+        "Electronic Pets, Robots & Toys",
+        "Electronic Toys"
+      ],
+      "description": "Creep out friends and family with the HEX BOTS Wall Crawler Chameleon! This hyper-realistic robot toy lizard is guaranteed to get a scream out of anyone afraid of creepy crawly insects or bugs! Watch as your Chameleon scurries across the floor and scales up walls, just like in real life! A full function remote control allows for intuitive play as you can control it just the way you want, and LED light eyes make the Wall Crawler stand out in the dark! The body is made of hard plastic, with silicone for the limbs and tail! These RC boys toys come with a range of 25 ft (8 m), and 1 USB Cable is included so you can have endless fun with the HEX BOTS crawling toys! Requires 2 AAA Batteries which are not included. These boy toy robots are essential for your collection of cool toys for boys 4-6 years old. Build your collection of toy figures & playsets, building toys, STEM Toys, RC Cars and fighting games with HEX BOTS robotics!",
+      "feature_bullets": [
+        "Wall Crawling Movement: Watch the creepy-crawly motion of the Wall crawler robot toy as it crawls across the floor and climbs up walls, just like a real chameleon! Scare your family and friends with the life like movement!",
+        "Full Function Remote: Easy-to-use remote control allows for intuitive play as users can control up to 25 ft (8 m) and move in all directions.",
+        "Realistic Design: This light up toy come with LED eyes that can be seen in the dark, silicone tail and limbs, and a black plastic body, for a realistic, fun design sure to creep your friends out!",
+        "USB Battery: 1 USB cable for charging your Gecko is included so you can have endless fun with this HEX BOTS crawling toy! 2 AAA batteries required for remote (not included)",
+        "ROBOTIC KIDS TOYS & GAMES: These robot toys and toys for boys age 4-6 are a fantastic addition to any collection and sure to be a top wish list gift!",
+        "Includes: 1 HEX BOTS Wall Crawler Chameleon Green/Purple, 1 Remote Control, 1 Charging Cable, 1 Instruction Guide",
+        "WARNING: CHOKING HAZARD - Small parts. Not for children under 3 years.",
+        "Covered by the Spin Master Care Commitment. If you have a problem with a Spin Master product that you purchased from an authorized seller, we’ll resolve it! Because Spin Master is unable to control the quality of products sold by unauthorized sellers, unless otherwise prohibited by law, the Care Commitment is not available for products purchased from unauthorized sellers. The Care Commitment is limited to the original end-user purchaser. You may also be required to provide proof of purchase and/or a picture of your product to Spin Master to verify eligibility. Spin Master reserves the right to verify information, require a valid proof of purchase, and to deny request in its discretion"
+      ],
+      "price_min": null,
+      "price_max": null,
+      "discount_label": "SAVE $14.97",
+      "stock": null,
+      "sold_count": null,
+      "sold_count_basis": null,
+      "identifiers": [
+        {
+          "type": "walmart_item_id",
+          "value": "19521921454"
+        },
+        {
+          "type": "gtin",
+          "value": "681147125384"
+        },
+        {
+          "type": "mpn",
+          "value": "6078319"
+        }
+      ],
+      "specs_raw": [
+        {
+          "name": "Robot toy type",
+          "value": "Interactive Toy Robots"
+        },
+        {
+          "name": "Minimum recommended age",
+          "value": "4 years"
+        },
+        {
+          "name": "Brand",
+          "value": "Hex Bots"
+        },
+        {
+          "name": "Material",
+          "value": "Plastic"
+        },
+        {
+          "name": "Power type",
+          "value": "Battery"
+        },
+        {
+          "name": "Color",
+          "value": "Green"
+        },
+        {
+          "name": "Dimensions",
+          "value": "2.00 x 10.00 x 9.50 in"
+        },
+        {
+          "name": "Batteries",
+          "value": "2"
+        },
+        {
+          "name": "Battery size",
+          "value": "AAA"
+        },
+        {
+          "name": "Theme",
+          "value": "Robotics"
+        },
+        {
+          "name": "Occasion",
+          "value": "Birthday; Christmas; Easter; Valentine's Day; Holiday; Party; Present; Gift; Reward"
+        },
+        {
+          "name": "Character group",
+          "value": "HEX BOTS"
+        },
+        {
+          "name": "Model",
+          "value": "6078319"
+        },
+        {
+          "name": "Weight",
+          "value": "0.33 lb"
+        },
+        {
+          "name": "Pieces",
+          "value": "1"
+        },
+        {
+          "name": "Has written warranty",
+          "value": "No"
+        },
+        {
+          "name": "Display",
+          "value": "LED"
+        },
+        {
+          "name": "Animal type",
+          "value": "Gecko"
+        },
+        {
+          "name": "Is collectible",
+          "value": "Y"
+        }
+      ],
+      "images": [
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/seo/HEX-BOTS-Wall-Crawler-Chameleon-Robot-Toy-for-Kids-Ages-4-and-up-Purple_f9dcf6ff-3e8f-4928-86a7-3bffccfc70ce.ac82a494511251f9085338bc45ee8668.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/a3fa3a31-a9a4-41fa-bc6a-a46d336690c3.980aee1f1c20ffda417047a617ae30bb.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/8938423f-2d01-4868-9af3-c57de5523664.a3b27cddef874d125957674ea899ccca.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/36004419-b6c1-4d41-ada0-bc26456cf47a.fa76cf12f846ebd6dbf10a688f8d3628.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/e39f42c3-2d74-4cc7-a7de-e86954f8d3be.aa8de0b530a70816fc34d7a56abebca7.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/358d80b2-0a6b-4f4b-86ac-943333c13524.08c0a37529b353cc6e4a5818d10aef3b.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/63359240-62c6-4115-a37f-a4a6ddd352ce.9fb5e1769b6ca0ce58de89628eb9d574.jpeg"
+        }
+      ],
+      "image_count": 7,
+      "option_names": [],
+      "variant_count": 0,
+      "variants": [],
+      "seller": {
+        "id": "F55CDC31AB754BB68FE0B39041159D63",
+        "name": "Walmart.com",
+        "rating": null,
+        "review_count": null,
+        "type": "official",
+        "url": "https://www.walmart.com"
+      },
+      "rating_scale": 5,
+      "warnings": [],
+      "condition": "new",
+      "dimensions": "2.00 x 10.00 x 9.50 in",
+      "weight": "0.33 lb",
+      "model_number": "6078319",
+      "manufacturer": null,
+      "best_seller_badge": "Best seller",
+      "deal_badge": null,
+      "unit_price": null,
+      "shipping_price": null,
+      "delivery": [
+        {
+          "condition": "Order by 2026-12-02T19:00:00.000Z",
+          "date": "2026-12-02T22:59:00.000Z",
+          "price": null,
+          "text": "Shipping, arrives by today to Sacramento, 95829"
+        },
+        {
+          "condition": null,
+          "date": "2026-12-02T17:00:00.000Z",
+          "price": "$7.95",
+          "text": "Delivery from store to Sacramento, 95829"
+        }
+      ],
+      "return_policy": "Free 90-day returns",
+      "offers_count": 1,
+      "offers_min_price": 15,
+      "rating_distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 24,
+        "5": 76
+      },
+      "review_summary": null,
+      "important_information": [
+        {
+          "name": "Ingestion Hazard",
+          "value": "This product contains a battery. Death or serious injury can occur if ingested. A swallowed battery can cause Internal Chemical Burn in as little as 2 hours. Keep new and used batteries OUT OF REACH OF CHILDREN. Seek Immediate medical attention if a battery is suspected to be swallowed or inserted inside any part of the body."
+        },
+        {
+          "name": "Warranty",
+          "value": "No Warranty"
+        }
+      ],
+      "videos": [],
+      "canonical_url": "https://www.walmart.com/ip/19521921454",
+      "badges": [
+        "1K+ bought since yesterday",
+        "Best seller"
+      ],
+      "promotions": [
+        "See how to earn a $35 welcome bonus with the OnePay credit card."
+      ],
+      "pickup": {
+        "available": true,
+        "date": "2026-12-02T09:00:00.000-08:00",
+        "store": {
+          "city": "Sacramento",
+          "id": "3081",
+          "name": "Sacramento Supercenter",
+          "postal_code": "95829",
+          "state": "CA"
+        },
+        "text": "Pickup, today"
+      },
+      "store": {
+        "city": "Sacramento",
+        "id": "3081",
+        "name": "Sacramento Supercenter",
+        "postal_code": "95829",
+        "state": "CA"
+      },
+      "recommended_percentage": 0,
+      "reviews_with_text_count": 3,
+      "review_topics": [],
+      "top_reviews": [
+        {
+          "date": "2026-11-29",
+          "helpful_count": 0,
+          "id": "452191356",
+          "rating": 5,
+          "text": "It's a Christmas gift for my son and I know he's going to be very excited and thinks is cool the fact that it crawls up the walls.",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-29",
+          "helpful_count": 0,
+          "id": "452259327",
+          "rating": 4,
+          "text": "​DO NOT PULL THE BLACK RUBBER FLAPS ON THE BOTTOM! There are NO battery pull-tabs on this toy—those flaps are the suction seal that makes it climb walls.\n​Since the manual is nearly impossible to read, here is the quick cheat sheet:\n​Charging: Slide the bottom switch all the way left (OFF) and plug in the USB-C cable (a standard USB port works best). The eyes will blink while charging and turn completely off when full (60–90 mins).\n​Modes: Slide the bottom switch to the middle for Floor mode, or far right for Wall mode (starts the suction fan).\n​Remote: Put 2 AAA batteries in the controller. Big buttons drive/turn; the two tiny center buttons only fix steering drift if it pulls to one side.\n​Works great on smooth walls and windows once charged!",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-29",
+          "helpful_count": 0,
+          "id": "452134705",
+          "rating": 4,
+          "text": "It's a Christmas present so we haven't opened it yet, but arrived in a timely matter",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        }
+      ],
+      "top_positive_review": {
+        "date": "2026-11-29",
+        "helpful_count": 0,
+        "id": "452259327",
+        "rating": 4,
+        "text": "​DO NOT PULL THE BLACK RUBBER FLAPS ON THE BOTTOM! There are NO battery pull-tabs on this toy—those flaps are the suction seal that makes it climb walls.\n​Since the manual is nearly impossible to read, here is the quick cheat sheet:\n​Charging: Slide the bottom switch all the way left (OFF) and plug in the USB-C cable (a standard USB port works best). The eyes will blink while charging and turn completely off when full (60–90 mins).\n​Modes: Slide the bottom switch to the middle for Floor mode, or far right for Wall mode (starts the suction fan).\n​Remote: Put 2 AAA batteries in the controller. Big buttons drive/turn; the two tiny center buttons only fix steering drift if it pulls to one side.\n​Works great on smooth walls and windows once charged!",
+        "title": null,
+        "unhelpful_count": 0,
+        "verified_purchase": true
+      },
+      "top_negative_review": null,
+      "colors": [
+        "Green"
+      ],
+      "infographics": [],
+      "view_360_images": [],
+      "related_pages": [
+        {
+          "group": "breadcrumb",
+          "name": "Toys",
+          "url": "https://www.walmart.com/cp/toys/4171"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Electronics for Kids",
+          "url": "https://www.walmart.com/browse/electronics-for-kids/4171_1096069"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Electronic Pets, Robots & Toys",
+          "url": "https://www.walmart.com/browse/toys/electronic-pets-robots-toys/4171_1096069_1105959"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Electronic Toys",
+          "url": "https://www.walmart.com/browse/toys/electronic-toys/4171_1096069_1105959_1096123"
+        },
+        {
+          "group": "related",
+          "name": "Tomy Robot",
+          "url": "https://www.walmart.com/c/kp/tomy-robot"
+        },
+        {
+          "group": "related",
+          "name": "Robot Transforming Sound",
+          "url": "https://www.walmart.com/c/kp/robot-transforming-sound"
+        },
+        {
+          "group": "related",
+          "name": "Robo Force",
+          "url": "https://www.walmart.com/c/kp/robo-force"
+        },
+        {
+          "group": "related",
+          "name": "Battlebots Robots",
+          "url": "https://www.walmart.com/c/kp/battlebots-robots"
+        },
+        {
+          "group": "related",
+          "name": "Transformation Robot",
+          "url": "https://www.walmart.com/c/kp/transformation-robot"
+        },
+        {
+          "group": "related",
+          "name": "Robot Carnival",
+          "url": "https://www.walmart.com/c/kp/robot-carnival"
+        },
+        {
+          "group": "related",
+          "name": "Robot Toys",
+          "url": "https://www.walmart.com/browse/toys/robot-toys/4171_1229858_8116584"
+        },
+        {
+          "group": "related",
+          "name": "Robots & Electronic Pets",
+          "url": "https://www.walmart.com/browse/toys/robots-electronic-pets/4171_1096069_1105959_1105996"
+        },
+        {
+          "group": "related",
+          "name": "Robotic Toys",
+          "url": "https://www.walmart.com/browse/toys/robotic-toys/4171_1096069_1105959_2211540"
+        },
+        {
+          "group": "related",
+          "name": "Robot kits",
+          "url": "https://www.walmart.com/browse/feature/robot-kits/14503_6502732_8482524_5525509_2479406_9371266"
+        },
+        {
+          "group": "related",
+          "name": "Super Wings",
+          "url": "https://www.walmart.com/browse/toys/super-wings/4171_1111647_2773222"
+        }
+      ],
+      "page_summary": []
+    }
+  },
+  "meta": {
+    "as_of": "2026-12-02T13:14:30.045Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 10155
+  }
+}

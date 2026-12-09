@@ -1,0 +1,638 @@
+{
+  "request_id": "e0f03cfe-9804-437d-a8b0-f322047d9a74",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvTWVsaXNzYS1Eb3VnLVdvb2Rlbi1TY29vcC1hbmQtU2VydmUtSWNlLUNyZWFtLUNvdW50ZXItMjgtUGNzLVBsYXktRm9vZC1hbmQtQWNjZXNzb3JpZXMvNTAzODI3NDg",
+    "title": "Melissa & Doug Wooden Scoop & Serve Ice Cream Counter Play Food Child Multicolor Wood 28 Piece",
+    "url": "https://www.walmart.com/ip/Melissa-Doug-Wooden-Scoop-and-Serve-Ice-Cream-Counter-28-Pcs-Play-Food-and-Accessories/50382748",
+    "shop": "walmart.com",
+    "price": {
+      "amount": 25.19,
+      "currency": "USD",
+      "text": "$25.19"
+    },
+    "original_price": {
+      "amount": 59.99,
+      "currency": "USD",
+      "text": "$59.99"
+    },
+    "rating": 4.7,
+    "review_count": 1731,
+    "image_url": "https://i5.walmartimages.com/seo/Melissa-Doug-Wooden-Scoop-and-Serve-Ice-Cream-Counter-28-Pcs-Play-Food-and-Accessories_c0685609-21ff-43c4-87ce-8668baf6c190.fc3cd7ae65dd56fa9b616eb732d241d3.jpeg",
+    "availability": "in_stock",
+    "sponsored": null,
+    "details": {
+      "brand": "Melissa & Doug",
+      "category_path": [
+        "Toys",
+        "Shop Toys by Brand",
+        "Melissa & Doug Toys",
+        "All Melissa and Doug Toys"
+      ],
+      "description": "Bring home the magic of a real ice cream shop with the Melissa & Doug Wooden Scoop & Serve Ice Cream Counter. This 28-piece set offers everything young chefs need to scoop, stack, and serve delicious treats. An amazing addition to any toddler kitchen playset, this Melissa and Doug ice cream set includes eight colorful scoops, six tasty toppings, cones, a cup, utensils, a menu card, and play money. It inspires hours of creative, screen-free fun for children aged 3 to 6 years. Kids love the vibrant colors and details, while parents appreciate its quality and educational value, making it a standout among toddler learning toys for boys and girls alike. This set measures 13.4 inches in height.",
+      "feature_bullets": [
+        "Brand: Melissa & Doug",
+        "Assembled Product Height: 13.4 in",
+        "Age Group: Child",
+        "Color Category: Multicolor",
+        "Material: Wood",
+        "Activity: Pretend Play",
+        "Educational Focus: Fine Motor Skills",
+        "Piece Count: 28",
+        "Theme: Ice Cream"
+      ],
+      "price_min": null,
+      "price_max": null,
+      "discount_label": "SAVE $34.80",
+      "stock": null,
+      "sold_count": null,
+      "sold_count_basis": null,
+      "identifiers": [
+        {
+          "type": "walmart_item_id",
+          "value": "50382748"
+        },
+        {
+          "type": "gtin",
+          "value": "000772092869"
+        },
+        {
+          "type": "mpn",
+          "value": "9286"
+        }
+      ],
+      "specs_raw": [
+        {
+          "name": "Play food type",
+          "value": "Ice Cream"
+        },
+        {
+          "name": "Age range",
+          "value": "3 - 6 Years"
+        },
+        {
+          "name": "Material",
+          "value": "Wood"
+        },
+        {
+          "name": "Piece count",
+          "value": "28"
+        },
+        {
+          "name": "Brand",
+          "value": "Melissa & Doug"
+        },
+        {
+          "name": "Color category",
+          "value": "Multicolor"
+        },
+        {
+          "name": "Educational level",
+          "value": "Preschool"
+        },
+        {
+          "name": "Age group",
+          "value": "Child"
+        },
+        {
+          "name": "Minimum recommended age",
+          "value": "3 years"
+        },
+        {
+          "name": "Maximum recommended age",
+          "value": "6 years"
+        }
+      ],
+      "images": [
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/seo/Melissa-Doug-Wooden-Scoop-and-Serve-Ice-Cream-Counter-28-Pcs-Play-Food-and-Accessories_c0685609-21ff-43c4-87ce-8668baf6c190.fc3cd7ae65dd56fa9b616eb732d241d3.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/eaf4b92a-92e0-4683-99af-b087eba61461.1ee14a43e29af0b6b1ee24c78fd2896c.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/801ed923-8c5a-4557-a82d-c402e9a380d7.c9cb46b10c598375f19f682d4c453740.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/97dff07a-9771-4bb0-bb57-16f176d28ed6.50f009ee713ca580c4e29e0576eb4933.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/db79b4b9-23f6-4792-8819-17f03fbf349e.8a7480970580449b3b79aea4de2afa6e.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/d5f7ab29-2fa3-482b-8c44-1c0cda3a3bc7.01707ec3606fbaffad620b8342ee0a52.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/a8a801d7-b866-4d1c-b978-3dd418f23c8d.e630aa3494008e2dd1e55ab91d1efdbe.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/67eb8a0f-b68e-4dcb-a7e5-0368355ae021.74cc2b1e8ac82ffdb8f5cfa8ca317ad9.jpeg"
+        },
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/asr/ddc06e88-0389-4788-99f7-bfd5c3a8b9e5.5e44249abb960910aafd7be87b7f5553.jpeg"
+        }
+      ],
+      "image_count": 9,
+      "option_names": [],
+      "variant_count": 0,
+      "variants": [],
+      "seller": {
+        "id": "F55CDC31AB754BB68FE0B39041159D63",
+        "name": "Walmart.com",
+        "rating": null,
+        "review_count": null,
+        "type": "official",
+        "url": "https://www.walmart.com"
+      },
+      "rating_scale": 5,
+      "warnings": [],
+      "condition": "new",
+      "dimensions": null,
+      "weight": null,
+      "model_number": "9286",
+      "manufacturer": null,
+      "best_seller_badge": null,
+      "deal_badge": null,
+      "unit_price": null,
+      "shipping_price": null,
+      "delivery": [
+        {
+          "condition": "Order by 2026-12-02T19:00:00.000Z",
+          "date": "2026-12-02T22:59:00.000Z",
+          "price": null,
+          "text": "Shipping, arrives by today to Sacramento, 95829"
+        },
+        {
+          "condition": null,
+          "date": "2026-12-02T17:00:00.000Z",
+          "price": "$7.95",
+          "text": "Delivery from store to Sacramento, 95829"
+        }
+      ],
+      "return_policy": "Free 90-day returns",
+      "offers_count": 1,
+      "offers_min_price": 25.19,
+      "rating_distribution": {
+        "1": 3,
+        "2": 2,
+        "3": 2,
+        "4": 5,
+        "5": 88
+      },
+      "review_summary": "Customers praise this product's exceptional quality, durability, and realistic design, making it a great value. The magnetic scooper's convenient functionality is appreciated, but its durability is a concern. As a gift, it sparks imaginative play and is a hit with kids. While opinions on the price are mixed, discounts can make it more appealing. Overall, the product fosters creative play and is an entertaining toy, despite some durability issues with the scoop and scooper.",
+      "important_information": [
+        {
+          "name": "State Chemical Disclosure",
+          "value": "Melissa & Doug"
+        },
+        {
+          "name": "Warranty",
+          "value": "Lifetime limited warranty\nhttps://www.walmart.com/ip/Melissa-Doug-Wooden-Scoop-and-Serve-Ice-Cream-Counter-28-pcs-Play-Food-and-Accessories/50382748?athbdg=L1600&from=searchResults"
+        }
+      ],
+      "videos": [
+        {
+          "duration_seconds": null,
+          "thumbnail": "https://images.salsify.com/video/upload/s--4PSKQ8LV--/vc_auto/c_limit,h_1024,w_1280/86bd1d081211e9ca3113112b1b81b33352d0fff1.jpg",
+          "title": null,
+          "url": "https://images.salsify.com/video/upload/q_auto:eco,h_480,c_limit/86bd1d081211e9ca3113112b1b81b33352d0fff1.mp4"
+        }
+      ],
+      "canonical_url": "https://www.walmart.com/ip/50382748",
+      "badges": [
+        "500+ bought since yesterday",
+        "Overall pick"
+      ],
+      "promotions": [
+        "Pay in 4 payments at <b>0% interest</b>"
+      ],
+      "pickup": {
+        "available": true,
+        "date": "2026-12-02T09:00:00.000-08:00",
+        "store": {
+          "city": "Sacramento",
+          "id": "3081",
+          "name": "Sacramento Supercenter",
+          "postal_code": "95829",
+          "state": "CA"
+        },
+        "text": "Pickup, today"
+      },
+      "store": {
+        "city": "Sacramento",
+        "id": "3081",
+        "name": "Sacramento Supercenter",
+        "postal_code": "95829",
+        "state": "CA"
+      },
+      "recommended_percentage": 67,
+      "reviews_with_text_count": 583,
+      "review_topics": [
+        {
+          "mentions": 72,
+          "name": "Quality",
+          "rating": 4.9,
+          "sentiment": "positive",
+          "summary": "Pieces are sturdy, well-painted wooden parts."
+        },
+        {
+          "mentions": 54,
+          "name": "Giftability",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": "Ideal for children of different age groups."
+        },
+        {
+          "mentions": 40,
+          "name": "Value For Money",
+          "rating": 3.3,
+          "sentiment": "neutral",
+          "summary": null
+        },
+        {
+          "mentions": 38,
+          "name": "Ice Cream Play",
+          "rating": 4.6,
+          "sentiment": "positive",
+          "summary": "Includes various flavors, cones, and toppings."
+        },
+        {
+          "mentions": 20,
+          "name": "Cones",
+          "rating": 4.8,
+          "sentiment": "positive",
+          "summary": "The set includes realistic pieces for pretend ice cream play."
+        },
+        {
+          "mentions": 16,
+          "name": "Durability",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 15,
+          "name": "Imaginative Play",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 15,
+          "name": "Menu",
+          "rating": 4.7,
+          "sentiment": "positive",
+          "summary": "The set includes a dry-erase ordering board for counting and orders."
+        },
+        {
+          "mentions": 14,
+          "name": "Toppings",
+          "rating": 3.2,
+          "sentiment": "neutral",
+          "summary": null
+        },
+        {
+          "mentions": 15,
+          "name": "Scoop Functionality",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 12,
+          "name": "For Girls",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 12,
+          "name": "For Toddlers",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 10,
+          "name": "Ease Of Use",
+          "rating": 4,
+          "sentiment": "positive",
+          "summary": "Simple and accessible design for all ages."
+        },
+        {
+          "mentions": 9,
+          "name": "Appearance",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": null
+        },
+        {
+          "mentions": 8,
+          "name": "Wooden Construction",
+          "rating": 5,
+          "sentiment": "positive",
+          "summary": null
+        },
+        {
+          "mentions": 8,
+          "name": "For Grandkids",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        },
+        {
+          "mentions": 6,
+          "name": "Realistic Appearance",
+          "rating": null,
+          "sentiment": null,
+          "summary": null
+        }
+      ],
+      "top_reviews": [
+        {
+          "date": "2026-08-25",
+          "helpful_count": 0,
+          "id": "438203129",
+          "rating": 5,
+          "text": "Always like purchasing Melissa %26 Doug toys for their durability and vibrant colors. This Scoop %26 Serve Ice Cream Counter is very cute! Gave it as a gift to a 4-year old. She loves taking orders and creating fun ice cream treats. A great feature is that all of the pieces fit inside the box to make an easy carrying or storage bin. Quality item!",
+          "title": "Quality and Durability!",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-07-31",
+          "helpful_count": 0,
+          "id": "434646763",
+          "rating": 5,
+          "text": "I cannot get over how cute this is. It was given to my niece for her birthday and was a huge hit. She immediately wanted it out of the package and played with it for hours. The wooden construction helps me know it will last, while holding it's appearance for years to come. I love the high quality menu and bright colors that make this Melissa and Doug toy extra fun. I expect nothing but quality from their products and I wasn't disappointed.",
+          "title": "Let me give you the scoop on this...",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-09-05",
+          "helpful_count": 0,
+          "id": "439512398",
+          "rating": 5,
+          "text": "This is a favorite toy! I have gifted this item as well and it is always a hit! Great for imaginative play, fantastic quality, and extremely durable! This is a great addition to a play kitchen or as a stand alone toy.",
+          "title": "Must have!!",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-07-08",
+          "helpful_count": 0,
+          "id": "431576146",
+          "rating": 5,
+          "text": "Gift for 5 year old great granddaughter! She absolutely loved it!  Toy features a great design, very sturdy and great for interactive play!",
+          "title": "Great gift for child",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-10",
+          "helpful_count": 0,
+          "id": "448837157",
+          "rating": 5,
+          "text": "My grandkids love this.  It has been played with daily.  They love to pretend taking your order.  Very sturdy and has held up well.",
+          "title": "Lots of fun",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-08-11",
+          "helpful_count": 0,
+          "id": "436062594",
+          "rating": 5,
+          "text": "My kids and their friends have absolutely enjoyed this toy. It is a great quality with very sturdy pieces and the paint stays on well. This toy has brought hours of fun in the household",
+          "title": "Kids love it",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-08-23",
+          "helpful_count": 0,
+          "id": "437935912",
+          "rating": 5,
+          "text": "My daughter loved this toy so much that she bought it with her own money after playing with it at a friend's house. She plays with it multiple times a day",
+          "title": "My 4 year old's favorite toy",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-08-18",
+          "helpful_count": 0,
+          "id": "437365555",
+          "rating": 5,
+          "text": "Perfect for my icecream loving two year old to role play with me and others. She loves to make icecream and serve it with this toy and the wood pieces are high quality. I can tell it will last us a long time.",
+          "title": "Cutest toy!",
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-06-06",
+          "helpful_count": 0,
+          "id": "427827258",
+          "rating": 5,
+          "text": "This is a great value for money gift. It spans a good age range and has been a favorite of my grandchildren, so I'm giving it to others! It is sturdy, durable, and manageable .",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        },
+        {
+          "date": "2026-11-24",
+          "helpful_count": 0,
+          "id": "451385857",
+          "rating": 1,
+          "text": "It's Christmas time and people are ordering children's Christmas that are to be a secret. They brought the toys in clear sacks and my children saw their toys. This was in the order. I am upset at Wal mart. I won't be ordering from Wal\nmart if that is how you do things this time of year.",
+          "title": null,
+          "unhelpful_count": 0,
+          "verified_purchase": true
+        }
+      ],
+      "top_positive_review": {
+        "date": "2026-09-17",
+        "helpful_count": 0,
+        "id": "280175302",
+        "rating": 5,
+        "text": "My kids love this ice cream shop. They love to serve me ice cream and see how tall they can stack the scoops and toppings. The scoop is a bit challenging for younger kids to learn. With no place to put the paper money I have withheld it from play time.",
+        "title": "All the scoops!",
+        "unhelpful_count": 0,
+        "verified_purchase": false
+      },
+      "top_negative_review": {
+        "date": "2026-11-24",
+        "helpful_count": 0,
+        "id": "451385857",
+        "rating": 1,
+        "text": "It's Christmas time and people are ordering children's Christmas that are to be a secret. They brought the toys in clear sacks and my children saw their toys. This was in the order. I am upset at Wal mart. I won't be ordering from Wal\nmart if that is how you do things this time of year.",
+        "title": null,
+        "unhelpful_count": 0,
+        "verified_purchase": true
+      },
+      "colors": [],
+      "infographics": [
+        {
+          "alt": null,
+          "url": "https://i5.walmartimages.com/dfw/84bce68-8acc/k2-_7142a66e-8236-4e8d-91bc-18cfe22f0531.v1.webp"
+        }
+      ],
+      "view_360_images": [],
+      "related_pages": [
+        {
+          "group": "breadcrumb",
+          "name": "Toys",
+          "url": "https://www.walmart.com/cp/toys/4171"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Shop Toys by Brand",
+          "url": "https://www.walmart.com/cp/shop-toys-by-brand/3438149"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "Melissa & Doug Toys",
+          "url": "https://www.walmart.com/brand/melissadoug/10000770"
+        },
+        {
+          "group": "breadcrumb",
+          "name": "All Melissa and Doug Toys",
+          "url": "https://www.walmart.com/browse/toys/all-melissa-and-doug-toys/4171_3438149_2535884_7085571"
+        },
+        {
+          "group": "related",
+          "name": "Melissa & Doug Ice Cream Counter",
+          "url": "https://www.walmart.com/c/kp/melissa-&-doug-ice-cream-counter"
+        },
+        {
+          "group": "related",
+          "name": "Melissa And Doug Ice Cream",
+          "url": "https://www.walmart.com/c/kp/melissa-and-doug-ice-cream"
+        },
+        {
+          "group": "related",
+          "name": "Melissa And Doug Ice Cream Play Set",
+          "url": "https://www.walmart.com/c/kp/melissa-and-doug-ice-cream-play-set"
+        },
+        {
+          "group": "related",
+          "name": "Melissa And Doug Ice Cream Scoop",
+          "url": "https://www.walmart.com/c/kp/melissa-and-doug-ice-cream-scoop"
+        },
+        {
+          "group": "related",
+          "name": "Melissa & Doug Ice Cream Cone Playset",
+          "url": "https://www.walmart.com/c/kp/melissa-&-doug-ice-cream-cone-playset"
+        },
+        {
+          "group": "related",
+          "name": "Melissa And Doug Picnic",
+          "url": "https://www.walmart.com/c/kp/melissa-and-doug-picnic"
+        },
+        {
+          "group": "related",
+          "name": "Melissa & Doug Play Food Sets",
+          "url": "https://www.walmart.com/browse/toys/melissa-doug-play-food-sets/4171_3438149_2535884_7845425"
+        },
+        {
+          "group": "related",
+          "name": "Play Food",
+          "url": "https://www.walmart.com/browse/toys/play-food/4171_4173_3287807_133035_7695360"
+        },
+        {
+          "group": "related",
+          "name": "Melissa & Doug Pretend Play",
+          "url": "https://www.walmart.com/browse/toys/melissa-doug-pretend-play/4171_3438149_2535884_7960374"
+        },
+        {
+          "group": "related",
+          "name": "All Melissa and Doug Toys",
+          "url": "https://www.walmart.com/browse/toys/all-melissa-doug-toys/4171_3438149_2535884_7085571"
+        },
+        {
+          "group": "related",
+          "name": "Melissa & Doug Educational Toys",
+          "url": "https://www.walmart.com/browse/toys/melissa-doug-educational-toys/4171_3438149_2535884_5885514"
+        },
+        {
+          "group": "related",
+          "name": "Play Shopping Baskets",
+          "url": "https://www.walmart.com/browse/toys/play-shopping-baskets/4171_4173_4651452_8379341"
+        },
+        {
+          "group": "search",
+          "name": "melissa and doug ice cream",
+          "url": "https://www.walmart.com/search?q=melissa+and+doug+ice+cream"
+        },
+        {
+          "group": "search",
+          "name": "melissa and doug",
+          "url": "https://www.walmart.com/search?q=melissa+and+doug"
+        },
+        {
+          "group": "search",
+          "name": "melissa and doug toys",
+          "url": "https://www.walmart.com/search?q=melissa+and+doug+toys"
+        },
+        {
+          "group": "search",
+          "name": "toy ice cream",
+          "url": "https://www.walmart.com/search?q=toy+ice+cream"
+        },
+        {
+          "group": "search",
+          "name": "ice cream play set",
+          "url": "https://www.walmart.com/search?q=ice+cream+play+set"
+        },
+        {
+          "group": "search",
+          "name": "melissa and doug ice cream play set",
+          "url": "https://www.walmart.com/search?q=melissa+and+doug+ice+cream+play+set"
+        },
+        {
+          "group": "search",
+          "name": "melissa and doug ice cream truck",
+          "url": "https://www.walmart.com/search?q=melissa+and+doug+ice+cream+truck"
+        },
+        {
+          "group": "search",
+          "name": "fridge raider toys ice cream",
+          "url": "https://www.walmart.com/search?q=fridge+raider+toys+ice+cream"
+        }
+      ],
+      "page_summary": [
+        {
+          "name": "Twenty Eight Pieces",
+          "value": "Includes eight ice cream scoops, six toppings, cones, utensils, and play money."
+        },
+        {
+          "name": "Made From Wood",
+          "value": "Real wood pieces feel solid and hold up well to everyday playtime."
+        },
+        {
+          "name": "Realistic Scooping Action",
+          "value": "The special scooper lifts and stacks the ice cream scoops onto the cones."
+        },
+        {
+          "name": "Fits On Play Tables",
+          "value": "Standing 13.4 inches tall, this counter fits easily on most playroom tables."
+        }
+      ]
+    }
+  },
+  "meta": {
+    "as_of": "2026-12-02T13:33:05.870Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 10076
+  }
+}

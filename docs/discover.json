@@ -1,0 +1,212 @@
+{
+  "blueprints_walmart.com": {
+    "error": {
+      "code": "internal_error",
+      "message": "Saved work is retained; retry later.",
+      "retryable": true
+    }
+  },
+  "blueprints_target.com": {
+    "error": {
+      "code": "internal_error",
+      "message": "Saved work is retained; retry later.",
+      "retryable": true
+    }
+  },
+  "resolve https://www.walmart.com/shop/deals": {
+    "sites": [],
+    "total": 0,
+    "next_cursor": null,
+    "covered": [
+      {
+        "blueprint_id": "walmart.search",
+        "site_name": "Walmart",
+        "operation": "search",
+        "description": "Walmart US: one explicit Search page (/search?q=keyword, optional page 1 or 2); no automatic pagination or filters.",
+        "supported_marketplaces": [
+          "www.walmart.com"
+        ],
+        "eta_seconds": 45,
+        "availability": "ENABLED",
+        "logo": "",
+        "example": {
+          "blueprint_id": "walmart.search",
+          "blueprint_version": "1",
+          "url": "https://www.walmart.com/search?q=shoes",
+          "parameters": {}
+        },
+        "parameters": {},
+        "qualification": null
+      },
+      {
+        "blueprint_id": "walmart.product_details",
+        "site_name": "Walmart",
+        "operation": "product_details",
+        "description": "Walmart US: one exact product page (/ip/slug/item-id). Use URLs from Walmart search results.",
+        "supported_marketplaces": [
+          "www.walmart.com"
+        ],
+        "eta_seconds": 100,
+        "availability": "ENABLED",
+        "logo": "",
+        "example": {
+          "blueprint_id": "walmart.product_details",
+          "blueprint_version": "1",
+          "url": "https://www.walmart.com/ip/synthetic-example/900000000001",
+          "parameters": {}
+        },
+        "parameters": {},
+        "qualification": null
+      }
+    ],
+    "matched": null
+  },
+  "resolve https://www.walmart.com/browse/toys/clearance": {
+    "sites": [],
+    "total": 0,
+    "next_cursor": null,
+    "covered": [
+      {
+        "blueprint_id": "walmart.search",
+        "site_name": "Walmart",
+        "operation": "search",
+        "description": "Walmart US: one explicit Search page (/search?q=keyword, optional page 1 or 2); no automatic pagination or filters.",
+        "supported_marketplaces": [
+          "www.walmart.com"
+        ],
+        "eta_seconds": 45,
+        "availability": "ENABLED",
+        "logo": "",
+        "example": {
+          "blueprint_id": "walmart.search",
+          "blueprint_version": "1",
+          "url": "https://www.walmart.com/search?q=shoes",
+          "parameters": {}
+        },
+        "parameters": {},
+        "qualification": null
+      },
+      {
+        "blueprint_id": "walmart.product_details",
+        "site_name": "Walmart",
+        "operation": "product_details",
+        "description": "Walmart US: one exact product page (/ip/slug/item-id). Use URLs from Walmart search results.",
+        "supported_marketplaces": [
+          "www.walmart.com"
+        ],
+        "eta_seconds": 100,
+        "availability": "ENABLED",
+        "logo": "",
+        "example": {
+          "blueprint_id": "walmart.product_details",
+          "blueprint_version": "1",
+          "url": "https://www.walmart.com/ip/synthetic-example/900000000001",
+          "parameters": {}
+        },
+        "parameters": {},
+        "qualification": null
+      }
+    ],
+    "matched": null
+  },
+  "resolve https://www.target.com/c/clearance/-/N-5q0ga": {
+    "sites": [],
+    "total": 0,
+    "next_cursor": null,
+    "covered": [
+      {
+        "blueprint_id": "target.search_items",
+        "site_name": "Target",
+        "operation": "search_items",
+        "description": "Target US keyword search (https://www.target.com/s?searchTerm=<keyword>), first page only: up to max_products (1-24, default 24) organic products in the site's order for one fixed store context (store 1390, ZIP 30341, GA); sponsored tiles are skipped and counted. No paging, filters or sorting. tcin, title, product URL, current price, displayed price, regular price and its type, as returned for that request context (the price location ID is copied as sent and may differ from the store); no currency is stated (currency is null).",
+        "supported_marketplaces": [
+          "target.com"
+        ],
+        "eta_seconds": 60,
+        "availability": "ENABLED",
+        "logo": "",
+        "example": {
+          "blueprint_id": "target.search_items",
+          "blueprint_version": "1",
+          "url": "https://www.target.com/s?searchTerm=television",
+          "parameters": {}
+        },
+        "parameters": {
+          "max_products": 24
+        },
+        "qualification": null
+      },
+      {
+        "blueprint_id": "target.product_details",
+        "site_name": "Target",
+        "operation": "product_details",
+        "description": "One Target US product by tcin (lowercase slug; no query, fragment or parameters) for store 1390, ZIP 30341, GA. Returns the exact item or a verified variant from the listing. If variant details are missing, returns the linked parent listing and labels it as such. Includes both requested and returned TCINs. Numeric price is null when unavailable; displayed price text, including a price range, is preserved. Currency is null. Unverified identity fails with SOURCE_SCHEMA_UNVERIFIED. HTTP 435 is retried within 4 requests; exhaustion returns SOURCE_BLOCKED. Failed Jobs are free.",
+        "supported_marketplaces": [
+          "target.com"
+        ],
+        "eta_seconds": 60,
+        "availability": "ENABLED",
+        "logo": "",
+        "example": {
+          "blueprint_id": "target.product_details",
+          "blueprint_version": "1",
+          "url": "https://www.target.com/p/hiro-43-34-full-hd-1080p-roku-smart-tv/-/A-1012279797",
+          "parameters": {}
+        },
+        "parameters": {},
+        "qualification": null
+      }
+    ],
+    "matched": null
+  },
+  "resolve https://www.target.com/c/top-deals/-/N-4xw74": {
+    "sites": [],
+    "total": 0,
+    "next_cursor": null,
+    "covered": [
+      {
+        "blueprint_id": "target.search_items",
+        "site_name": "Target",
+        "operation": "search_items",
+        "description": "Target US keyword search (https://www.target.com/s?searchTerm=<keyword>), first page only: up to max_products (1-24, default 24) organic products in the site's order for one fixed store context (store 1390, ZIP 30341, GA); sponsored tiles are skipped and counted. No paging, filters or sorting. tcin, title, product URL, current price, displayed price, regular price and its type, as returned for that request context (the price location ID is copied as sent and may differ from the store); no currency is stated (currency is null).",
+        "supported_marketplaces": [
+          "target.com"
+        ],
+        "eta_seconds": 60,
+        "availability": "ENABLED",
+        "logo": "",
+        "example": {
+          "blueprint_id": "target.search_items",
+          "blueprint_version": "1",
+          "url": "https://www.target.com/s?searchTerm=television",
+          "parameters": {}
+        },
+        "parameters": {
+          "max_products": 24
+        },
+        "qualification": null
+      },
+      {
+        "blueprint_id": "target.product_details",
+        "site_name": "Target",
+        "operation": "product_details",
+        "description": "One Target US product by tcin (lowercase slug; no query, fragment or parameters) for store 1390, ZIP 30341, GA. Returns the exact item or a verified variant from the listing. If variant details are missing, returns the linked parent listing and labels it as such. Includes both requested and returned TCINs. Numeric price is null when unavailable; displayed price text, including a price range, is preserved. Currency is null. Unverified identity fails with SOURCE_SCHEMA_UNVERIFIED. HTTP 435 is retried within 4 requests; exhaustion returns SOURCE_BLOCKED. Failed Jobs are free.",
+        "supported_marketplaces": [
+          "target.com"
+        ],
+        "eta_seconds": 60,
+        "availability": "ENABLED",
+        "logo": "",
+        "example": {
+          "blueprint_id": "target.product_details",
+          "blueprint_version": "1",
+          "url": "https://www.target.com/p/hiro-43-34-full-hd-1080p-roku-smart-tv/-/A-1012279797",
+          "parameters": {}
+        },
+        "parameters": {},
+        "qualification": null
+      }
+    ],
+    "matched": null
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "request_id": "574851fd-213d-4b35-9912-e6d76d3f0e10",
+  "status": "done",
+  "products": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDg2QjhOMjlS",
+      "title": "Fisher-Price Bouncetastic Inflatable Bouncer | Indoor and Outdoor Bounce House for Kids | Great for Ages 3+",
+      "url": "https://www.amazon.com/dp/B086B8N29R",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 98.98,
+        "currency": null,
+        "text": "$98.98"
+      },
+      "original_price": null,
+      "rating": 4.2,
+      "review_count": 225,
+      "image_url": "https://m.media-amazon.com/images/I/81ZdBWcvZcL._AC_UL320_.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDg3WjNTU1M4",
+      "title": "Fisher-Price 15264 Bouncer with Built-in Pump, 69\" x 68\" x 53\"",
+      "url": "https://www.amazon.com/dp/B087Z3SSS8",
+      "shop": "amazon.com",
+      "price": null,
+      "original_price": null,
+      "rating": 4.3,
+      "review_count": 111,
+      "image_url": "https://m.media-amazon.com/images/I/913WrOKo6VL._AC_UL320_.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZON01XQlRM",
+      "title": "QPAU 3-in-1 Inflatable Bounce House with Pump for Toddlers 1-3",
+      "url": "https://www.amazon.com/dp/B0FN7MWBTL",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 46.99,
+        "currency": null,
+        "text": "$46.99"
+      },
+      "original_price": {
+        "amount": 56.99,
+        "currency": null,
+        "text": "$56.99"
+      },
+      "rating": 4.2,
+      "review_count": 1100,
+      "image_url": "https://m.media-amazon.com/images/I/81hs2nyXwJL._AC_UL320_.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDA1UUlZVU1V",
+      "title": "Intex Jump-O-Lene Inflatable Trampoline Bounce House for Kids Ages 3-6",
+      "url": "https://www.amazon.com/dp/B005QIYUMU",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 59.62,
+        "currency": null,
+        "text": "$59.62"
+      },
+      "original_price": {
+        "amount": 62.99,
+        "currency": null,
+        "text": "$62.99"
+      },
+      "rating": 4.2,
+      "review_count": 7100,
+      "image_url": "https://m.media-amazon.com/images/I/71njnZ-LKvL._AC_UL320_.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEg5WVAyUldT",
+      "title": "Inflatable Bounce House for Kids Ages 1-6,3-in-1 with Pump,Small",
+      "url": "https://www.amazon.com/dp/B0H9YP2RWS",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 59.98,
+        "currency": null,
+        "text": "$59.98"
+      },
+      "original_price": {
+        "amount": 89.99,
+        "currency": null,
+        "text": "$89.99"
+      },
+      "rating": 4.8,
+      "review_count": 67,
+      "image_url": "https://m.media-amazon.com/images/I/713I4BiKioL._AC_UL320_.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEY5V0tRRllL",
+      "title": "QPAU 3-in-1 Inflatable Bounce House with Pump for Toddlers 1-3",
+      "url": "https://www.amazon.com/dp/B0F9WKQFYK",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 41.49,
+        "currency": null,
+        "text": "$41.49"
+      },
+      "original_price": {
+        "amount": 48.99,
+        "currency": null,
+        "text": "$48.99"
+      },
+      "rating": 4.2,
+      "review_count": 1100,
+      "image_url": "https://m.media-amazon.com/images/I/81SlJO+A2XL._AC_UL320_.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEYzRERWMllK",
+      "title": "Inflatable Bounce House, Blow up Bouncy House for Big Kids 3-12",
+      "url": "https://www.amazon.com/dp/B0F3DDV2YJ",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 279.99,
+        "currency": null,
+        "text": "$279.99"
+      },
+      "original_price": {
+        "amount": 329.99,
+        "currency": null,
+        "text": "$329.99"
+      },
+      "rating": 4.6,
+      "review_count": 120,
+      "image_url": "https://m.media-amazon.com/images/I/71kJ1tDiAeL._AC_UL320_.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDhIWjgxSk1H",
+      "title": "3pc Kids Play Tent for Girls with Ball Pit, Crawl Tunnel, Princess Tents for Toddlers, Baby Space World Playhouse Toys, Boys Indoor& Outdoor Play House, Perfect Kid’s Gifts",
+      "url": "https://www.amazon.com/dp/B08HZ81JMG",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 39.99,
+        "currency": null,
+        "text": "$39.99"
+      },
+      "original_price": {
+        "amount": 42.99,
+        "currency": null,
+        "text": "$42.99"
+      },
+      "rating": 4.5,
+      "review_count": 5200,
+      "image_url": "https://m.media-amazon.com/images/I/71qPHUQ2MgL._AC_UL320_.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEdNUVk1NE5N",
+      "title": "AKEYDIY Bounce House, PVC Inflatable Bounce House for Kids 3-6",
+      "url": "https://www.amazon.com/dp/B0GMQY54NM",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 99.99,
+        "currency": null,
+        "text": "$99.99"
+      },
+      "original_price": null,
+      "rating": 4.1,
+      "review_count": 43,
+      "image_url": "https://m.media-amazon.com/images/I/71bIDRT5tOL._AC_UL320_.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEg5Q1JOTlJK",
+      "title": "6-in-1 Ice Cream Bounce House for Kids with 470W Blower",
+      "url": "https://www.amazon.com/dp/B0H9CRNNRJ",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 289.99,
+        "currency": null,
+        "text": "$289.99"
+      },
+      "original_price": null,
+      "rating": 5,
+      "review_count": 2,
+      "image_url": "https://m.media-amazon.com/images/I/71b+4ScHZWL._AC_UL320_.jpg",
+      "availability": null,
+      "sponsored": false
+    }
+  ],
+  "sponsored": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEgzUEpXOTJT",
+      "title": "Bounce House for Kids, Bouncy House for Indoor Outdoor use, 9.5*6.3*6.3 Ft",
+      "url": "https://www.amazon.com/dp/B0H3PJW92S",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 149,
+        "currency": null,
+        "text": "$149.00"
+      },
+      "original_price": {
+        "amount": 199,
+        "currency": null,
+        "text": "$199.00"
+      },
+      "rating": 5,
+      "review_count": 1,
+      "image_url": "https://m.media-amazon.com/images/I/81l5jJKHkAL._AC_UL320_.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEdYOU02Vzky",
+      "title": "4 IN 1 Inflatable Bounce House for Toddler 1-3 with Shade Cover",
+      "url": "https://www.amazon.com/dp/B0GX9M6W92",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 75.99,
+        "currency": null,
+        "text": "$75.99"
+      },
+      "original_price": {
+        "amount": 79.99,
+        "currency": null,
+        "text": "$79.99"
+      },
+      "rating": 4.3,
+      "review_count": 37,
+      "image_url": "https://m.media-amazon.com/images/I/617vziFDBXL._AC_UL320_.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZRSkpDNjJY",
+      "title": "Inflatable Bounce House For Kids,  Bouncy Castle with Slide",
+      "url": "https://www.amazon.com/dp/B0FQJJC62X",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 169.99,
+        "currency": null,
+        "text": "$169.99"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 37,
+      "image_url": "https://m.media-amazon.com/images/I/71mv6TsZkBL._AC_UL320_.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDdXN1hSNzhW",
+      "title": "Action air Bounce House, Toddler Inflatable Bounce House with Blower for Indoor/Outdoor, Bouncy Castle with Durable Sewn and Extra Thick, Jump House with Slide for Kids (9309Y)",
+      "url": "https://www.amazon.com/dp/B07W7XR78V",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 159.99,
+        "currency": null,
+        "text": "$159.99"
+      },
+      "original_price": null,
+      "rating": 4.6,
+      "review_count": 987,
+      "image_url": "https://m.media-amazon.com/images/I/71u6jLDsMYL._AC_UL320_.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEhNUko4MzdR",
+      "title": "PVC Toddler Bounce House, Ball Pit & Basketball Hoop，Blue",
+      "url": "https://www.amazon.com/dp/B0HMRJ837Q",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 159.99,
+        "currency": null,
+        "text": "$159.99"
+      },
+      "original_price": null,
+      "rating": 5,
+      "review_count": 4,
+      "image_url": "https://m.media-amazon.com/images/I/71csD2hIiPL._AC_UL320_.jpg",
+      "availability": null,
+      "sponsored": true
+    }
+  ],
+  "next_cursor": null,
+  "meta": {
+    "as_of": "2026-12-02T13:44:03.381Z",
+    "country": "US",
+    "credits_used": 5,
+    "credits_left": 10032
+  }
+}

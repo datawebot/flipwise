@@ -1,0 +1,643 @@
+{
+  "request_id": "c421978f-aee5-4f9b-ac20-35188ba6bfa5",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAxNDZLMEk2",
+    "title": "Melissa & Doug Slice & Bake Cookie Set Wooden Pretend Play Food Toys",
+    "url": "https://www.amazon.com/dp/B00146K0I6",
+    "shop": "amazon.com",
+    "price": {
+      "amount": 21.13,
+      "currency": "USD",
+      "text": "$21.13"
+    },
+    "original_price": {
+      "amount": 30.99,
+      "currency": "USD",
+      "text": "$30.99"
+    },
+    "rating": 4.9,
+    "review_count": 18414,
+    "image_url": "https://m.media-amazon.com/images/I/71Go-ywlovL._AC_SL1500_.jpg",
+    "availability": "in_stock",
+    "sponsored": null,
+    "details": {
+      "brand": "Melissa & Doug",
+      "category_path": [
+        "Toys & Games",
+        "Dress Up & Pretend Play",
+        "Kitchen Toys",
+        "Play Food"
+      ],
+      "description": "The Melissa & Doug Slice and Bake Wooden Cookie Play Set lets kids whip up pretend treats with a sweet twist. This colorful wooden set includes sliceable play cookies, frosting toppings that attach with self-stick tabs, and everything needed to “bake” and serve—like a spatula, cookie sheet, oven mitt, and storage tube. Little bakers can slice, decorate, and serve up imaginative fun while practicing skills like counting, sorting, and fine motor coordination. A delightful way for kids ages 3+ to enjoy hands-on play. For more thrilling role play, combine this with the Melissa and Doug Ice Cream Counter, Simmer & Stir Stovetop Play Set with Water WOW!® Color Changing Play Food or Flip & Fry Kitchen Playset to create the ultimate pretend play world! For 35+ years, Melissa and Doug has crafted imaginative preschool toys and durable wooden toys built to nurture childhood wonder, with everything from a life-sized grocery store playset to a play kitchen playset and play food to serve plush toys & puppets, to costumes, arts & crafts, and road trip activities for kids. It’s the kind of kid-powered play that builds independence and confidence! Brand Story By Melissa & Doug From the Manufacturer This colorful wooden set includes twelve wooden, sliceable cookies and eighteen toppings, wooden knife, spatula, cookie sheet and a kitchen mitt for safe, \"low-calorie\" play. The cookies store in a durable dough tube.",
+      "feature_bullets": [
+        "Slice, Bake & Decorate: Pretend to cut, “bake,” & top cookies with colorful frosting pieces & sprinkles, like a real-life pastry chef, with pretend play kitchen toys, in your very own bake shop",
+        "Complete Play Cookie Set: Includes 12 sliceable wooden cookies, 12 toppings, spatula, knife, cookie sheet, oven mitt, & dough storage tube for pretending to “bake” magical cookie creations",
+        "Open-Ended, Screen-Free Play: Encourage skill-building with Montessori-inspired preschool learning activities to build confidence, coordination, storytelling & fine-motor skills through hands-on play",
+        "Educational Toys for Any Occasion: When buying a birthday gift & holiday gifts for kids, or rewarding little milestones, celebrate the moments that matter with Melissa and Doug toys for boys & girls",
+        "Wholesome Play for 35+ Years: Melissa & Doug inspires kid-powered play with its learning toys for kids, baby & toddler toys, puzzles, games, building toys & stuffed animals, dolls, & even a doll house"
+      ],
+      "price_min": null,
+      "price_max": null,
+      "discount_label": "-32%",
+      "stock": null,
+      "sold_count": 7000,
+      "sold_count_basis": "monthly",
+      "identifiers": [
+        {
+          "type": "asin",
+          "value": "B00146K0I6"
+        },
+        {
+          "type": "parent_asin",
+          "value": "B0H8SKZNBK"
+        },
+        {
+          "type": "mpn",
+          "value": "4074"
+        },
+        {
+          "type": "gtin",
+          "value": "000772040747"
+        },
+        {
+          "type": "gtin",
+          "value": "681147005211"
+        }
+      ],
+      "specs_raw": [
+        {
+          "name": "Brand Name",
+          "value": "Melissa & Doug"
+        },
+        {
+          "name": "Age Range Description",
+          "value": "3+ years"
+        },
+        {
+          "name": "Included Components",
+          "value": "12 wooden cookies, 12 toppings, knife, spatula, cookie sheet, kitchen mitt"
+        },
+        {
+          "name": "Unit Count",
+          "value": "1 Count"
+        },
+        {
+          "name": "UPC",
+          "value": "000772040747 681147005211"
+        },
+        {
+          "name": "Global Trade Identification Number",
+          "value": "00000772040747"
+        },
+        {
+          "name": "Number of Packs",
+          "value": "1"
+        },
+        {
+          "name": "Item Highlight",
+          "value": "28 Pieces, 12 Sliceable Cookies, Toppings, Knife, Spatula, Mitt, No-Slip Cookie Sheet, Preschool Toys for Kids, Ages 3+"
+        },
+        {
+          "name": "Set Name",
+          "value": "Slice and Bake Cookies Wooden Play Food Set"
+        },
+        {
+          "name": "Item Type Name",
+          "value": "Pretend Play"
+        },
+        {
+          "name": "Manufacturer",
+          "value": "Melissa & Doug"
+        },
+        {
+          "name": "Model Number",
+          "value": "4074"
+        },
+        {
+          "name": "Manufacturer Part Number",
+          "value": "14074"
+        },
+        {
+          "name": "Manufacturer Warranty Description",
+          "value": "From Melissa And Doug"
+        },
+        {
+          "name": "Best Sellers Rank",
+          "value": "#1,252 in Toys & Games ( See Top 100 in Toys & Games ) #8 in Toy Foods"
+        },
+        {
+          "name": "ASIN",
+          "value": "B00146K0I6"
+        },
+        {
+          "name": "Customer Reviews",
+          "value": "4.9 4.9 out of 5 stars (18,414) 4.9 out of 5 stars"
+        },
+        {
+          "name": "Manufacturer recommended age",
+          "value": "36 months - 5 years"
+        },
+        {
+          "name": "Size",
+          "value": "13.3 x 10.45 x 3.35"
+        },
+        {
+          "name": "Item Dimensions",
+          "value": "13.39 x 10.63 x 3.15 inches"
+        },
+        {
+          "name": "Item Weight",
+          "value": "664 g"
+        },
+        {
+          "name": "Color",
+          "value": "Multi"
+        },
+        {
+          "name": "Theme",
+          "value": "Baking"
+        },
+        {
+          "name": "Material Type",
+          "value": "Wood"
+        },
+        {
+          "name": "Educational Objective",
+          "value": "Imagination Development"
+        }
+      ],
+      "images": [
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71Go-ywlovL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81DdPPwbH-L._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81uciUYc+5L._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81btmbbKYdL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71ATSk4+mHL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81XpSstfz+L._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71Yr4p+6OHL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81HEXyu4hxL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/818ikp2ovpL._AC_SL1500_.jpg"
+        }
+      ],
+      "image_count": 9,
+      "option_names": [
+        "Size"
+      ],
+      "variant_count": 1,
+      "variants": [
+        {
+          "available": true,
+          "discount_label": null,
+          "final_price": 21.13,
+          "id": "B00146K0I6",
+          "image_url": "https://m.media-amazon.com/images/I/71Go-ywlovL._AC_SL1500_.jpg",
+          "name": "13.3 x 10.45 x 3.35",
+          "options": {
+            "Size": "13.3 x 10.45 x 3.35"
+          },
+          "price_before_discount": 30.99,
+          "sku": null,
+          "stock": null
+        }
+      ],
+      "seller": {
+        "id": "ATVPDKIKX0DER",
+        "name": "Amazon.com",
+        "type": "official",
+        "url": "https://www.amazon.com"
+      },
+      "rating_scale": 5,
+      "warnings": [],
+      "best_sellers_rank": [
+        {
+          "category": "Toys & Games",
+          "rank": 1252
+        },
+        {
+          "category": "Toy Foods",
+          "rank": 8
+        }
+      ],
+      "condition": "new",
+      "dimensions": null,
+      "weight": "664 g",
+      "model_number": "4074",
+      "manufacturer": "Melissa & Doug",
+      "date_first_available": null,
+      "ships_from": "Amazon.com",
+      "fulfilled_by_amazon": true,
+      "prime": true,
+      "amazons_choice": false,
+      "best_seller_badge": null,
+      "deal_badge": null,
+      "coupon": null,
+      "unit_price": null,
+      "subscribe_save_price": null,
+      "shipping_price": 0,
+      "delivery": [
+        {
+          "condition": "on orders shipped by Amazon over $35",
+          "date": "Monday, December 7",
+          "price": "FREE",
+          "text": "FREE delivery Monday, December 7 on orders shipped by Amazon over $35"
+        },
+        {
+          "condition": null,
+          "date": "Friday, December 4",
+          "price": "FREE",
+          "text": "Or Prime members get FREE delivery Friday, December 4 . Join Prime"
+        }
+      ],
+      "return_policy": "FREE refund/replacement until Jan 31, 2027",
+      "offers_count": 10,
+      "offers_min_price": 21.13,
+      "max_order_quantity": 5,
+      "brand_store_url": null,
+      "rating_distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 8,
+        "5": 91
+      },
+      "review_summary": "Customers find this pretend play cookie set to be of high quality, with many noting it looks almost like real cookies and provides hours of entertainment. The wooden construction is durable, with customers mentioning it lasts longer than plastic toys, and the Velcro system effectively keeps the cookies and toppings together. Customers consider it a great value and a perfect gift for toddlers who enjoy play cooking.",
+      "product_overview": [],
+      "whats_in_the_box": [
+        "12 wooden cookies, 12 toppings, knife, spatula, cookie sheet, kitchen mitt"
+      ],
+      "important_information": [
+        {
+          "name": "Safety Information",
+          "value": "No Warnings Required"
+        },
+        {
+          "name": "Directions",
+          "value": "1. Slice the wooden cookies using the knife. 2. Decorate the cookies with the frosting toppings. 3. Serve the decorated cookies using the spatula and cookie sheet. 4. Use the oven mitt as if taking the cookies out of the oven."
+        }
+      ],
+      "videos": [
+        {
+          "duration_seconds": 47,
+          "thumbnail": "https://m.media-amazon.com/images/I/51gs88pHhGL.SX522_.jpg",
+          "title": "Melissa & Doug Slice and Bake Wooden Cookie Play Food Set",
+          "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/1794b50e-e3c5-4af0-844e-d4ec76ea401a/default.jobtemplate.hls.m3u8"
+        },
+        {
+          "duration_seconds": 36,
+          "thumbnail": "https://m.media-amazon.com/images/I/71waibrlKZL.SX522_.jpg",
+          "title": "Product Overview Video",
+          "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/4b012fbe-aba3-488c-b3c7-7e843d9658e7/default.vertical.jobtemplate.hls.m3u8"
+        }
+      ],
+      "related_products": [
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71yZkS9gHmL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0000658L4",
+          "sponsored": true,
+          "title": "Melissa & Doug Wooden Pizza Party Play Set, 36 Self-Stick Toppings, Pizza Toy Kitchen Set & Play Kitchen Accessories, Preschool Toys for Boys & Girls 3+",
+          "url": "https://www.amazon.com/dp/B0000658L4"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71AZlBp3mgL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0CGHND11Z",
+          "sponsored": true,
+          "title": "Wooden Play Food Toy Set for Kids Kitchen - 30 Pcs Montessori Cutting & Color Sorti...",
+          "url": "https://www.amazon.com/dp/B0CGHND11Z"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71ZGNS0CBuL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B07QFC4VRH",
+          "sponsored": true,
+          "title": "Melissa & Doug Brew & Serve Wooden Toy Coffee Maker Set | 11 Pieces, Pretend Play Coffee Maker, 2 Cups, Coffee Pods, Sugar, Wood Spoon, Reusable Menu, Preschool Toys for Kids, Ages 3+",
+          "url": "https://www.amazon.com/dp/B07QFC4VRH"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71gs0kT-IKL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B00H4SKSPS",
+          "sponsored": true,
+          "title": "Melissa & Doug Fridge Fillers Grocery Play Food Cartons (8 Pieces) Wooden Toy Groceries, Pretend Play Food, Kitchen Accessories for Kids Ages 3+ - FSC Certified",
+          "url": "https://www.amazon.com/dp/B00H4SKSPS"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81wrnzIw1zL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0C3HBCDT2",
+          "sponsored": true,
+          "title": "100 PCS Cutting Play Food Toy for Kids Kitchen, Pretend Food Toys for Toddlers, Pla...",
+          "url": "https://www.amazon.com/dp/B0C3HBCDT2"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71zqN7781TL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B00146G71U",
+          "sponsored": true,
+          "title": "Melissa & Doug Fridge Food Wooden Play Food Kitchen Set | 9 Solid Wood Play Food Packages, Milk, Butter, Cheese, Grocery and Kitchen Pretend Play, Preschool Toys for Kids, Ages 3+",
+          "url": "https://www.amazon.com/dp/B00146G71U"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71+qj8xmWoL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DSVXTSJX",
+          "sponsored": true,
+          "title": "Lehoo Castle Wooden Play Kitchen Accessories, Play Food for Toddlers 3+ | Pots and Pans Playset, Kids Cooking Set with Cutting Vegetables Meats, Pretend Play Kitchen Toys, Gifts for Girls Boys 3 4 5",
+          "url": "https://www.amazon.com/dp/B0DSVXTSJX"
+        },
+        {
+          "group": "Featured items you may like",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/71b-DF-0VYL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B09T3DCGBP",
+          "sponsored": false,
+          "title": "Amazon Basics 8-Piece Pretend Play Purse Toy with Accessories for Girls Ages 3 and Up, Kids Toy Handbag Gift Set Including Smartphone, Sunglasses, Pretend Makeup Kit, Keys and Credit Card, Pink",
+          "url": "https://www.amazon.com/dp/B09T3DCGBP"
+        },
+        {
+          "group": "Featured items you may like",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/61ZnUquTtKL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B08P5KKWBQ",
+          "sponsored": false,
+          "title": "Amazon Basics Wooden Shape Sorter and Rainbow Stacker Classic Baby Toy Set-Sorting Play for Infants Age 12M+, Medium, Multicolor",
+          "url": "https://www.amazon.com/dp/B08P5KKWBQ"
+        },
+        {
+          "group": "Featured items you may like",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/81fLBSG7vNL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B0CYGW24WJ",
+          "sponsored": false,
+          "title": "Wooden Cookie Play Food Set for Kids Kitchen Accessories Food Toys | 2-4 Pretend Play Slice and Bake Gift for 2 3 4 Years Old Girls and Boys Learning Toys",
+          "url": "https://www.amazon.com/dp/B0CYGW24WJ"
+        },
+        {
+          "group": "Featured items you may like",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/91MSwcg5jkL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B08NWGM9FD",
+          "sponsored": false,
+          "title": "Amazon Basics Pretend Play Food Toy Set for Kids Ages 3 and Up, 150 Pieces, Multicolor",
+          "url": "https://www.amazon.com/dp/B08NWGM9FD"
+        },
+        {
+          "group": "Featured items you may like",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/71DJSCr7vGL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B000090W81",
+          "sponsored": false,
+          "title": "Melissa & Doug Birthday Party Cake - Wooden Play Food with Mix-n-Match Toppings and 7 Candles",
+          "url": "https://www.amazon.com/dp/B000090W81"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/ba0bbeba-5039-46c3-b07f-b3d3f5112507.__AC_SR166,182___.jpg",
+          "product_id": "B07PBXRJ7G",
+          "sponsored": false,
+          "title": "Melissa & Doug Let's Play House Dust! Sweep! Mop! 6 Piece Pretend Play Set",
+          "url": "https://www.amazon.com/dp/B07PBXRJ7G"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/25e4fb2a-5dbc-4b24-b756-8744f1de9704.__AC_SR166,182___.jpg",
+          "product_id": "B000FS70QE",
+          "sponsored": false,
+          "title": "Melissa & Doug Farm Animals Jumbo Knob Wooden Puzzle Wooden Peg Chunky Baby Puzzle, Preschoool Le...",
+          "url": "https://www.amazon.com/dp/B000FS70QE"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/16503328-36aa-4cc6-ad4a-f72cf2f7001a.__AC_SR166,182___.jpg",
+          "product_id": "B01B1V10KA",
+          "sponsored": false,
+          "title": "Melissa & Doug Wooden Scoop and Serve Ice Cream Counter With Play Food and Accessories (28 Pcs) P...",
+          "url": "https://www.amazon.com/dp/B01B1V10KA"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/9bca84bb-2160-4e19-bc12-a384dac322fb.__AC_SR166,182___.jpg",
+          "product_id": "B01B1UUNCW",
+          "sponsored": false,
+          "title": "Melissa & Doug Double-Sided Magnetic Tabletop Art Easel - Dry-Erase Board and Chalkboard",
+          "url": "https://www.amazon.com/dp/B01B1UUNCW"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/dafdac3c-5cb5-43ca-9da5-482ca8da8265.__AC_SR166,182___.jpg",
+          "product_id": "B01B1TIJWE",
+          "sponsored": false,
+          "title": "Melissa & Doug On the Go Water Wow! Reusable Water-Reveal Activity Pad - Safari - FSC Certified",
+          "url": "https://www.amazon.com/dp/B01B1TIJWE"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/114b053f-0a2e-405d-a97a-7abe5360ba15.__AC_SR166,182___.jpg",
+          "product_id": "1223062503",
+          "sponsored": false,
+          "title": "Melissa & Doug Latches Wooden Activity Board",
+          "url": "https://www.amazon.com/dp/1223062503"
+        },
+        {
+          "group": "Related products with free delivery on eligible orders",
+          "image_url": "https://m.media-amazon.com/images/I/81855v2u+FL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GTQFX2J4",
+          "sponsored": true,
+          "title": "Lehoo Castle Play Food Set for Kids Kitchen, Fast Food Restaurant Playset | Play Kitchen Accessories with Burger, Fries, Potato Cutter, Ice Maker, Menu and Play Money, Kitchen Toys Ages 3 4 5 Years Old",
+          "url": "https://www.amazon.com/dp/B0GTQFX2J4"
+        },
+        {
+          "group": "Related products with free delivery on eligible orders",
+          "image_url": "https://m.media-amazon.com/images/I/81Ri2eel63L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FSRRC426",
+          "sponsored": true,
+          "title": "WOODMAM Foldable Wooden Kids Play Food Toys Sandwich Counter with Storage | 56 Pcs Pretend Play Kitchen Food Toy, Burger, Ice Cream, Fries, Play Money, Boys Girls Birthday Gifts for Toddlers Ages 3+",
+          "url": "https://www.amazon.com/dp/B0FSRRC426"
+        },
+        {
+          "group": "Related products with free delivery on eligible orders",
+          "image_url": "https://m.media-amazon.com/images/I/81ffRdehqRL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FQV87JCG",
+          "sponsored": true,
+          "title": "Giant bean Wooden Ice Cream Play Set, with Drop-Down Dispenser | Play Kitchen Accessories with Cones Popsicles, Scoops, Play Money, Ice Cream Toy for Kids Ages 3+, Birthday & Christmas Gift",
+          "url": "https://www.amazon.com/dp/B0FQV87JCG"
+        }
+      ],
+      "part_number": "14074",
+      "ingredients": null,
+      "from_the_manufacturer": {
+        "images": [
+          "https://m.media-amazon.com/images/S/aplus-media/vc/63a7bb94-a232-44e0-b6ff-b26367e3aa6f.__CR0,0,1940,1200_PT0_SX970_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media/vc/1900d5b9-2715-4014-a5db-f6461e3948f7.__CR0,0,1940,1200_PT0_SX970_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media/vc/981f351d-7790-4d7d-9853-d24019e2a7b5.__CR0,0,600,600_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media/vc/1878d6c8-624f-4464-b56b-6f50c802364d.__CR0,0,600,600_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media/vc/d5c7ffb7-3fb7-4cb3-aca3-a9579d9f44ba.__CR0,0,600,600_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media/vc/4e249f59-d0cf-4acb-8490-9d453f3908ae.__CR0,0,1940,1200_PT0_SX970_V1___.jpg"
+        ],
+        "text": "Frequently Asked Questions What age is the Slice and Bake Cookie Set recommended for? The Slice and Bake Cookie Set is a delicious way for kids ages three and older to practice skills and have fun. What is included with this cookie set? The set includes a tube of 12 sliceable cookies, 12 decorative toppings, a wooden knife, a spatula, a cookie sheet, and a kitchen mitt. How does the \"slicing\" of the cookie dough work? The cookie dough pieces are connected with self-stick tabs. When your child uses the wooden knife to separate them, they make a fun \"slicing\" sound. Are the cookies and toppings made of real food? No, all the pieces are made from high-quality, durable wood for long-lasting pretend play. The kitchen utensils are not meant for use with real food or appliances. How do the toppings stick to the cookies? Each cookie and topping has a self-stick tab, allowing the \"vanilla\" and \"chocolate\" frosting pieces to be easily attached and removed for endless decorating combinations. What skills does this toy help children develop? This set is a delicious way for kids to practice fine motor skills, number concepts, matching, and sorting, all while pretending to bake and serve sweet treats."
+      },
+      "from_the_brand": {
+        "images": [
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/15daf52f-b67d-4e76-b391-f1badbf3d77d.__CR0,0,1464,625_PT0_SX1464_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/c9ddee36-a1cd-41a0-b844-aee37631a550.__CR0,0,362,453_PT0_SX362_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/ba0bbeba-5039-46c3-b07f-b3d3f5112507.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/82e0f9ac-5441-4060-afe3-627b0de6d11c.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/8a14b8ba-802d-410d-872f-8ecbe44068ab.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/4a418076-8fa5-4c1b-9852-e16456213be5.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/25e4fb2a-5dbc-4b24-b756-8744f1de9704.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/3a70785d-4340-4c76-92d5-7caabdc56554.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/6d513d4c-e695-4efe-913b-bee7b803556a.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/e2def0cb-c7ea-4a46-b063-fc514f11e82a.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/16503328-36aa-4cc6-ad4a-f72cf2f7001a.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/75c37cc6-2573-4bad-b1a0-9006ce7d4f33.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/80789781-4941-4706-b2c1-032179bb9bdf.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/7a2f50ae-4d0c-4ac3-a295-d5a205255566.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/9bca84bb-2160-4e19-bc12-a384dac322fb.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/4608c4d9-f195-476d-a174-ef926f0778e8.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/f0660d49-f1f7-4469-a105-a72fc5dc1ab7.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/455de677-bfb4-4744-bef8-46475d4504b6.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/dafdac3c-5cb5-43ca-9da5-482ca8da8265.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/c2a309c5-b2c7-464f-a824-f573ce41a694.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/02392178-fcd8-4482-a509-f6e6d7f0c4cb.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/6014ffa3-34f8-4205-bd45-72970b49a788.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/114b053f-0a2e-405d-a97a-7abe5360ba15.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/d105b02f-abc3-4664-992a-bcf3a5610212.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/6aee8f6a-d45a-4b5f-a8e5-3abe27b5b2c1.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/102e92cd-694a-47ce-87b3-45a5da9bc516.__AC_SR166,182___.jpg"
+        ],
+        "text": "PRETEND PLAY Visit the Store PUZZLES Visit the Store PLAY FOOD SETS Visit the Store ARTS & CRAFTS Visit the Store ON-THE-GO ACTIVITIES Visit the Store DEVELOPMENTAL TOYS Visit the Store"
+      },
+      "documents": [],
+      "warranty_and_support": [
+        {
+          "name": "Warranty & Support",
+          "value": "Amazon.com Return Policy : Amazon.com Voluntary 30-Day Return Guarantee: You can return many items you have purchased within 30 days following delivery of the item to you. Our Voluntary 30-Day Return Guarantee does not affect your legal right of withdrawal in any way. You can find out more about the exceptions and conditions here ."
+        },
+        {
+          "name": "Manufacturer Warranty Description",
+          "value": "From Melissa And Doug"
+        }
+      ],
+      "sustainability_features": [],
+      "protection_plans": [],
+      "other_sellers": [],
+      "newer_model": null,
+      "sponsored_products": [
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71yZkS9gHmL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0000658L4",
+          "sponsored": true,
+          "title": "Melissa & Doug Wooden Pizza Party Play Set, 36 Self-Stick Toppings, Pizza Toy Kitchen Set & Play Kitchen Accessories, Preschool Toys for Boys & Girls 3+",
+          "url": "https://www.amazon.com/dp/B0000658L4"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71AZlBp3mgL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0CGHND11Z",
+          "sponsored": true,
+          "title": "Wooden Play Food Toy Set for Kids Kitchen - 30 Pcs Montessori Cutting & Color Sorti...",
+          "url": "https://www.amazon.com/dp/B0CGHND11Z"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71ZGNS0CBuL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B07QFC4VRH",
+          "sponsored": true,
+          "title": "Melissa & Doug Brew & Serve Wooden Toy Coffee Maker Set | 11 Pieces, Pretend Play Coffee Maker, 2 Cups, Coffee Pods, Sugar, Wood Spoon, Reusable Menu, Preschool Toys for Kids, Ages 3+",
+          "url": "https://www.amazon.com/dp/B07QFC4VRH"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71gs0kT-IKL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B00H4SKSPS",
+          "sponsored": true,
+          "title": "Melissa & Doug Fridge Fillers Grocery Play Food Cartons (8 Pieces) Wooden Toy Groceries, Pretend Play Food, Kitchen Accessories for Kids Ages 3+ - FSC Certified",
+          "url": "https://www.amazon.com/dp/B00H4SKSPS"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81wrnzIw1zL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0C3HBCDT2",
+          "sponsored": true,
+          "title": "100 PCS Cutting Play Food Toy for Kids Kitchen, Pretend Food Toys for Toddlers, Pla...",
+          "url": "https://www.amazon.com/dp/B0C3HBCDT2"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71zqN7781TL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B00146G71U",
+          "sponsored": true,
+          "title": "Melissa & Doug Fridge Food Wooden Play Food Kitchen Set | 9 Solid Wood Play Food Packages, Milk, Butter, Cheese, Grocery and Kitchen Pretend Play, Preschool Toys for Kids, Ages 3+",
+          "url": "https://www.amazon.com/dp/B00146G71U"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71+qj8xmWoL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DSVXTSJX",
+          "sponsored": true,
+          "title": "Lehoo Castle Wooden Play Kitchen Accessories, Play Food for Toddlers 3+ | Pots and Pans Playset, Kids Cooking Set with Cutting Vegetables Meats, Pretend Play Kitchen Toys, Gifts for Girls Boys 3 4 5",
+          "url": "https://www.amazon.com/dp/B0DSVXTSJX"
+        },
+        {
+          "group": "Related products with free delivery on eligible orders",
+          "image_url": "https://m.media-amazon.com/images/I/81855v2u+FL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GTQFX2J4",
+          "sponsored": true,
+          "title": "Lehoo Castle Play Food Set for Kids Kitchen, Fast Food Restaurant Playset | Play Kitchen Accessories with Burger, Fries, Potato Cutter, Ice Maker, Menu and Play Money, Kitchen Toys Ages 3 4 5 Years Old",
+          "url": "https://www.amazon.com/dp/B0GTQFX2J4"
+        },
+        {
+          "group": "Related products with free delivery on eligible orders",
+          "image_url": "https://m.media-amazon.com/images/I/81Ri2eel63L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FSRRC426",
+          "sponsored": true,
+          "title": "WOODMAM Foldable Wooden Kids Play Food Toys Sandwich Counter with Storage | 56 Pcs Pretend Play Kitchen Food Toy, Burger, Ice Cream, Fries, Play Money, Boys Girls Birthday Gifts for Toddlers Ages 3+",
+          "url": "https://www.amazon.com/dp/B0FSRRC426"
+        },
+        {
+          "group": "Related products with free delivery on eligible orders",
+          "image_url": "https://m.media-amazon.com/images/I/81ffRdehqRL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FQV87JCG",
+          "sponsored": true,
+          "title": "Giant bean Wooden Ice Cream Play Set, with Drop-Down Dispenser | Play Kitchen Accessories with Cones Popsicles, Scoops, Play Money, Ice Cream Toy for Kids Ages 3+, Birthday & Christmas Gift",
+          "url": "https://www.amazon.com/dp/B0FQV87JCG"
+        }
+      ],
+      "delivery_location": {
+        "city": "Houston",
+        "postal_code": "77008",
+        "text": "Houston 77008"
+      },
+      "top_reviews": []
+    }
+  },
+  "meta": {
+    "as_of": "2026-12-02T13:42:38.166Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 10039
+  }
+}

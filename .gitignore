@@ -1,0 +1,14 @@
+.env
+cache/
+*.db
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+data/
+
+# local only: hackathon planning notes (Indonesian), old Streamlit config, demo video and audio
+docs/archive/
+demo/
+.claude/

@@ -1,0 +1,852 @@
+{
+  "request_id": "c3b49242-da15-41d9-af1a-c6d392ccff3e",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDBOSFFGQTFJ",
+    "title": "LEGO Classic Medium Creative Brick Box 10696",
+    "url": "https://www.amazon.com/dp/B00NHQFA1I",
+    "shop": "amazon.com",
+    "price": {
+      "amount": 21.42,
+      "currency": "USD",
+      "text": "$21.42"
+    },
+    "original_price": {
+      "amount": 34.99,
+      "currency": "USD",
+      "text": "$34.99"
+    },
+    "rating": 4.8,
+    "review_count": 58519,
+    "image_url": "https://m.media-amazon.com/images/I/8160QjpuoOL._AC_SL1500_.jpg",
+    "availability": "in_stock",
+    "sponsored": null,
+    "details": {
+      "brand": "LEGO",
+      "category_path": [
+        "Toys & Games",
+        "Building Toys",
+        "Building Sets"
+      ],
+      "description": "Designed with builders of all ages in mind, this collection of LEGO bricks in 35 different colors will encourage kids play with building toys, and inspire creative play. Windows, toy eyes, and lots and lots of toy wheels add to the fun and offer endless possibilities for creative construction sets, such as toy trains and tiger figurines. A great supplement set to any existing LEGO collection, this set comes in a convenient plastic toy storage box and includes ideas to get the building and role play started. Brand Story By LEGO",
+      "feature_bullets": [
+        "Fun and Engaging - Kids will spend hours engaging in pretend play with this medium-sized building kit. Create toy trains or tiger figurines with this classic collection of LEGO bricks in 35 different colors",
+        "Endless Builds - This creative toy for boys and girls includes windows, toy eyes, 18 tires and toy wheel rims that can be placed on a green baseplate for kids to role-play; plus the container can be used as toy storage",
+        "Imaginative Play - Kids can use their imagination, picking an assortment of bricks to bring to life any building toy they want with these colorful toys, fostering kids' playtime and building creativity throughout the process",
+        "Cross Compatible - Kids won't have to stop the role play with just the LEGO Creative Brick playset as these building toys are compatible with all LEGO construction sets.",
+        "Fun for Everyone - In this 484-piece kit, the green baseplate measures over 3 inches long and 6 inches wide; for boys and girls between the ages of 4 and 99 years old"
+      ],
+      "price_min": null,
+      "price_max": null,
+      "discount_label": "-39%",
+      "stock": null,
+      "sold_count": 50000,
+      "sold_count_basis": "monthly",
+      "identifiers": [
+        {
+          "type": "asin",
+          "value": "B00NHQFA1I"
+        },
+        {
+          "type": "parent_asin",
+          "value": "B0HSBS26CV"
+        },
+        {
+          "type": "mpn",
+          "value": "10696"
+        },
+        {
+          "type": "gtin",
+          "value": "673419233590"
+        }
+      ],
+      "specs_raw": [
+        {
+          "name": "Brand Name",
+          "value": "LEGO"
+        },
+        {
+          "name": "Sub Brand",
+          "value": "Brick Box"
+        },
+        {
+          "name": "Model Name",
+          "value": "LEGO® Medium Creative Brick Box 10696"
+        },
+        {
+          "name": "Model Number",
+          "value": "10696"
+        },
+        {
+          "name": "Age Range Description",
+          "value": "4-99"
+        },
+        {
+          "name": "Customer Package Type",
+          "value": "Standard Packaging"
+        },
+        {
+          "name": "Item Highlight",
+          "value": "Building Toys for Boys & Girls, Ages 4-99, Develops Fine Motor Skills, W/ Storage Bin, 484 Pieces, Gift for Birthdays"
+        },
+        {
+          "name": "Unit Count",
+          "value": "1 Count"
+        },
+        {
+          "name": "UPC",
+          "value": "673419233590"
+        },
+        {
+          "name": "Global Trade Identification Number",
+          "value": "00673419233590"
+        },
+        {
+          "name": "Target Audience",
+          "value": "unisex"
+        },
+        {
+          "name": "Number of Packs",
+          "value": "1"
+        },
+        {
+          "name": "Included Components",
+          "value": "LEGO Building Elements"
+        },
+        {
+          "name": "Item Type Name",
+          "value": "Building Kit"
+        },
+        {
+          "name": "Manufacturer",
+          "value": "LEGO"
+        },
+        {
+          "name": "Model Year",
+          "value": "2015"
+        },
+        {
+          "name": "Manufacturer Part Number",
+          "value": "10696"
+        },
+        {
+          "name": "Manufacturer Warranty Description",
+          "value": "No Warranty"
+        },
+        {
+          "name": "Best Sellers Rank",
+          "value": "#56 in Toys & Games ( See Top 100 in Toys & Games ) #5 in Toy Building Sets"
+        },
+        {
+          "name": "ASIN",
+          "value": "B00NHQFA1I"
+        },
+        {
+          "name": "Customer Reviews",
+          "value": "4.8 4.8 out of 5 stars (58,519) 4.8 out of 5 stars"
+        },
+        {
+          "name": "Manufacturer recommended age",
+          "value": "4 years and up"
+        },
+        {
+          "name": "Color",
+          "value": "Multicolor"
+        },
+        {
+          "name": "Theme",
+          "value": "Vehicle, Architecture, Animal, Floral"
+        },
+        {
+          "name": "Subject Character",
+          "value": "LEGO"
+        },
+        {
+          "name": "Number of Pieces",
+          "value": "484"
+        },
+        {
+          "name": "Item Dimensions",
+          "value": "14.55 x 7.05 x 7.09 inches"
+        },
+        {
+          "name": "Item Weight",
+          "value": "1 kg"
+        },
+        {
+          "name": "Size",
+          "value": "One Size"
+        },
+        {
+          "name": "Educational Objective",
+          "value": "Creative Thinking"
+        },
+        {
+          "name": "Additional Features",
+          "value": "Classic set of 484 pieces"
+        },
+        {
+          "name": "Toy Building Block Type",
+          "value": "Interlocking Toy Building Block"
+        },
+        {
+          "name": "Number of Batteries",
+          "value": "1 Product Specific batteries required."
+        },
+        {
+          "name": "Material Type",
+          "value": "Plastic"
+        }
+      ],
+      "images": [
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/8160QjpuoOL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71wseC2RPlL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81Jm8YR78rL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71-BRkGkjAL._AC_SL1000_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71Zd6yrCrgL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81hyLclJOZL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81cWfVcmwVL._AC_SL1500_.jpg"
+        }
+      ],
+      "image_count": 7,
+      "option_names": [
+        "Total product quantity"
+      ],
+      "variant_count": 2,
+      "variants": [
+        {
+          "available": true,
+          "discount_label": null,
+          "final_price": 21.42,
+          "id": "B00NHQFA1I",
+          "image_url": "https://m.media-amazon.com/images/I/8160QjpuoOL._AC_SL1500_.jpg",
+          "name": "1 Count",
+          "options": {
+            "Total product quantity": "1 Count"
+          },
+          "price_before_discount": 34.99,
+          "sku": null,
+          "stock": null
+        },
+        {
+          "available": null,
+          "discount_label": null,
+          "final_price": null,
+          "id": "B0G4SBD6BN",
+          "image_url": "https://m.media-amazon.com/images/I/8160QjpuoOL._AC_SL1500_.jpg",
+          "name": "484 Count",
+          "options": {
+            "Total product quantity": "484 Count"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        }
+      ],
+      "seller": {
+        "id": "ATVPDKIKX0DER",
+        "name": "Amazon.com",
+        "type": "official",
+        "url": "https://www.amazon.com"
+      },
+      "rating_scale": 5,
+      "warnings": [
+        "variant_prices_missing"
+      ],
+      "best_sellers_rank": [
+        {
+          "category": "Toys & Games",
+          "rank": 56
+        },
+        {
+          "category": "Toy Building Sets",
+          "rank": 5
+        }
+      ],
+      "condition": "new",
+      "dimensions": null,
+      "weight": "1 kg",
+      "model_number": "10696",
+      "manufacturer": "LEGO",
+      "date_first_available": null,
+      "ships_from": "Amazon.com",
+      "fulfilled_by_amazon": true,
+      "prime": null,
+      "amazons_choice": true,
+      "best_seller_badge": null,
+      "deal_badge": null,
+      "coupon": null,
+      "unit_price": null,
+      "subscribe_save_price": null,
+      "shipping_price": 0,
+      "delivery": [
+        {
+          "condition": "on orders shipped by Amazon over $35",
+          "date": "December 8 - 11",
+          "price": "FREE",
+          "text": "FREE delivery December 8 - 11 on orders shipped by Amazon over $35"
+        }
+      ],
+      "return_policy": "FREE refund/replacement until Jan 31, 2027",
+      "offers_count": 12,
+      "offers_min_price": 21.42,
+      "max_order_quantity": 3,
+      "brand_store_url": null,
+      "rating_distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 2,
+        "4": 9,
+        "5": 89
+      },
+      "review_summary": "Customers find this LEGO set to be a fantastic starter kit that serves as a decent foundation for a collection, with a great variety of pieces that keep kids busy for hours. Moreover, they appreciate its value for money and consider it a great gift for creative young people, with one customer noting it's suitable for any gender or age. Additionally, the set encourages creativity, allowing children to create many different things and explore endless possibilities.",
+      "product_overview": [],
+      "whats_in_the_box": [
+        "LEGO Building Elements"
+      ],
+      "important_information": [
+        {
+          "name": "Safety Information",
+          "value": "Toy contains small parts. Not for children under 3 years."
+        }
+      ],
+      "videos": [
+        {
+          "duration_seconds": 15,
+          "thumbnail": "https://m.media-amazon.com/images/I/612avmHH5PL.SX522_.jpg",
+          "title": "LEGO Classic Medium Creative Brick Box 10696",
+          "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/6b94f35a-f423-4b85-90c6-f65d9623ae9c/default.jobtemplate.hls.m3u8"
+        },
+        {
+          "duration_seconds": 30,
+          "thumbnail": "https://m.media-amazon.com/images/I/515Vnvqi2RL.SX522_.jpg",
+          "title": "LEGO Classic Medium Creative Brick Box 10696 Unboxing Video",
+          "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/487b0606-2986-484f-a4e5-b2ce70d562a4/default.jobtemplate.hls.m3u8"
+        },
+        {
+          "duration_seconds": 5,
+          "thumbnail": "https://m.media-amazon.com/images/I/51GLWBFfMpL.SX522_.jpg",
+          "title": "LEGO Medium Creative Brick Box 10696 360 Spin",
+          "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/54c2b7ae-92d4-4922-b3a5-fbdc945c611a/default.jobtemplate.hls.m3u8"
+        },
+        {
+          "duration_seconds": 22,
+          "thumbnail": "https://m.media-amazon.com/images/I/51H4dg-rLWL.SX522_.jpg",
+          "title": "LEGO Classic Medium Creative Brick Box 10696",
+          "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/415184b9-71ae-41e4-9484-e370696ebd7c/default.jobtemplate.hls.m3u8"
+        }
+      ],
+      "related_products": [
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/717nhAB1CDL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FB3K4KC8",
+          "sponsored": true,
+          "title": "1:8 RC Off-Road Truck Building Set for Adults and Teens Ages 8-14+ | 3224-piece bla...",
+          "url": "https://www.amazon.com/dp/B0FB3K4KC8"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/712iSu6Ch2L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0D9RVTZ7N",
+          "sponsored": true,
+          "title": "burgkidz Classic Building Compatible Toddlers: 150PCS Jumbo Blocks & Base | STEM educational toy for toddlers 3+ years. Clear storage box with baseplate lid. Compatible with major building systems",
+          "url": "https://www.amazon.com/dp/B0D9RVTZ7N"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71lSh3EWmmL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GCZX4RJC",
+          "sponsored": true,
+          "title": "1:8 RC Off-Road Truck Building Set for Adults and Boys Ages 12+ | 3224-piece black ...",
+          "url": "https://www.amazon.com/dp/B0GCZX4RJC"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/817E7pmHW4L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GKMG4MKV",
+          "sponsored": true,
+          "title": "Toddlers Car Building Blocks Set, 138 Pcs STEM Toy for Ages 3-5 | Build 16 cars wit...",
+          "url": "https://www.amazon.com/dp/B0GKMG4MKV"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81+EeFT3clL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B088GWVY2C",
+          "sponsored": true,
+          "title": "1500 Pieces Building Bricks for Kids, Classic Building Bulk Blocks | Classic Bricks...",
+          "url": "https://www.amazon.com/dp/B088GWVY2C"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71i7lulxZOL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0BY25Y66V",
+          "sponsored": true,
+          "title": "50 Pcs Jumbo Building Blocks for Toddlers (25 Square & 25 Rectangle Bricks) | Compa...",
+          "url": "https://www.amazon.com/dp/B0BY25Y66V"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81jCN0mnIuL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0F1Y3JTQK",
+          "sponsored": true,
+          "title": "UNCLE BRICK Dinosaur World Building Block Set,T.Rex Dinosaur Park Sets for Boys and Girls 8-12,T.rex and Volcano Scene Building Sets,Home or Office Décor Sets for Boys 8-14(559pcs",
+          "url": "https://www.amazon.com/dp/B0F1Y3JTQK"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/81s8jsgPb0L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0B849LZR9",
+          "sponsored": true,
+          "title": "LECPOP 5 in 1 Building Toys STEM Robotics Kit, 430 PCS Blocks RC Excavator | APP & Remote Control Educational Engineering Kits for Kids, Compatible with Lego Building Sets, Gifts for Boys Ages 6 7 8-13",
+          "url": "https://www.amazon.com/dp/B0B849LZR9"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71q4u8Y4PmL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B09LMBLYF1",
+          "sponsored": true,
+          "title": "Gokeey Chrismas Stocking Stuffers Gifts for Kids Teen Boys Girls Transformable Fidget Spinners Toys 4 Pcs for Kids and Adults Fidget Toys Stress Relief Sensory Toys for Boys and Girls Women Men",
+          "url": "https://www.amazon.com/dp/B09LMBLYF1"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/81uQfIl4DeL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0CG8QWXGR",
+          "sponsored": true,
+          "title": "HUIZDQ 1000 Pieces Building Blocks, Classic Stackable Base Plates | 3 6.3\" x 6.3\" Blue, Gray and Green Base Plates, Compatible with All Major Brands",
+          "url": "https://www.amazon.com/dp/B0CG8QWXGR"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/81Xogfpk59L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DGF6K2G1",
+          "sponsored": true,
+          "title": "TOBSABPX STEM Building Toys for Kids 6-14, 5in1 STEM Robot Building Kit for Kid, Remote & APP Controlled Tank Bulldozer Robot Building Blocks Set Birthday Xmas Gifts Ideas for Boys Girls (689PCS)",
+          "url": "https://www.amazon.com/dp/B0DGF6K2G1"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/818oXdgDzrL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FKT1B2ZM",
+          "sponsored": true,
+          "title": "15 Pieces Magnetic People Figures for Kids Ages 3 4 5 6 7+ Years | Magnet Play People Perfect for Magnetic Tiles Building Blocks STEM Learning Magnet Toys for Boys Girls (Styles May Vary)",
+          "url": "https://www.amazon.com/dp/B0FKT1B2ZM"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/817lTiQdhDL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DH87DJZW",
+          "sponsored": true,
+          "title": "Opmind 5-in-1 STEM RC Robot Building Kit - 443PCS, Gift for Boys Ages 8-13 | STEM Toys for Ages 8-13, Building Toys for Boys, APP Remote Control Robot, DIY Educational Engineering Robotics Kit for Kids",
+          "url": "https://www.amazon.com/dp/B0DH87DJZW"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/81pAPRJoSTL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0CZDQ7MCV",
+          "sponsored": true,
+          "title": "BEZGAR Monster Truck Toys, 1:20 Remote Control Car with Light & Music | Green Dinosaur Toys for Kids, RC Truck with 360° Spins and Drifting, Toy Car Gifts for Boys, Battery Life of 20 Minutes",
+          "url": "https://www.amazon.com/dp/B0CZDQ7MCV"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/11857ba2-f433-4774-9f6f-e40348812417.__CR127,0,2645,2900_PT0_SX166_V1___.jpg",
+          "product_id": "B0FMS8TRPD",
+          "sponsored": false,
+          "title": "New Releases",
+          "url": "https://www.amazon.com/dp/B0FMS8TRPD"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/b8d581af-de2c-41bd-9e39-190d25b98389.__CR127,0,2645,2900_PT0_SX166_V1___.jpg",
+          "product_id": "B0FMS97LGV",
+          "sponsored": false,
+          "title": "Best Sellers",
+          "url": "https://www.amazon.com/dp/B0FMS97LGV"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/ef2bc19e-7e90-46a8-9173-2413675fd8a5.__CR127,0,2645,2900_PT0_SX166_V1___.jpg",
+          "product_id": "B0FMS6DY4Q",
+          "sponsored": false,
+          "title": "Shop By Age",
+          "url": "https://www.amazon.com/dp/B0FMS6DY4Q"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/078c0758-0491-4bb7-b2f4-463f6a60e4bd.__CR127,0,2645,2900_PT0_SX166_V1___.jpg",
+          "product_id": "B0FMS7Y4NN",
+          "sponsored": false,
+          "title": "Shop by Theme",
+          "url": "https://www.amazon.com/dp/B0FMS7Y4NN"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/9703c46d-f2c1-462f-8a56-ab140b19e758.__CR127,0,2645,2900_PT0_SX166_V1___.jpg",
+          "product_id": "B0FMS9FNVR",
+          "sponsored": false,
+          "title": "Shop By Interest",
+          "url": "https://www.amazon.com/dp/B0FMS9FNVR"
+        },
+        {
+          "group": "Related products with free delivery on eligible orders",
+          "image_url": "https://m.media-amazon.com/images/I/71LxYIiQZcL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DS8N6XQQ",
+          "sponsored": true,
+          "title": "1:8 Off-Road Truck Building Set for Adults and Teens Ages 8-14+ | 3224-piece black ...",
+          "url": "https://www.amazon.com/dp/B0DS8N6XQQ"
+        },
+        {
+          "group": "Related products with free delivery on eligible orders",
+          "image_url": "https://m.media-amazon.com/images/I/71Mcof+9AmL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0H9RC824C",
+          "sponsored": true,
+          "title": "1:8 RC Off-Road Truck Building Set for Adults and Boys Ages 12+ | 3224-piece black ...",
+          "url": "https://www.amazon.com/dp/B0H9RC824C"
+        },
+        {
+          "group": "Related products with free delivery on eligible orders",
+          "image_url": "https://m.media-amazon.com/images/I/81rnaE-JXBL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B08HM4ZVQS",
+          "sponsored": true,
+          "title": "Robot Building Kit for Kids Ages 8-14, Remote Control STEM Coding Toy | 635 Pieces,...",
+          "url": "https://www.amazon.com/dp/B08HM4ZVQS"
+        },
+        {
+          "group": "Related products with free delivery on eligible orders",
+          "image_url": "https://m.media-amazon.com/images/I/71ZyYKH-22L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B08JTHBW8S",
+          "sponsored": true,
+          "title": "Building Bricks Set,Classic Colors Building Blocks Toys,Compatible with All Major B...",
+          "url": "https://www.amazon.com/dp/B08JTHBW8S"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JOgZUb3U4BY5EkR6ToANsloAAAGiNoO5pgEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICCYcfCl&w=0&bi=imv1c_ek8OQ_FxOKkLvVfsHfhw27iN4mlkCQcQr9B4ZZLO7hRUQYVhwrK72Hql4To_X6svG1Kgx-FbQzvCVK_bOh7cZgpAVgCOtWiVddtN_mZuF5nFO_msGnPbGjuidG7rOSGpSY19PB7yQQIUG7LZW1ILbL-OxErxAwB-DK-TXKA9rxOBxvC6JPhj3tQmhqC24cztkW-EBEeeVtIZw9cAFfQ8ULYXv5ODpvJC1qXddHuMAPWjfFHE6fku6ubKDf9yHuQOsOk5IUlCAO0avwev1Q7jE6EOdMwOP4e2Dcr6yppArYHxdVXzZTuMbK6bxaRLYh9rewm0WBX4hamXAnMTmoX5n2nbt1S6-kWHWzqF0GHTmr9YTKzIfiG00TbpZ6CZjKQxtFGk93sG5LGlaQ",
+          "product_id": "B079MDLGT8",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B079MDLGT8"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JE2BWjOlZwTt7pgRRoPe77YAAAGiNoO5pwEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICAHJ1WE&w=0&bi=imv1c_ek8OQ_FxOKkLvVfsHfhw27iN4mlkCQcQr9B4ZZLO7hRUQYVhwrK72Hql4To_X6svG1Kgx-FbQzvCVKjbAuRiJNQ-VIKKjJW1tlwXfWauFxziPfmsGnPbGjuidG7rOSGpsYWMwB3wtA4UF04pUVL7bUOONEvyDQZ-8VluqlDBWe2CMgi2xPOjWfpCvkj34cwd8eye5wtLHwfITUfHHnIakMzEichgkNXnABcRPK7hK_0benqZokqRurXYzI9MNGh98U_Ry84CT-6RE7_uzT98Z9iHRoVFWT7-_BJJx4ElTsnkvcDUs8e6NZEcCn4Fb_gnNcMsNpaUfysoZuCucnN4fv2LIivaqckCZl3lKx6a621qLFxK2qhB_3nDlvvB5XcMwcq3qhM3BhjBVJw6Uat4bg",
+          "product_id": "B0DP4JGPS7",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0DP4JGPS7"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JN8eebs85qK2_ad6d_UEc28AAAGiNoO5pwEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICBTvPOM&w=0&bi=imv1c_ek8OQ_FxOKkLvVfsHfhw27iN4mlkCQcQr9B4ZZLO7hRUQYVhwrK72Hql4To_X6svG1Kgx-FbQzvCVK_bOsMmWg2m9YM0UegpVxlLPp8VL5mDXvmsGnPbGjuidG7rOSGpunuMPhv4tAbkH7QtW1L7YEWMxLoB_wh-Ca1pWKrNpx9wMAawJPiDxMkOvxRyBcCXlnAM2Qo-TXJ8EKhCn2d_2l04NWyQLGELRERgH-lzE0PC9sIxspDyH5Pi1554gIVkWiqqAqOf4VbBfGzF94QgQstoTibvSt3gh9mZSgy2B_ntH_cDk_e0rkojJ9ERNN3jGr9Bp64-DX35wFOZWdRVXpyu_743BRRt4PnM6gu1AOEvcy0mYCFG8TbuOguzKeAFnjgBTgqGsFatzw",
+          "product_id": "B0B18HHJD5",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0B18HHJD5"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JPwPtctDFylzX8DeeX2YyjwAAAGiNoO5pwEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICBMFEMf&w=0&bi=imv1c_ek8OQ_FxOKkLvVfsHfhw27iN4mlkCQcQr9B4ZZLO7hRUQYVhwrK72Hql4To_X6svG1Kgx-FbQzvCVKjb2h7CWow_r8QJ8FLQUN5WO2SS6cHHBPqsGnPbGjuidG7rOSGpRIuNPhYGuwgUE04hUlILkEeGNEMC-QZ-DVljUKE3oRN5wPC2xPPj2eZFLAC24sw9BmMN_Iu80FZVgfmQhpvvOKG015IXzoKdXsVpHIt2bqy79aQtP5MHP3AOo4f44h0GJjhXkFttAzxIce1DZ34yL7aTxzz3LSjpfKcCqknVUJXNXy7ncDyfnXEtHW3fPc7lfpQ6ucDM6TC_9YJjabkWLvz98sWy5hyQixe8e_Murt8ZXsPW2qtBh2yyhaeZ62izTgZfLKiQeaMbqg5ahQ",
+          "product_id": "B0BGPTJ3YR",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0BGPTJ3YR"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JB0bQ5Mz-K6oP662n1lwHmEAAAGiNoO5qAEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICB7kAum&w=0&bi=imv1c_ek8OQ_FxOKkLvVfsHfhw27iN4mlkCQcQr9B4ZZLO7hRUQYVhwrK72Hql4To_X6svG1Kgx-FbQzvCVKjb-mU8HumlVXnQVO5MUAMvQiKWU39EePqsGnPbGjuidG7rOSFZRIuCPu_ySwgUG0YvXVL7mEOCNEv68QyOCVFloKrFWxd6NP64xPPj2vAQoDDn4szdMuiS6wtLHwfITUfHHnIakMzEichgkNXnABcRPK7hK_0benqZokqRurXYzI9MNGh98U_Ry84CT-6RE7_uzT98Z9iHRoVFWT7-_BJJx4ElTsnkvcDUs8e6NZEcCn4Fb_gnNcMsNpaUfysoZuCucnN4fv2LIivaqckCZl3lKx6a621qLFxK2qhB_3nDlvt0t3bkphNcxx34h0QlEm5WpE5-rw",
+          "product_id": "B0B5CW9GV4",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0B5CW9GV4"
+        }
+      ],
+      "part_number": "10696",
+      "ingredients": null,
+      "from_the_manufacturer": {
+        "images": [
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/d038bd94-c39b-4908-ac65-fb71ff2849d7._SR970,300_.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/752ba8fc-68b0-4a94-896b-b20c70f29d2f._SR285,285_.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/41d23661-138a-40c0-98fc-4bf229f3e102._SR230,100_.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/d8957c8f-0900-4fbd-b355-c35c3e4cf78d._SL300__.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/b309fe81-eb3d-49b9-bb2d-ad148c56ef96._SL300__.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/e7fcb2db-2fe6-468b-8975-9245de07d595._SL300__.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/bc8fa55c-ff83-48ea-8ab1-0286fb2d93fc._SL300__.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/6b4fe072-bbef-4786-8944-a2db6b1a6791._SL300__.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/0bbefbbe-c46c-4202-821f-3ebc6932a1bd._SL300__.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/3d6a13d6-154d-410c-82af-2a6900e3423f._SR970,300_.jpg"
+        ],
+        "text": "10696 - Medium Creative Brick Box - 484 pcs. Makes a great gift idea because LEGO fans can always use more bricks Great introduction or addition to any LEGO collection Inspires and encourages free building and imagination Each Brick will take your Builder on a New Adventure! Young builders can start exploring their creativity with the LEGO Classic Medium Creative Brick Box! Designed with builders of all ages in mind, this collection ha 35 different colors will encourage open-ended building play, and inspire any imagination. Windows, eyes, and lots of wheels add to possibilities for creative construction and vehicle play. Suggest a story-starter to get their creativity going; undersea adventure or a day at the zoo and watch how the creations they come up with. Lego Classic Medium Creative Brick Box Features & Functions Train Models pictured can be built from this set simultaneously, including this blue train. Creativity Includes eighteen tires, wheel rims, and three sets of eyes. Windmill Special pieces include a green baseplate and window with frame. Tiger Story-starters and building ideas, like this cool tiger, are included in the set. Storage Box Comes in a useful plastic storage box. Flowers The possibilities are endless with a wide-range of LEGO bricks in 35 different colors."
+      },
+      "from_the_brand": {
+        "images": [
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/3d91bd35-c633-44e7-93e1-480a4c1acb6c.__CR0,0,1464,625_PT0_SX1464_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/11857ba2-f433-4774-9f6f-e40348812417.__CR127,0,2645,2900_PT0_SX166_V1___.jpg",
+          "https://m.media-amazon.com/images/I/51vkJJrBU4L.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/I/41vRtxYPAML.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/I/416qjwXJjzL.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/b8d581af-de2c-41bd-9e39-190d25b98389.__CR127,0,2645,2900_PT0_SX166_V1___.jpg",
+          "https://m.media-amazon.com/images/I/51MraqlJFBL.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/I/51lPUY4LPhL.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/I/41GweGkM6iL.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/ef2bc19e-7e90-46a8-9173-2413675fd8a5.__CR127,0,2645,2900_PT0_SX166_V1___.jpg",
+          "https://m.media-amazon.com/images/I/515-6KBB3sL.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/I/51%2BIAJvHJiL.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/I/51yIajvwv-L.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/078c0758-0491-4bb7-b2f4-463f6a60e4bd.__CR127,0,2645,2900_PT0_SX166_V1___.jpg",
+          "https://m.media-amazon.com/images/I/51qDkR2f8ML.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/I/51cVDSFC9fL.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/I/51bFXo2GevL.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/9703c46d-f2c1-462f-8a56-ab140b19e758.__CR127,0,2645,2900_PT0_SX166_V1___.jpg",
+          "https://m.media-amazon.com/images/I/51sqOVIMFHL.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/I/41DWG-wKsSL.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/I/51iRz7loV-L.__AC_SR166,182___.jpg"
+        ],
+        "text": "Let your imagination soar! LEGO sets are one of the first toys a child plays with when growing up and this love of building spans the test of time and age. LEGO New Releases Visit the Store LEGO Best Sellers Visit the Store Shop by Age Visit the Store Shop by Theme Visit the Store Shop by Interest Visit the Store"
+      },
+      "documents": [
+        {
+          "name": "User Manual (PDF)",
+          "url": "https://m.media-amazon.com/images/I/C18hrAZcGbS.pdf"
+        },
+        {
+          "name": "Instructions for Use (IFU) (PDF)",
+          "url": "https://m.media-amazon.com/images/I/C1VrsF3RGFL.pdf"
+        }
+      ],
+      "warranty_and_support": [
+        {
+          "name": "Warranty & Support",
+          "value": "Amazon.com Return Policy : Amazon.com Voluntary 30-Day Return Guarantee: You can return many items you have purchased within 30 days following delivery of the item to you. Our Voluntary 30-Day Return Guarantee does not affect your legal right of withdrawal in any way. You can find out more about the exceptions and conditions here ."
+        },
+        {
+          "name": "Manufacturer Warranty Description",
+          "value": "No Warranty"
+        }
+      ],
+      "sustainability_features": [],
+      "protection_plans": [],
+      "other_sellers": [],
+      "newer_model": null,
+      "sponsored_products": [
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/717nhAB1CDL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FB3K4KC8",
+          "sponsored": true,
+          "title": "1:8 RC Off-Road Truck Building Set for Adults and Teens Ages 8-14+ | 3224-piece bla...",
+          "url": "https://www.amazon.com/dp/B0FB3K4KC8"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/712iSu6Ch2L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0D9RVTZ7N",
+          "sponsored": true,
+          "title": "burgkidz Classic Building Compatible Toddlers: 150PCS Jumbo Blocks & Base | STEM educational toy for toddlers 3+ years. Clear storage box with baseplate lid. Compatible with major building systems",
+          "url": "https://www.amazon.com/dp/B0D9RVTZ7N"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71lSh3EWmmL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GCZX4RJC",
+          "sponsored": true,
+          "title": "1:8 RC Off-Road Truck Building Set for Adults and Boys Ages 12+ | 3224-piece black ...",
+          "url": "https://www.amazon.com/dp/B0GCZX4RJC"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/817E7pmHW4L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GKMG4MKV",
+          "sponsored": true,
+          "title": "Toddlers Car Building Blocks Set, 138 Pcs STEM Toy for Ages 3-5 | Build 16 cars wit...",
+          "url": "https://www.amazon.com/dp/B0GKMG4MKV"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81+EeFT3clL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B088GWVY2C",
+          "sponsored": true,
+          "title": "1500 Pieces Building Bricks for Kids, Classic Building Bulk Blocks | Classic Bricks...",
+          "url": "https://www.amazon.com/dp/B088GWVY2C"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71i7lulxZOL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0BY25Y66V",
+          "sponsored": true,
+          "title": "50 Pcs Jumbo Building Blocks for Toddlers (25 Square & 25 Rectangle Bricks) | Compa...",
+          "url": "https://www.amazon.com/dp/B0BY25Y66V"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81jCN0mnIuL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0F1Y3JTQK",
+          "sponsored": true,
+          "title": "UNCLE BRICK Dinosaur World Building Block Set,T.Rex Dinosaur Park Sets for Boys and Girls 8-12,T.rex and Volcano Scene Building Sets,Home or Office Décor Sets for Boys 8-14(559pcs",
+          "url": "https://www.amazon.com/dp/B0F1Y3JTQK"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/81s8jsgPb0L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0B849LZR9",
+          "sponsored": true,
+          "title": "LECPOP 5 in 1 Building Toys STEM Robotics Kit, 430 PCS Blocks RC Excavator | APP & Remote Control Educational Engineering Kits for Kids, Compatible with Lego Building Sets, Gifts for Boys Ages 6 7 8-13",
+          "url": "https://www.amazon.com/dp/B0B849LZR9"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71q4u8Y4PmL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B09LMBLYF1",
+          "sponsored": true,
+          "title": "Gokeey Chrismas Stocking Stuffers Gifts for Kids Teen Boys Girls Transformable Fidget Spinners Toys 4 Pcs for Kids and Adults Fidget Toys Stress Relief Sensory Toys for Boys and Girls Women Men",
+          "url": "https://www.amazon.com/dp/B09LMBLYF1"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/81uQfIl4DeL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0CG8QWXGR",
+          "sponsored": true,
+          "title": "HUIZDQ 1000 Pieces Building Blocks, Classic Stackable Base Plates | 3 6.3\" x 6.3\" Blue, Gray and Green Base Plates, Compatible with All Major Brands",
+          "url": "https://www.amazon.com/dp/B0CG8QWXGR"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/81Xogfpk59L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DGF6K2G1",
+          "sponsored": true,
+          "title": "TOBSABPX STEM Building Toys for Kids 6-14, 5in1 STEM Robot Building Kit for Kid, Remote & APP Controlled Tank Bulldozer Robot Building Blocks Set Birthday Xmas Gifts Ideas for Boys Girls (689PCS)",
+          "url": "https://www.amazon.com/dp/B0DGF6K2G1"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/818oXdgDzrL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FKT1B2ZM",
+          "sponsored": true,
+          "title": "15 Pieces Magnetic People Figures for Kids Ages 3 4 5 6 7+ Years | Magnet Play People Perfect for Magnetic Tiles Building Blocks STEM Learning Magnet Toys for Boys Girls (Styles May Vary)",
+          "url": "https://www.amazon.com/dp/B0FKT1B2ZM"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/817lTiQdhDL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DH87DJZW",
+          "sponsored": true,
+          "title": "Opmind 5-in-1 STEM RC Robot Building Kit - 443PCS, Gift for Boys Ages 8-13 | STEM Toys for Ages 8-13, Building Toys for Boys, APP Remote Control Robot, DIY Educational Engineering Robotics Kit for Kids",
+          "url": "https://www.amazon.com/dp/B0DH87DJZW"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/81pAPRJoSTL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0CZDQ7MCV",
+          "sponsored": true,
+          "title": "BEZGAR Monster Truck Toys, 1:20 Remote Control Car with Light & Music | Green Dinosaur Toys for Kids, RC Truck with 360° Spins and Drifting, Toy Car Gifts for Boys, Battery Life of 20 Minutes",
+          "url": "https://www.amazon.com/dp/B0CZDQ7MCV"
+        },
+        {
+          "group": "Related products with free delivery on eligible orders",
+          "image_url": "https://m.media-amazon.com/images/I/71LxYIiQZcL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DS8N6XQQ",
+          "sponsored": true,
+          "title": "1:8 Off-Road Truck Building Set for Adults and Teens Ages 8-14+ | 3224-piece black ...",
+          "url": "https://www.amazon.com/dp/B0DS8N6XQQ"
+        },
+        {
+          "group": "Related products with free delivery on eligible orders",
+          "image_url": "https://m.media-amazon.com/images/I/71Mcof+9AmL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0H9RC824C",
+          "sponsored": true,
+          "title": "1:8 RC Off-Road Truck Building Set for Adults and Boys Ages 12+ | 3224-piece black ...",
+          "url": "https://www.amazon.com/dp/B0H9RC824C"
+        },
+        {
+          "group": "Related products with free delivery on eligible orders",
+          "image_url": "https://m.media-amazon.com/images/I/81rnaE-JXBL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B08HM4ZVQS",
+          "sponsored": true,
+          "title": "Robot Building Kit for Kids Ages 8-14, Remote Control STEM Coding Toy | 635 Pieces,...",
+          "url": "https://www.amazon.com/dp/B08HM4ZVQS"
+        },
+        {
+          "group": "Related products with free delivery on eligible orders",
+          "image_url": "https://m.media-amazon.com/images/I/71ZyYKH-22L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B08JTHBW8S",
+          "sponsored": true,
+          "title": "Building Bricks Set,Classic Colors Building Blocks Toys,Compatible with All Major B...",
+          "url": "https://www.amazon.com/dp/B08JTHBW8S"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JOgZUb3U4BY5EkR6ToANsloAAAGiNoO5pgEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICCYcfCl&w=0&bi=imv1c_ek8OQ_FxOKkLvVfsHfhw27iN4mlkCQcQr9B4ZZLO7hRUQYVhwrK72Hql4To_X6svG1Kgx-FbQzvCVK_bOh7cZgpAVgCOtWiVddtN_mZuF5nFO_msGnPbGjuidG7rOSGpSY19PB7yQQIUG7LZW1ILbL-OxErxAwB-DK-TXKA9rxOBxvC6JPhj3tQmhqC24cztkW-EBEeeVtIZw9cAFfQ8ULYXv5ODpvJC1qXddHuMAPWjfFHE6fku6ubKDf9yHuQOsOk5IUlCAO0avwev1Q7jE6EOdMwOP4e2Dcr6yppArYHxdVXzZTuMbK6bxaRLYh9rewm0WBX4hamXAnMTmoX5n2nbt1S6-kWHWzqF0GHTmr9YTKzIfiG00TbpZ6CZjKQxtFGk93sG5LGlaQ",
+          "product_id": "B079MDLGT8",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B079MDLGT8"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JE2BWjOlZwTt7pgRRoPe77YAAAGiNoO5pwEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICAHJ1WE&w=0&bi=imv1c_ek8OQ_FxOKkLvVfsHfhw27iN4mlkCQcQr9B4ZZLO7hRUQYVhwrK72Hql4To_X6svG1Kgx-FbQzvCVKjbAuRiJNQ-VIKKjJW1tlwXfWauFxziPfmsGnPbGjuidG7rOSGpsYWMwB3wtA4UF04pUVL7bUOONEvyDQZ-8VluqlDBWe2CMgi2xPOjWfpCvkj34cwd8eye5wtLHwfITUfHHnIakMzEichgkNXnABcRPK7hK_0benqZokqRurXYzI9MNGh98U_Ry84CT-6RE7_uzT98Z9iHRoVFWT7-_BJJx4ElTsnkvcDUs8e6NZEcCn4Fb_gnNcMsNpaUfysoZuCucnN4fv2LIivaqckCZl3lKx6a621qLFxK2qhB_3nDlvvB5XcMwcq3qhM3BhjBVJw6Uat4bg",
+          "product_id": "B0DP4JGPS7",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0DP4JGPS7"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JN8eebs85qK2_ad6d_UEc28AAAGiNoO5pwEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICBTvPOM&w=0&bi=imv1c_ek8OQ_FxOKkLvVfsHfhw27iN4mlkCQcQr9B4ZZLO7hRUQYVhwrK72Hql4To_X6svG1Kgx-FbQzvCVK_bOsMmWg2m9YM0UegpVxlLPp8VL5mDXvmsGnPbGjuidG7rOSGpunuMPhv4tAbkH7QtW1L7YEWMxLoB_wh-Ca1pWKrNpx9wMAawJPiDxMkOvxRyBcCXlnAM2Qo-TXJ8EKhCn2d_2l04NWyQLGELRERgH-lzE0PC9sIxspDyH5Pi1554gIVkWiqqAqOf4VbBfGzF94QgQstoTibvSt3gh9mZSgy2B_ntH_cDk_e0rkojJ9ERNN3jGr9Bp64-DX35wFOZWdRVXpyu_743BRRt4PnM6gu1AOEvcy0mYCFG8TbuOguzKeAFnjgBTgqGsFatzw",
+          "product_id": "B0B18HHJD5",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0B18HHJD5"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JPwPtctDFylzX8DeeX2YyjwAAAGiNoO5pwEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICBMFEMf&w=0&bi=imv1c_ek8OQ_FxOKkLvVfsHfhw27iN4mlkCQcQr9B4ZZLO7hRUQYVhwrK72Hql4To_X6svG1Kgx-FbQzvCVKjb2h7CWow_r8QJ8FLQUN5WO2SS6cHHBPqsGnPbGjuidG7rOSGpRIuNPhYGuwgUE04hUlILkEeGNEMC-QZ-DVljUKE3oRN5wPC2xPPj2eZFLAC24sw9BmMN_Iu80FZVgfmQhpvvOKG015IXzoKdXsVpHIt2bqy79aQtP5MHP3AOo4f44h0GJjhXkFttAzxIce1DZ34yL7aTxzz3LSjpfKcCqknVUJXNXy7ncDyfnXEtHW3fPc7lfpQ6ucDM6TC_9YJjabkWLvz98sWy5hyQixe8e_Murt8ZXsPW2qtBh2yyhaeZ62izTgZfLKiQeaMbqg5ahQ",
+          "product_id": "B0BGPTJ3YR",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0BGPTJ3YR"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JB0bQ5Mz-K6oP662n1lwHmEAAAGiNoO5qAEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICB7kAum&w=0&bi=imv1c_ek8OQ_FxOKkLvVfsHfhw27iN4mlkCQcQr9B4ZZLO7hRUQYVhwrK72Hql4To_X6svG1Kgx-FbQzvCVKjb-mU8HumlVXnQVO5MUAMvQiKWU39EePqsGnPbGjuidG7rOSFZRIuCPu_ySwgUG0YvXVL7mEOCNEv68QyOCVFloKrFWxd6NP64xPPj2vAQoDDn4szdMuiS6wtLHwfITUfHHnIakMzEichgkNXnABcRPK7hK_0benqZokqRurXYzI9MNGh98U_Ry84CT-6RE7_uzT98Z9iHRoVFWT7-_BJJx4ElTsnkvcDUs8e6NZEcCn4Fb_gnNcMsNpaUfysoZuCucnN4fv2LIivaqckCZl3lKx6a621qLFxK2qhB_3nDlvt0t3bkphNcxx34h0QlEm5WpE5-rw",
+          "product_id": "B0B5CW9GV4",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0B5CW9GV4"
+        }
+      ],
+      "delivery_location": {
+        "city": "La Quinta",
+        "postal_code": "92253",
+        "text": "La Quinta 92253"
+      },
+      "top_reviews": []
+    }
+  },
+  "meta": {
+    "as_of": "2026-12-02T11:29:07.830Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 189
+  }
+}

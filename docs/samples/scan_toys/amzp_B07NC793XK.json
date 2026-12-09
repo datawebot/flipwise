@@ -1,0 +1,27 @@
+{
+  "request_id": "6f38ec24-2388-4ad5-b635-4d271fd7b1ac",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDdOQzc5M1hL",
+    "title": "Barbie Skipper Babysitters Inc Dolls & Playset, Nap 'n Nurture Nursery, Skipper Doll, Baby Doll, Crib & 10+ Accessories, Working Toy Bouncer",
+    "url": "https://www.amazon.com/dp/B07NC793XK",
+    "shop": "amazon.com",
+    "price": {
+      "amount": 107.17,
+      "currency": null,
+      "text": "$107.17"
+    },
+    "original_price": null,
+    "rating": 4.8,
+    "review_count": 17186,
+    "image_url": "https://m.media-amazon.com/images/I/71pwCua4SML._AC_SX300_SY300_QL70_ML2_.jpg",
+    "availability": "Only 4 left in stock - order soon.",
+    "sponsored": null
+  },
+  "meta": {
+    "as_of": "2026-12-02T13:37:43.250Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 10054
+  }
+}

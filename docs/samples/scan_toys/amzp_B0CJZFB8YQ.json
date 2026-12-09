@@ -1,0 +1,709 @@
+{
+  "request_id": "1dc90566-c884-4e98-9a56-3dabbc38b9ad",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENKWkZCOFlR",
+    "title": "Nerf Minecraft Firebrand Dart-Blasting Axe, 6 Elite Foam Darts, Pull Down Priming, Minecraft Toys, Ages 8+",
+    "url": "https://www.amazon.com/dp/B0CJZFB8YQ",
+    "shop": "amazon.com",
+    "price": {
+      "amount": 18.99,
+      "currency": "USD",
+      "text": "$18.99"
+    },
+    "original_price": {
+      "amount": 22.99,
+      "currency": "USD",
+      "text": "$22.99"
+    },
+    "rating": 4.8,
+    "review_count": 2221,
+    "image_url": "https://m.media-amazon.com/images/I/712MFEdXReL._AC_SL1500_.jpg",
+    "availability": "in_stock",
+    "sponsored": null,
+    "details": {
+      "brand": "Nerf",
+      "category_path": [
+        "Toys & Games",
+        "Sports & Outdoor Play",
+        "Blasters & Foam Play",
+        "Foam Blasters"
+      ],
+      "description": "The Nerf Minecraft Firebrand dart-blasting axe takes its inspiration from Minecraft, capturing the look of the axe in the Minecraft: Dungeons game. In the game, Firebrand is a special axe crafted in the Fiery Forge, often found in the hands of red piglins and zombified piglins. Fire up your imagination as you play with it as an axe, and surprise everyone when you blast darts from it, revealing that it's also a Nerf dart blaster! The Firebrand axe has 3-dart capacity, unleashes 1 dart at a time, and includes 6 Nerf Elite darts. It's easy to use and takes only a few simple steps to start blasting darts. The axe head is edged with foam. Nerf Minecraft toys are perfect gifts for Minecraft players and great toys for boys and girls to enjoy fun, active indoor and outdoor games. Each sold separately, subject to availability. No batteries required. Eyewear recommended (not included). Copyright 2024 Mojang AB. TM Microsoft Corporation. Hasbro and all related terms are trademarks of Hasbro.",
+      "feature_bullets": [
+        "NERF MINECRAFT FIREBRAND DART-BLASTING AXE: The Nerf Minecraft Firebrand axe takes its inspiration from Minecraft: Dungeons game",
+        "FIRES DARTS: Surprise everyone with this axe that's also a dart blaster! Fun to take along on all your Minecraft adventures",
+        "3 DART CAPACITY: The front of the axe has slots for 3 darts, so players can unleash 3 darts in a row before it's time to reload",
+        "DART STORAGE: There's an storage area on the axe where you can keep 2 darts within reach. After blasting all 3 darts, you can reload and blast some more",
+        "MINECRAFT GIFTS FOR BOYS AND GIRLS: Nerf Minecraft blasters are great backyard toys for boys and girls, and perfect for Minecraft players. Each sold separately, subject to availability"
+      ],
+      "price_min": null,
+      "price_max": null,
+      "discount_label": "-17%",
+      "stock": null,
+      "sold_count": 3000,
+      "sold_count_basis": "monthly",
+      "identifiers": [
+        {
+          "type": "asin",
+          "value": "B0CJZFB8YQ"
+        },
+        {
+          "type": "mpn",
+          "value": "F8953"
+        },
+        {
+          "type": "gtin",
+          "value": "195166247991"
+        }
+      ],
+      "specs_raw": [
+        {
+          "name": "Brand Name",
+          "value": "Nerf"
+        },
+        {
+          "name": "Age Range Description",
+          "value": "8+ Years"
+        },
+        {
+          "name": "Sub Brand",
+          "value": "Minecraft"
+        },
+        {
+          "name": "Number of Packs",
+          "value": "1"
+        },
+        {
+          "name": "Global Trade Identification Number",
+          "value": "00195166248004"
+        },
+        {
+          "name": "Set Name",
+          "value": "Minecraft - Firebrand"
+        },
+        {
+          "name": "Manufacturer",
+          "value": "Hasbro"
+        },
+        {
+          "name": "UPC",
+          "value": "195166247991"
+        },
+        {
+          "name": "Unit Count",
+          "value": "1 Count"
+        },
+        {
+          "name": "Included Components",
+          "value": "Blaster, 6 darts, and instructions."
+        },
+        {
+          "name": "Item Type Name",
+          "value": "Toy Blaster"
+        },
+        {
+          "name": "Model Number",
+          "value": "F8953"
+        },
+        {
+          "name": "Manufacturer Part Number",
+          "value": "F8953"
+        },
+        {
+          "name": "Best Sellers Rank",
+          "value": "#3,346 in Toys & Games ( See Top 100 in Toys & Games ) #18 in Toy Foam Blasters"
+        },
+        {
+          "name": "ASIN",
+          "value": "B0CJZFB8YQ"
+        },
+        {
+          "name": "Customer Reviews",
+          "value": "4.8 4.8 out of 5 stars (2,221) 4.8 out of 5 stars"
+        },
+        {
+          "name": "Manufacturer recommended age",
+          "value": "8 years and up"
+        },
+        {
+          "name": "Number of Players",
+          "value": "1"
+        },
+        {
+          "name": "Educational Objective",
+          "value": "Dexterity"
+        },
+        {
+          "name": "Power Source",
+          "value": "manual winding"
+        },
+        {
+          "name": "Operation Mode",
+          "value": "Manual"
+        },
+        {
+          "name": "Indoor Outdoor Usage",
+          "value": "Indoor, Outdoor"
+        },
+        {
+          "name": "Theme",
+          "value": "Video Games"
+        },
+        {
+          "name": "Color",
+          "value": "Yellow"
+        },
+        {
+          "name": "Subject Character",
+          "value": "Firebrand"
+        },
+        {
+          "name": "Size",
+          "value": "Medium"
+        },
+        {
+          "name": "Item Weight",
+          "value": "0.23 kg"
+        },
+        {
+          "name": "Item Dimensions",
+          "value": "1.75 x 16 x 9 inches"
+        },
+        {
+          "name": "Material Type",
+          "value": "Plastic"
+        }
+      ],
+      "images": [
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/712MFEdXReL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81S8I8rj6BL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81MPZ6rA+GL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81pA5IPXAhL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71+Rqew6jVL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81G3BzMMyOL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/91GyEUI6ToL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/91ZaygKS4BL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71XFxb5seEL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/718ubXr-UbL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81ScS-Ba2ML._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71qN0uRzlZL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71eEBM1kx2L._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81KStIDjibL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81D2Yu4C+JL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81lK+nNhCxL._AC_SL1500_.jpg"
+        }
+      ],
+      "image_count": 16,
+      "option_names": [],
+      "variant_count": 0,
+      "variants": [],
+      "seller": {
+        "id": "ATVPDKIKX0DER",
+        "name": "Amazon.com",
+        "type": "official",
+        "url": "https://www.amazon.com"
+      },
+      "rating_scale": 5,
+      "warnings": [],
+      "best_sellers_rank": [
+        {
+          "category": "Toys & Games",
+          "rank": 3346
+        },
+        {
+          "category": "Toy Foam Blasters",
+          "rank": 18
+        }
+      ],
+      "condition": "new",
+      "dimensions": null,
+      "weight": "0.23 kg",
+      "model_number": "F8953",
+      "manufacturer": "Hasbro",
+      "date_first_available": null,
+      "ships_from": "Amazon.com",
+      "fulfilled_by_amazon": true,
+      "prime": true,
+      "amazons_choice": true,
+      "best_seller_badge": null,
+      "deal_badge": null,
+      "coupon": "Coupon: Apply $3.86 coupon",
+      "unit_price": null,
+      "subscribe_save_price": null,
+      "shipping_price": 0,
+      "delivery": [
+        {
+          "condition": "on orders shipped by Amazon over $35",
+          "date": "Monday, December 7",
+          "price": "FREE",
+          "text": "FREE delivery Monday, December 7 on orders shipped by Amazon over $35"
+        },
+        {
+          "condition": null,
+          "date": "Friday, December 4",
+          "price": "FREE",
+          "text": "Or Prime members get FREE delivery Friday, December 4 . Join Prime"
+        }
+      ],
+      "return_policy": "FREE refund/replacement until Jan 31, 2027",
+      "offers_count": 22,
+      "offers_min_price": 18.99,
+      "max_order_quantity": 27,
+      "brand_store_url": "https://www.amazon.com/stores/NERF/page/25BD06DA-67EB-46E3-B5DE-82B3CB88F7A3",
+      "rating_distribution": {
+        "1": 1,
+        "2": 0,
+        "3": 3,
+        "4": 9,
+        "5": 87
+      },
+      "review_summary": "Customers love this Minecraft-themed dart gun, finding it durable and easy for kids to use on their own. Moreover, the toy shoots darts effectively, with one customer noting it can shoot up to 3 loaded darts with good distance quickly. Additionally, they appreciate its value for money and consider it a great birthday gift, with one mentioning their 5-year-old is obsessed with it.",
+      "product_overview": [],
+      "whats_in_the_box": [
+        "Blaster, 6 darts, and instructions."
+      ],
+      "important_information": [
+        {
+          "name": "Safety Information",
+          "value": "WARNING: Small parts may be generated. Not for children under 3 years."
+        }
+      ],
+      "videos": [
+        {
+          "duration_seconds": 27,
+          "thumbnail": "https://m.media-amazon.com/images/I/619bkVEp70L.SX522_.jpg",
+          "title": "Nerf Minecraft Firebrand",
+          "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/8954cc74-e380-4e68-9efb-ea5dcdf2f2f6/default.jobtemplate.hls.m3u8"
+        }
+      ],
+      "related_products": [
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71b0STIEPNL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0HB4CKG2L",
+          "sponsored": true,
+          "title": "Spider Web Bow and Arrow Toys Set for Boys Compatible with Nerf Bullets | Compatibl...",
+          "url": "https://www.amazon.com/dp/B0HB4CKG2L"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71qjEHrSOkL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0H162B3JM",
+          "sponsored": true,
+          "title": "Toys for Boys Age 3-4 4-6 6-8 8-12,Kids Bow and Arrow Set with LED Light Target Arr...",
+          "url": "https://www.amazon.com/dp/B0H162B3JM"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81vT4zxUUYL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DRW3C64R",
+          "sponsored": true,
+          "title": "LEGO Minecraft The TNT Jungle House Building Toy - Minecraft Toy for Boys and Girls, Ages 8+ - Gift for Birthdays - Video Game Playset for Fans - 21275",
+          "url": "https://www.amazon.com/dp/B0DRW3C64R"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71xYW83w2IL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B08YNQMWLN",
+          "sponsored": true,
+          "title": "Quanquer Toy Foam Blasters Shooting Practice Target Compatible with Nerf Toy Blasters - Zombie Shooting Target Game with Net - Ideal Shooting Games Toy Gift for Boys Girls Indoor Outdoor Activity",
+          "url": "https://www.amazon.com/dp/B08YNQMWLN"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71fvXPotK4L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B01CM273VM",
+          "sponsored": true,
+          "title": "Nerf N Strike Blaster Compatible Dart Bullets, Compatible with All Elite 2.0 Series...",
+          "url": "https://www.amazon.com/dp/B01CM273VM"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81nDH0NTjAL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B07VVXHH4J",
+          "sponsored": true,
+          "title": "KKONES Kids Nerf Guns Tactical Vest Kit Darts Pouch Clips Mask Glasses | Tactical Vest Kit for Nerf Guns for 8 9 10 11 12 Year Boys Gift",
+          "url": "https://www.amazon.com/dp/B07VVXHH4J"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71c660dZk3L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GYX91KZR",
+          "sponsored": true,
+          "title": "Rechargeable Laser Tag Set of 2, Gifts for 8 9 10 11 12 13 Year Old Boy Birthday, Lazer Tag Gun with Vest, Outdoor Family Games for Kids & Adults, Boy Toys Age 8-10, Teen Boy Gril 8-12 Years Gift",
+          "url": "https://www.amazon.com/dp/B0GYX91KZR"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/81c9EhKX2dL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GYZC9Z63",
+          "sponsored": true,
+          "title": "Gun Target Practice Set, Target & Darts Fits Nerf Guns, Purple | 2 Guns Toy with 80...",
+          "url": "https://www.amazon.com/dp/B0GYZC9Z63"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71IOau4YG5L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FSYSMXP3",
+          "sponsored": true,
+          "title": "Realistic Dinosaur Moveable Shooting Toys, 2 Pack Launchers with Aiming, Roaring Di...",
+          "url": "https://www.amazon.com/dp/B0FSYSMXP3"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/81n6S2bjykL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0F7QHLGJL",
+          "sponsored": true,
+          "title": "2 Sets Superhero Web Shooters for Kids Age 3-7,Adjustable Wrist Launcher Slinging T...",
+          "url": "https://www.amazon.com/dp/B0F7QHLGJL"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71J4oThUA0L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0BWYN31S5",
+          "sponsored": true,
+          "title": "Electric Gel Ball Blaster Toys-Eco-Friendly Splatter Ball Blaster,Automatic Outdoor...",
+          "url": "https://www.amazon.com/dp/B0BWYN31S5"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71CmUHwSLIL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FFSKS62W",
+          "sponsored": true,
+          "title": "Costzon Ride on Fire Truck, 12V Toddler Fire Toy Kids Car w/Shovel & Wrench, Fire Extinguisher, Ladder, Safety Hat, 4 Anti-Slip Wheels, Music, Alarm, Horn, Electric Vehicle Gift for Toddlers (Red)",
+          "url": "https://www.amazon.com/dp/B0FFSKS62W"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71s1AnUfYhL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B01K44AIC6",
+          "sponsored": true,
+          "title": "200 Nerf Compatible Dart Bullets Blue & Orange Cylindrical Round Close Quarters Bat...",
+          "url": "https://www.amazon.com/dp/B01K44AIC6"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81+1InNuZCL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0H4L536N4",
+          "sponsored": true,
+          "title": "Foam Dart Blaster Set, 2 Blasters, Vest, Mask, Goggles and 30 Darts | Blaster Set for Nerf Guns",
+          "url": "https://www.amazon.com/dp/B0H4L536N4"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81HAM6jhRnL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DGXMLMXQ",
+          "sponsored": true,
+          "title": "Toy Gun Automatic Sniper Rifle with Scope, Tactical Vest Kit, Toy Foam Blasters with 200 Soft Bullets, 2 Magazinine and Bipod, Electric Gun for Boys Age 8-12, Gifts for Birthday Christmas",
+          "url": "https://www.amazon.com/dp/B0DGXMLMXQ"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/711xOzze6nL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FM868WCK",
+          "sponsored": true,
+          "title": "JakMean Toy Blaster with 30 Dart Clips and 100 Foam Darts, Outdoor Shooting Games Toys for 6-12 Year Old Boys & Girls Adults, Gifts for Birthday Xmas, Blue",
+          "url": "https://www.amazon.com/dp/B0FM868WCK"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JMkesEAOhobWQcsaPMhoY4gAAAGiNvdPNQEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICB2bz_Q&w=0&bi=imv1c_ek8OQ3FXuyvyh6nxOUNrX8DIIxfcCRtv64t7ZZLO7hRUQYkax0QnDqZs1q8Korw7BuW0U8bpk05kyYrsX3RyOT7jN69nL7B-L3D0YXjwvaJcncZkSh6UI8JMztZLmdUBCDLEebKoEOSotRqese5d0PdkiOBPTPMiWP7b9OhwFlDRd1xSa6gx4KyYNhhOKNU5kHo27J4Cytbe5hlfC7RiLuY5waOduML0vxWa6gr8LrPVYikc1D0P6qiiO4lieBLxkan5gHBySG0Fn_nw9VAL2q6-y8UeGXf5E6CG2BoPRVFjKhcLUqsRQR4s1oK7jUIfPV-8CHGgNZ5Nf1FNcrQipWkVYC3SIozGOzITb27jNZ74K98IZl-T3B2Hog7jUzsgyCPwvJVpMKT6",
+          "product_id": "B09ZQ8Y948",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B09ZQ8Y948"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JP8FcDKA_8dqxNEIJgZOrxEAAAGiNvdPNwEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICCVq27k&w=0&bi=imv1c_ek8OQ3FXuyvyh6nxOUNrX8DIIxfcCRtv64t7ZZLO7hRUQYkax0QnDqZs1q8Korw7BuW0U8bpk05kyYzsrzoIOc6QsOuuH_Z_ETn9kMKNTmUvbsZkSh6UI8JMztZLmdUB_MshgqtYHfKore6Tv-69NQp1iPC_Xf_CWRYqCR2B8bnIc1xCq6ex6oeI9LxO4cz11iZB7mtLHwfIGbVg41Wtw7m015QQzoOeXkNpYvKX9ypBDCbM3pHm5GmM_nme4JwEIzivFrl0Gb7Na2k8mmUuN67xPtuVKkiJhsSes_NWEHUTIlxAqs3HQ4mIHm9_f--94rdeRYZKCPB8M3q-bOAOboXV8tj8eR32F4u7_m3Msb0bVio9uOUKOuZVlPsoZnfTtUYIJgKNcvjvYh0yTlqjvQ",
+          "product_id": "B09QNV5K5V",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B09QNV5K5V"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JPf2BJHGSsWy8-EEyIQzY04AAAGiNvdPOAEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICCQdS17&w=0&bi=imv1c_ek8OQ3FXuyvyh6nxOUNrX8DIIxfcCRtv64t7ZZLO7hRUQYkax0QnDqZs1q8Korw7BuW0U8bpk05kyYzsb8QBhrqWQ6yk70bIHjt97LD4waTc5sBkSh6UI8JMztZLmdUBEC4mdLpGBeiop-aXp-5dyB8xm2iyJOOkWQ5CA_ljfzDUC4YEuemtXP8pbNmDctM-teqb5ktLH-Fgm05zAdAp5Y9-CrpZEKtQg2sjvGNmp44SOHik4z3uyCppyA2GuJc6-LCTtHJBMZogG8KWT7T2EWg5sflM7Y4Cdp9Ed8fNjNt7ESxPtyIXqPj8-eevy8TdOHN3MR8kQ190-HaJj5bIhAo3TK44YLl8omCZVFimbxmilmhyBX8JQGzYn4wxvY4YstFdP8pz8clCCyx_FP8",
+          "product_id": "B0CC6DZVW9",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0CC6DZVW9"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JMNozURKvQvt5UOqxRVaeVoAAAGiNvdPOAEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICC1zVWj&w=0&bi=imv1c_ek8OQ3FXuyvyh6nxOUNrX8DIIxfcCRtv64t7ZZLO7hRUQYkax0QnDqZs1q8Korw7BuW0U8bpk05kyYLsXwOCijfvBSEQ0skHaEEz6s8PdVPT6sBkSh6UI8JMztZLmdUBCsLBgVdF8eWoQQeeu-5d0PN2aAuqqfLCtQ8iHRlnArTCY0xKa7Ax69foApHtKdU5lKufHE-eVtIZw9cAFfQ8ULYXv4PDpvI61qXddHuMAPWjfFHE6fku6ubKDf9yHuQOsOk5IUlCAO0avwev1Q7jE6EOdMwOP4e2Dcr6yppArYHxdVXzZTuMbK6bxaRLYh9rewm0WBX4hamXAnMTmoX5n2nbt1S6-kWHWzqF0GHTmr9YTKzIfiHAnzV5OmxPY9P6Pc_xskTQuwDNLg",
+          "product_id": "B0CXQ4P4R1",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0CXQ4P4R1"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JH_50pTfwt9udDeQDGKCUPcAAAGiNvdPOAEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICAT-4we&w=0&bi=imv1c_ek8OQ3FXuyvyh6nxOUNrX8DIIxfcCRtv64t7ZZLO7hRUQYkax0QnDqZs1q8Korw7BuW0U8bpk05kyYzsn8uBeLzo-K6VEsbxm06P5jKAzCahLcBkSh6UI8JMztZLmdXhAc4xYqa4EOyoRwOWp-5dIB51iBC2S-fCVe4t6fCM_6sifkhCq6cx7JNejsmuLdU5vSwR2GtLHwfITUfHHnIakMzEichgkNXnABUZPK7uK_0benqZokqRurXYzI9MNGh98U_Ry84CT-6RE7_uzT98Z9iHRoVFWT7-_BJJx4ElTsnkvcDUs8e6NZEcCn4Fb_gnNcMsNpaUfysoZuCucnN4fv2LIivaqckCZl3lKx6a621qLFxK2qhB_3nDlvuB4nRBBbtQfXJrKUmiQCl5xADnHg",
+          "product_id": "B0CB7DFJ6D",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0CB7DFJ6D"
+        }
+      ],
+      "part_number": "F8953",
+      "ingredients": null,
+      "from_the_manufacturer": {
+        "images": [
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/d1d7fb0d-81f7-49c6-8a17-df6984c29b02.__CR0,0,970,600_PT0_SX970_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/ca781d01-14af-4f97-9777-8873144eb201.__CR0,0,1940,600_PT0_SX970_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/510033ea-8a19-4a29-bc78-61bbb3ca2cc3.__CR0,0,2000,2000_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/0c707e8e-e68e-469c-8cb0-1e8d0246ade1.__CR0,0,2000,2000_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/0bbfc162-70ac-4c8d-b192-452b70462a63.__CR0,0,2000,2000_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/4635b459-9085-4285-86e1-4d02877cd05d.__CR0,0,2000,2000_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/269d534e-0e41-4ea0-ae2d-8fc57a4775d7.__CR0,0,2000,2000_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/a489e055-eca8-46e5-960c-89786cdc642e.__CR0,0,2000,2000_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/5302d4f4-eb58-4f94-8310-d46abad82e1c.__CR0,0,970,600_PT0_SX970_V1___.jpg"
+        ],
+        "text": "Minecraft Inspired From end to end, the Nerf Firebrand axe captures the iconic look of Minecraft with its colorful blocks. Foam Edge Head into fun Minecraft adventures with the Firebrand axe! The axe’s head has a foam edge. Includes 6 Darts Load the Firebrand axe for dart blasting play. It includes 6 Nerf Elite foam darts. Ready to Go in 3 Easy Steps Load 3 darts into the front of the axe. Get Ready to Blast Pull down the priming handle. Send a Dart Flying Press the button to blast a dart."
+      },
+      "from_the_brand": null,
+      "documents": [],
+      "warranty_and_support": [
+        {
+          "name": "Warranty & Support",
+          "value": "Amazon.com Return Policy : Amazon.com Voluntary 30-Day Return Guarantee: You can return many items you have purchased within 30 days following delivery of the item to you. Our Voluntary 30-Day Return Guarantee does not affect your legal right of withdrawal in any way. You can find out more about the exceptions and conditions here ."
+        }
+      ],
+      "sustainability_features": [],
+      "protection_plans": [],
+      "other_sellers": [],
+      "newer_model": null,
+      "sponsored_products": [
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71b0STIEPNL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0HB4CKG2L",
+          "sponsored": true,
+          "title": "Spider Web Bow and Arrow Toys Set for Boys Compatible with Nerf Bullets | Compatibl...",
+          "url": "https://www.amazon.com/dp/B0HB4CKG2L"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71qjEHrSOkL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0H162B3JM",
+          "sponsored": true,
+          "title": "Toys for Boys Age 3-4 4-6 6-8 8-12,Kids Bow and Arrow Set with LED Light Target Arr...",
+          "url": "https://www.amazon.com/dp/B0H162B3JM"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81vT4zxUUYL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DRW3C64R",
+          "sponsored": true,
+          "title": "LEGO Minecraft The TNT Jungle House Building Toy - Minecraft Toy for Boys and Girls, Ages 8+ - Gift for Birthdays - Video Game Playset for Fans - 21275",
+          "url": "https://www.amazon.com/dp/B0DRW3C64R"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71xYW83w2IL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B08YNQMWLN",
+          "sponsored": true,
+          "title": "Quanquer Toy Foam Blasters Shooting Practice Target Compatible with Nerf Toy Blasters - Zombie Shooting Target Game with Net - Ideal Shooting Games Toy Gift for Boys Girls Indoor Outdoor Activity",
+          "url": "https://www.amazon.com/dp/B08YNQMWLN"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71fvXPotK4L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B01CM273VM",
+          "sponsored": true,
+          "title": "Nerf N Strike Blaster Compatible Dart Bullets, Compatible with All Elite 2.0 Series...",
+          "url": "https://www.amazon.com/dp/B01CM273VM"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81nDH0NTjAL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B07VVXHH4J",
+          "sponsored": true,
+          "title": "KKONES Kids Nerf Guns Tactical Vest Kit Darts Pouch Clips Mask Glasses | Tactical Vest Kit for Nerf Guns for 8 9 10 11 12 Year Boys Gift",
+          "url": "https://www.amazon.com/dp/B07VVXHH4J"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71c660dZk3L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GYX91KZR",
+          "sponsored": true,
+          "title": "Rechargeable Laser Tag Set of 2, Gifts for 8 9 10 11 12 13 Year Old Boy Birthday, Lazer Tag Gun with Vest, Outdoor Family Games for Kids & Adults, Boy Toys Age 8-10, Teen Boy Gril 8-12 Years Gift",
+          "url": "https://www.amazon.com/dp/B0GYX91KZR"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/81c9EhKX2dL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GYZC9Z63",
+          "sponsored": true,
+          "title": "Gun Target Practice Set, Target & Darts Fits Nerf Guns, Purple | 2 Guns Toy with 80...",
+          "url": "https://www.amazon.com/dp/B0GYZC9Z63"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71IOau4YG5L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FSYSMXP3",
+          "sponsored": true,
+          "title": "Realistic Dinosaur Moveable Shooting Toys, 2 Pack Launchers with Aiming, Roaring Di...",
+          "url": "https://www.amazon.com/dp/B0FSYSMXP3"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/81n6S2bjykL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0F7QHLGJL",
+          "sponsored": true,
+          "title": "2 Sets Superhero Web Shooters for Kids Age 3-7,Adjustable Wrist Launcher Slinging T...",
+          "url": "https://www.amazon.com/dp/B0F7QHLGJL"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71J4oThUA0L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0BWYN31S5",
+          "sponsored": true,
+          "title": "Electric Gel Ball Blaster Toys-Eco-Friendly Splatter Ball Blaster,Automatic Outdoor...",
+          "url": "https://www.amazon.com/dp/B0BWYN31S5"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71CmUHwSLIL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FFSKS62W",
+          "sponsored": true,
+          "title": "Costzon Ride on Fire Truck, 12V Toddler Fire Toy Kids Car w/Shovel & Wrench, Fire Extinguisher, Ladder, Safety Hat, 4 Anti-Slip Wheels, Music, Alarm, Horn, Electric Vehicle Gift for Toddlers (Red)",
+          "url": "https://www.amazon.com/dp/B0FFSKS62W"
+        },
+        {
+          "group": "Deals on related products",
+          "image_url": "https://m.media-amazon.com/images/I/71s1AnUfYhL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B01K44AIC6",
+          "sponsored": true,
+          "title": "200 Nerf Compatible Dart Bullets Blue & Orange Cylindrical Round Close Quarters Bat...",
+          "url": "https://www.amazon.com/dp/B01K44AIC6"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81+1InNuZCL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0H4L536N4",
+          "sponsored": true,
+          "title": "Foam Dart Blaster Set, 2 Blasters, Vest, Mask, Goggles and 30 Darts | Blaster Set for Nerf Guns",
+          "url": "https://www.amazon.com/dp/B0H4L536N4"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81HAM6jhRnL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DGXMLMXQ",
+          "sponsored": true,
+          "title": "Toy Gun Automatic Sniper Rifle with Scope, Tactical Vest Kit, Toy Foam Blasters with 200 Soft Bullets, 2 Magazinine and Bipod, Electric Gun for Boys Age 8-12, Gifts for Birthday Christmas",
+          "url": "https://www.amazon.com/dp/B0DGXMLMXQ"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/711xOzze6nL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FM868WCK",
+          "sponsored": true,
+          "title": "JakMean Toy Blaster with 30 Dart Clips and 100 Foam Darts, Outdoor Shooting Games Toys for 6-12 Year Old Boys & Girls Adults, Gifts for Birthday Xmas, Blue",
+          "url": "https://www.amazon.com/dp/B0FM868WCK"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JMkesEAOhobWQcsaPMhoY4gAAAGiNvdPNQEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICB2bz_Q&w=0&bi=imv1c_ek8OQ3FXuyvyh6nxOUNrX8DIIxfcCRtv64t7ZZLO7hRUQYkax0QnDqZs1q8Korw7BuW0U8bpk05kyYrsX3RyOT7jN69nL7B-L3D0YXjwvaJcncZkSh6UI8JMztZLmdUBCDLEebKoEOSotRqese5d0PdkiOBPTPMiWP7b9OhwFlDRd1xSa6gx4KyYNhhOKNU5kHo27J4Cytbe5hlfC7RiLuY5waOduML0vxWa6gr8LrPVYikc1D0P6qiiO4lieBLxkan5gHBySG0Fn_nw9VAL2q6-y8UeGXf5E6CG2BoPRVFjKhcLUqsRQR4s1oK7jUIfPV-8CHGgNZ5Nf1FNcrQipWkVYC3SIozGOzITb27jNZ74K98IZl-T3B2Hog7jUzsgyCPwvJVpMKT6",
+          "product_id": "B09ZQ8Y948",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B09ZQ8Y948"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JP8FcDKA_8dqxNEIJgZOrxEAAAGiNvdPNwEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICCVq27k&w=0&bi=imv1c_ek8OQ3FXuyvyh6nxOUNrX8DIIxfcCRtv64t7ZZLO7hRUQYkax0QnDqZs1q8Korw7BuW0U8bpk05kyYzsrzoIOc6QsOuuH_Z_ETn9kMKNTmUvbsZkSh6UI8JMztZLmdUB_MshgqtYHfKore6Tv-69NQp1iPC_Xf_CWRYqCR2B8bnIc1xCq6ex6oeI9LxO4cz11iZB7mtLHwfIGbVg41Wtw7m015QQzoOeXkNpYvKX9ypBDCbM3pHm5GmM_nme4JwEIzivFrl0Gb7Na2k8mmUuN67xPtuVKkiJhsSes_NWEHUTIlxAqs3HQ4mIHm9_f--94rdeRYZKCPB8M3q-bOAOboXV8tj8eR32F4u7_m3Msb0bVio9uOUKOuZVlPsoZnfTtUYIJgKNcvjvYh0yTlqjvQ",
+          "product_id": "B09QNV5K5V",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B09QNV5K5V"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JPf2BJHGSsWy8-EEyIQzY04AAAGiNvdPOAEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICCQdS17&w=0&bi=imv1c_ek8OQ3FXuyvyh6nxOUNrX8DIIxfcCRtv64t7ZZLO7hRUQYkax0QnDqZs1q8Korw7BuW0U8bpk05kyYzsb8QBhrqWQ6yk70bIHjt97LD4waTc5sBkSh6UI8JMztZLmdUBEC4mdLpGBeiop-aXp-5dyB8xm2iyJOOkWQ5CA_ljfzDUC4YEuemtXP8pbNmDctM-teqb5ktLH-Fgm05zAdAp5Y9-CrpZEKtQg2sjvGNmp44SOHik4z3uyCppyA2GuJc6-LCTtHJBMZogG8KWT7T2EWg5sflM7Y4Cdp9Ed8fNjNt7ESxPtyIXqPj8-eevy8TdOHN3MR8kQ190-HaJj5bIhAo3TK44YLl8omCZVFimbxmilmhyBX8JQGzYn4wxvY4YstFdP8pz8clCCyx_FP8",
+          "product_id": "B0CC6DZVW9",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0CC6DZVW9"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JMNozURKvQvt5UOqxRVaeVoAAAGiNvdPOAEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICC1zVWj&w=0&bi=imv1c_ek8OQ3FXuyvyh6nxOUNrX8DIIxfcCRtv64t7ZZLO7hRUQYkax0QnDqZs1q8Korw7BuW0U8bpk05kyYLsXwOCijfvBSEQ0skHaEEz6s8PdVPT6sBkSh6UI8JMztZLmdUBCsLBgVdF8eWoQQeeu-5d0PN2aAuqqfLCtQ8iHRlnArTCY0xKa7Ax69foApHtKdU5lKufHE-eVtIZw9cAFfQ8ULYXv4PDpvI61qXddHuMAPWjfFHE6fku6ubKDf9yHuQOsOk5IUlCAO0avwev1Q7jE6EOdMwOP4e2Dcr6yppArYHxdVXzZTuMbK6bxaRLYh9rewm0WBX4hamXAnMTmoX5n2nbt1S6-kWHWzqF0GHTmr9YTKzIfiHAnzV5OmxPY9P6Pc_xskTQuwDNLg",
+          "product_id": "B0CXQ4P4R1",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0CXQ4P4R1"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JH_50pTfwt9udDeQDGKCUPcAAAGiNvdPOAEAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICAT-4we&w=0&bi=imv1c_ek8OQ3FXuyvyh6nxOUNrX8DIIxfcCRtv64t7ZZLO7hRUQYkax0QnDqZs1q8Korw7BuW0U8bpk05kyYzsn8uBeLzo-K6VEsbxm06P5jKAzCahLcBkSh6UI8JMztZLmdXhAc4xYqa4EOyoRwOWp-5dIB51iBC2S-fCVe4t6fCM_6sifkhCq6cx7JNejsmuLdU5vSwR2GtLHwfITUfHHnIakMzEichgkNXnABUZPK7uK_0benqZokqRurXYzI9MNGh98U_Ry84CT-6RE7_uzT98Z9iHRoVFWT7-_BJJx4ElTsnkvcDUs8e6NZEcCn4Fb_gnNcMsNpaUfysoZuCucnN4fv2LIivaqckCZl3lKx6a621qLFxK2qhB_3nDlvuB4nRBBbtQfXJrKUmiQCl5xADnHg",
+          "product_id": "B0CB7DFJ6D",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0CB7DFJ6D"
+        }
+      ],
+      "delivery_location": {
+        "city": "Roswell",
+        "postal_code": "30075",
+        "text": "Roswell 30075"
+      },
+      "top_reviews": []
+    }
+  },
+  "meta": {
+    "as_of": "2026-12-02T13:35:22.454Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 10063
+  }
+}

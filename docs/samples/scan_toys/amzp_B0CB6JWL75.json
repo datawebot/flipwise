@@ -1,0 +1,424 @@
+{
+  "request_id": "3c2cb9d5-9dc6-4946-ad5a-d97ce3087199",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENCNkpXTDc1",
+    "title": "​Barbie Gymnastics Doll & Accessories Playset",
+    "url": "https://www.amazon.com/dp/B0CB6JWL75",
+    "shop": "amazon.com",
+    "price": {
+      "amount": 20.99,
+      "currency": "USD",
+      "text": "$20.99"
+    },
+    "original_price": {
+      "amount": 25.59,
+      "currency": "USD",
+      "text": "$25.59"
+    },
+    "rating": 4.8,
+    "review_count": 4912,
+    "image_url": "https://m.media-amazon.com/images/I/817XhkGaVIL._AC_SL1500_.jpg",
+    "availability": "in_stock",
+    "sponsored": null,
+    "details": {
+      "brand": "Barbie",
+      "category_path": [
+        "Toys & Games",
+        "Dolls & Accessories",
+        "Playsets"
+      ],
+      "description": "Kids will flip for this Barbie gymnastics playset with fashion doll, flipping feature and more than 10 accessories for fan-favorite events! Imaginations can create routines for the floor or balance beam and execute air moves with the c-clip mechanism -simply snap onto the doll's waist for flips, cartwheels, jumps and more! Additional storytelling pieces includes batons, hoops, a trophy and a warm-up suit to really heat up the competition. With so much play opportunity, the Barbie doll and set makes a great gift for kids 3 years old and up. Doll cannot stand or flip alone. Colors and decorations may vary.",
+      "feature_bullets": [
+        "Kids will flip out imagining a career in gymnastics with Barbie doll and her balance beam -- the playset includes 10+ themed pieces to inspire winning stories!",
+        "Snap Barbie doll's waist into the c-clip and use to help her perform cartwheels, flips, leaps and more!!",
+        "Dance a rockin' floor routine with a pair of hoops or batons -- they have handles so her hands can really hold them!!",
+        "Tell stories before and after routines with additional accessories that include a trophy, medal, water bottle and snack!!",
+        "Barbie gymnast doll wears a colorful iridescent leotard with her blonde hair in a ponytail and has a warm-up suit, sneakers and gym bag to let imaginations travel!!",
+        "With so many pieces to inspire dreams, this Barbie playset makes a great toy for kids 3 years and older, especially those who love sports and gymnastics!"
+      ],
+      "price_min": null,
+      "price_max": null,
+      "discount_label": "-18%",
+      "stock": null,
+      "sold_count": 20000,
+      "sold_count_basis": "monthly",
+      "identifiers": [
+        {
+          "type": "asin",
+          "value": "B0CB6JWL75"
+        },
+        {
+          "type": "parent_asin",
+          "value": "B0CVLDHFFG"
+        },
+        {
+          "type": "mpn",
+          "value": "HRG52"
+        },
+        {
+          "type": "gtin",
+          "value": "194735175895"
+        }
+      ],
+      "specs_raw": [
+        {
+          "name": "Brand Name",
+          "value": "Barbie"
+        },
+        {
+          "name": "Included Components",
+          "value": "Includes 1 Barbie doll wearing leotard, 1 c-clip, 1 balance beam, 2 batons, 2 hoops, 1 water bottle, 1 banana, 1 trophy, 1 medal, 1 gym bag, 1 jacket, 1 pair of shorts and 1 pair of sneakers."
+        },
+        {
+          "name": "Age Range Description",
+          "value": "Kid"
+        },
+        {
+          "name": "character",
+          "value": "Barbie"
+        },
+        {
+          "name": "Sub Brand",
+          "value": "Mattel"
+        },
+        {
+          "name": "Manufacturer Warranty Description",
+          "value": "No Warranty"
+        },
+        {
+          "name": "UPC",
+          "value": "194735175895"
+        },
+        {
+          "name": "Global Trade Identification Number",
+          "value": "00194735175895"
+        },
+        {
+          "name": "Number of Packs",
+          "value": "1"
+        },
+        {
+          "name": "Toy Figure Type",
+          "value": "Doll"
+        },
+        {
+          "name": "Item Highlight",
+          "value": "Blonde Fashion Doll, C-Clip for Flipping Action, Balance Beam, Warm-Up Suit & More"
+        },
+        {
+          "name": "Unit Count",
+          "value": "1 Count"
+        },
+        {
+          "name": "Item Type Name",
+          "value": "Toy"
+        },
+        {
+          "name": "Manufacturer",
+          "value": "Mattel"
+        },
+        {
+          "name": "Model Number",
+          "value": "HRG52"
+        },
+        {
+          "name": "Manufacturer Part Number",
+          "value": "HRG52"
+        },
+        {
+          "name": "Set Name",
+          "value": "Barbie Gymnastics Playset"
+        },
+        {
+          "name": "Best Sellers Rank",
+          "value": "#252 in Toys & Games ( See Top 100 in Toys & Games ) #1 in Doll Playsets"
+        },
+        {
+          "name": "ASIN",
+          "value": "B0CB6JWL75"
+        },
+        {
+          "name": "Customer Reviews",
+          "value": "4.8 4.8 out of 5 stars (4,912) 4.8 out of 5 stars"
+        },
+        {
+          "name": "Manufacturer recommended age",
+          "value": "3 years and up"
+        },
+        {
+          "name": "Size",
+          "value": "standard size"
+        },
+        {
+          "name": "Item Dimensions",
+          "value": "3.94 x 3.94 x 3.94 inches"
+        },
+        {
+          "name": "Item Weight",
+          "value": "15.52 ounces"
+        },
+        {
+          "name": "Number of Pieces",
+          "value": "19"
+        },
+        {
+          "name": "Color",
+          "value": "Blue"
+        },
+        {
+          "name": "Theme",
+          "value": "Gymnastics"
+        },
+        {
+          "name": "Material Type",
+          "value": "Plastic"
+        }
+      ],
+      "images": [
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/817XhkGaVIL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71XmZtiHUEL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71f3FfRzqML._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71c8BCqYriL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81DDZbRkKNL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/91vo3nH2nIL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": "Blonde",
+          "url": "https://m.media-amazon.com/images/I/71QI4wjnL0L._AC_SL1500_.jpg"
+        }
+      ],
+      "image_count": 7,
+      "option_names": [
+        "Color"
+      ],
+      "variant_count": 2,
+      "variants": [
+        {
+          "available": null,
+          "discount_label": null,
+          "final_price": null,
+          "id": "B0CB6JBJZX",
+          "image_url": "https://m.media-amazon.com/images/I/71QI4wjnL0L._AC_SL1500_.jpg",
+          "name": "Blonde",
+          "options": {
+            "Color": "Blonde"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        },
+        {
+          "available": true,
+          "discount_label": null,
+          "final_price": 20.99,
+          "id": "B0CB6JWL75",
+          "image_url": "https://m.media-amazon.com/images/I/817XhkGaVIL._AC_SL1500_.jpg",
+          "name": "Blue",
+          "options": {
+            "Color": "Blue"
+          },
+          "price_before_discount": 25.59,
+          "sku": null,
+          "stock": null
+        }
+      ],
+      "seller": {
+        "id": "ATVPDKIKX0DER",
+        "name": "Amazon.com",
+        "type": "official",
+        "url": "https://www.amazon.com"
+      },
+      "rating_scale": 5,
+      "warnings": [
+        "variant_prices_missing"
+      ],
+      "best_sellers_rank": [
+        {
+          "category": "Toys & Games",
+          "rank": 252
+        },
+        {
+          "category": "Doll Playsets",
+          "rank": 1
+        }
+      ],
+      "condition": "new",
+      "dimensions": null,
+      "weight": "15.52 ounces",
+      "model_number": "HRG52",
+      "manufacturer": "Mattel",
+      "date_first_available": null,
+      "ships_from": "Amazon.com",
+      "fulfilled_by_amazon": true,
+      "prime": null,
+      "amazons_choice": false,
+      "best_seller_badge": "#1 Best Seller in Doll Playsets",
+      "deal_badge": null,
+      "coupon": null,
+      "unit_price": null,
+      "subscribe_save_price": null,
+      "shipping_price": 0,
+      "delivery": [
+        {
+          "condition": "on orders shipped by Amazon over $35",
+          "date": "December 9 - 11",
+          "price": "FREE",
+          "text": "FREE delivery December 9 - 11 on orders shipped by Amazon over $35"
+        },
+        {
+          "condition": null,
+          "date": "December 8 - 10",
+          "price": "fastest",
+          "text": "Or fastest delivery December 8 - 10"
+        }
+      ],
+      "return_policy": "FREE refund/replacement until Jan 31, 2027",
+      "offers_count": 34,
+      "offers_min_price": 20.99,
+      "max_order_quantity": 3,
+      "brand_store_url": "https://www.amazon.com/stores/Barbie/page/0716B6AC-A900-48E2-975E-E13245703AAF",
+      "rating_distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 3,
+        "4": 7,
+        "5": 90
+      },
+      "review_summary": "Customers find the Barbie gymnastics playset to be a delightful gift, particularly for gymnastics friends, and appreciate its cute accessories and playability, with one customer noting it's great for hours of play. Moreover, they consider it good value for money, and one customer mentions it's perfect for smaller Barbies like Skipper and Kelly. However, the durability receives mixed reviews, with several customers reporting broken plastic and holes in Barbie's legs.",
+      "product_overview": [],
+      "whats_in_the_box": [
+        "Includes 1 Barbie doll wearing leotard, 1 c-clip, 1 balance beam, 2 batons, 2 hoops, 1 water bottle, 1 banana, 1 trophy, 1 medal, 1 gym bag, 1 jacket, 1 pair of shorts and 1 pair of sneakers."
+      ],
+      "important_information": [
+        {
+          "name": "Safety Information",
+          "value": "WARNING: CHOKING HAZARD - Small Parts. Not for children under 3 yrs."
+        },
+        {
+          "name": "Directions",
+          "value": "Snap Barbie doll's waist into the c-clip for flipping action. Use the balance beam for balance beam routines. Use batons and hoops for floor routines. Use the warm-up suit, sneakers, and gym bag for pretend warm-ups and post-routine activities. Tell stories using the trophy, medal, water bottle, and snack accessories."
+        }
+      ],
+      "videos": [
+        {
+          "duration_seconds": 47,
+          "thumbnail": "https://m.media-amazon.com/images/I/71OP30vLafL.SX522_.jpg",
+          "title": "Product Overview Video",
+          "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-eu-west-1-prod/5e1cf5a4-86da-4bf5-9425-dc62afe88101/default.vertical.jobtemplate.hls.m3u8"
+        }
+      ],
+      "related_products": [
+        {
+          "group": "Related Climate Pledge Friendly items",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/81uBso0S3jL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B0CB6HDJMN",
+          "sponsored": false,
+          "title": "Barbie Dollhouse Playset, Getaway House with Accessories | with 11 Accessories Including 2 Chairs, 4 Play Areas & 360-degree Play",
+          "url": "https://www.amazon.com/dp/B0CB6HDJMN"
+        },
+        {
+          "group": "Related Climate Pledge Friendly items",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/81YevGGGxLL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B095LT69HN",
+          "sponsored": false,
+          "title": "Hollyhi 58 Pcs Kids Makeup Toys Kit for Girls, Real Washable Make Up Set | Safety Material Certificates, Non-Toxic, Storage Case with Mirror, Birthday Gifts for 3 4 5 6 7 8 9 10 11 12 Years Old (Rose)",
+          "url": "https://www.amazon.com/dp/B095LT69HN"
+        },
+        {
+          "group": "Related Climate Pledge Friendly items",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/61LH-BlZeoL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B0CJRLVBMD",
+          "sponsored": false,
+          "title": "VOFiTNY Gymnastics Air Barrel Tumbling Equipment Back Handspring Trainer | Tumbler Roller Inflatable Octagon Back-bend Trainer Cheerleading Without Pump",
+          "url": "https://www.amazon.com/dp/B0CJRLVBMD"
+        },
+        {
+          "group": "Related Climate Pledge Friendly items",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/81sxYs-cUNL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B0F9WFBTP5",
+          "sponsored": false,
+          "title": "Skillmatics Aqua Puffs Unicorns – Paint by Number, Squishy Sponge Craft Kit | DIY Princess Puffy Keychains, Stocking Stuffers, Mess-Free Art for Kids, Christmas Gift for Girls Ages 4, 5, 6, 7, 8, 9, 10",
+          "url": "https://www.amazon.com/dp/B0F9WFBTP5"
+        },
+        {
+          "group": "Related Climate Pledge Friendly items",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/81IQy32W+ZL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B0CY4X37RD",
+          "sponsored": false,
+          "title": "BABESIDE Baby Dolls, 17inch Large Realistic Cute Soft Body Baby Doll | Real Life Baby Dolls with Accessories for 3+ Year Old Girls Gifts, Pretend Play, Collection",
+          "url": "https://www.amazon.com/dp/B0CY4X37RD"
+        },
+        {
+          "group": "Related Climate Pledge Friendly items",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/71CZ30kxVQL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B0DCV7WT4Y",
+          "sponsored": false,
+          "title": "Flooyes Skip Ball for Kids, Ankle Skip Ball Toy with Counter, Timer | Cal Calculator, Girl Birthday Gifts for Age 6 7 8 9 10+, Rechargeable Colorful Flash Wheel Skip Ball for Girls",
+          "url": "https://www.amazon.com/dp/B0DCV7WT4Y"
+        }
+      ],
+      "part_number": "HRG52",
+      "ingredients": null,
+      "from_the_manufacturer": {
+        "images": [
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/b56ad524-3472-4290-ac46-6e075df9db9f.__CR0,0,1940,600_PT0_SX970_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/62d923f1-97e9-48a5-9b52-3f733788622b.__CR0,0,600,600_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/0177f1b8-4d29-467a-9bdf-f95747e4fbc5.__CR0,0,600,600_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/89e445e8-7eee-4029-bfd8-db6d153c88ff.__CR0,0,600,600_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/23a67fb1-d1c4-426e-9328-2eba0d5e5f83.__CR0,0,600,600_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/2a13a43f-ac38-4f0b-b770-c0a4cee061ab.__CR0,0,600,600_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/0d9db3e3-6fbb-4324-9156-4f2c2ff07ea9.__CR0,0,600,600_PT0_SX300_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/c1be60ea-e680-4944-8be5-9d696eaeca57.__CR0,0,600,600_PT0_SX300_V1___.jpg"
+        ],
+        "text": "Dolls & Fashions Barbie dolls, clothes and accessories inspire endless storytelling and styling, encouraging kids to have fun with fashion while imagining everything they can become. Friends, Family & Pets Everyone’s invited to join Barbie doll’s circle of family, friends and pets with dolls and playsets that celebrate their unique personalities and strong bonds. Playsets Design a world for Barbie doll with playsets that include houses, cars, pools, furniture, accessories and so much more to let imaginations explore! Barbie Reveal Barbie Reveal dolls deliver unboxing experiences that delight with features like color-change, plush costumes, scents and other fun transformations. Which doll will you reveal? Careers Inspire young minds to dream big with Barbie Careers dolls and more than 250 professions that capture imaginations and the promise of possibility! Barbie Signature Celebrate moments in time, fashion and popular culture with Barbie collector dolls featuring premium fashions and signature looks, like Holiday Barbie, Día de Muertos dolls, Inspiring Women and more! Be Anything with Barbie With so many possibilities for play, Barbie inspires kids to do anything and be anything! Frequently Asked Questions Q: What age is the Barbie Gymnastics Playset for? A: This set is recommended for ages 3 years and up. Warning: Choking hazard — small parts; not for children under 3. Q: What’s included in the box? A: You’ll get one Barbie doll wearing a leotard, one C-clip, one balance beam, two batons, two hoops, one water bottle, one banana, one trophy, one medal, one gym bag, one jacket, one pair of shorts, and one pair of sneakers. Q: How does the flip feature work? A: Snap the C-clip onto Barbie doll’s waist to help her perform cartwheels, flips, leaps, and more on the floor or balance beam. The doll cannot stand or flip alone. Q: Can the doll hold the accessories? A: Yes. The hoops and batons have handles so Barbie doll can really hold them. Q: Is this a stand-alone set? A: Yes, this is a stand-alone set. Q: Can I use other Barbie outfits with this doll? A: Yes. The doll is a standard-size Barbie. Q: Do colors and decorations vary? A: Yes, colors and decorations may vary. Q: What kinds of play can this set inspire? A: Kids can create floor routines and balance beam events, plus warm-ups and competitions with accessories like a medal and trophy. Q: Where can I find instructions or replacement parts? A: Contact Mattel Consumer Services for assistance and reference product number HRG52"
+      },
+      "from_the_brand": null,
+      "documents": [],
+      "warranty_and_support": [
+        {
+          "name": "Warranty & Support",
+          "value": "Amazon.com Return Policy : Amazon.com Voluntary 30-Day Return Guarantee: You can return many items you have purchased within 30 days following delivery of the item to you. Our Voluntary 30-Day Return Guarantee does not affect your legal right of withdrawal in any way. You can find out more about the exceptions and conditions here ."
+        },
+        {
+          "name": "Manufacturer Warranty Description",
+          "value": "No Warranty"
+        }
+      ],
+      "sustainability_features": [],
+      "protection_plans": [],
+      "other_sellers": [],
+      "newer_model": null,
+      "sponsored_products": [],
+      "delivery_location": {
+        "city": "Albany",
+        "postal_code": "31721",
+        "text": "Albany 31721"
+      },
+      "top_reviews": []
+    }
+  },
+  "meta": {
+    "as_of": "2026-12-02T13:40:45.086Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 10047
+  }
+}

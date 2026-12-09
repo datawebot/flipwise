@@ -1,0 +1,2265 @@
+{
+  "request_id": "abd11a07-77bd-4bdf-9a82-12cab0e391ff",
+  "status": "done",
+  "products": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvTWFnbmEtVGlsZXMtMTUtUGllY2UtU3RhcmR1c3QtU2V0LVRoZS1PcmlnaW5hbC1Bd2FyZC1XaW5uaW5nLU1hZ25ldGljLUJ1aWxkaW5nLVRpbGVzLUNyZWF0aXZpdHktYW5kLUVkdWNhdGlvbmFsLVNURU0tQXBwcm92ZWQvNTk1MzA3ODEz",
+      "title": "Magna-Tiles 15-Piece Stardust Set  The Original, Award-Winning Magnetic Building Tiles  Creativity and Educational  STEM Approved",
+      "url": "https://www.walmart.com/ip/Magna-Tiles-15-Piece-Stardust-Set-The-Original-Award-Winning-Magnetic-Building-Tiles-Creativity-and-Educational-STEM-Approved/595307813",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 20.99,
+        "currency": "USD",
+        "text": "$20.99"
+      },
+      "original_price": {
+        "amount": 29.99,
+        "currency": "USD",
+        "text": "$29.99"
+      },
+      "rating": 4.3,
+      "review_count": 26,
+      "image_url": "https://i5.walmartimages.com/seo/Magna-Tiles-15-Piece-Stardust-Set-The-Original-Award-Winning-Magnetic-Building-Tiles-Creativity-and-Educational-STEM-Approved_d09e6f69-2a86-4839-9f34-3074a4e53018.66c0bce24362e3bc69c9630bdad604c8.png",
+      "availability": "in_stock",
+      "sponsored": false,
+      "price_min": null,
+      "canonical_url": "https://www.walmart.com/ip/595307813",
+      "seller": {
+        "id": "090071DBAC464B0D842A3AB6E8EA25FE",
+        "name": "MAGNA-TILES",
+        "type": "marketplace",
+        "url": null
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [
+        "Deal",
+        "Save with Walmart plus"
+      ],
+      "promotions": [
+        "Deal"
+      ],
+      "unit_price": null,
+      "additional_offer_count": 2,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Shipping, arrives in 3+ days"
+        }
+      ],
+      "description": "The original 3D magnetic building sets",
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvUGljYXNzb1RpbGVzLTEwMVBDUy1NaW5pLU1hZ25ldGljLVRpbGVzLURpYW1vbmQtU2V0LVRyYXZlbC1TaXplLVNURU0tRWR1Y2F0aW9uYWwtQnVpbGRpbmctS2l0LWZvci1LaWRzLVRvZGRsZXItQ3JlYXRpdmUtUGxheS1QcmV0ZW5kLUxlYXJuaW5nLTMvNjMyMzUwMzkx",
+      "title": "PicassoTiles 101PCS Mini Magnetic Tiles Diamond Set – Travel Size STEM Educational Building Kit for Kids Toddler, Creative Play & Pretend Learning 3+",
+      "url": "https://www.walmart.com/ip/PicassoTiles-101PCS-Mini-Magnetic-Tiles-Diamond-Set-Travel-Size-STEM-Educational-Building-Kit-for-Kids-Toddler-Creative-Play-Pretend-Learning-3/632350391",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 22.99,
+        "currency": "USD",
+        "text": "$22.99"
+      },
+      "original_price": {
+        "amount": 34.99,
+        "currency": "USD",
+        "text": "$34.99"
+      },
+      "rating": 4.5,
+      "review_count": 345,
+      "image_url": "https://i5.walmartimages.com/seo/PicassoTiles-101PCS-Mini-Magnetic-Tiles-Diamond-Set-Travel-Size-STEM-Educational-Building-Kit-for-Kids-Toddler-Creative-Play-Pretend-Learning-3_c82433fe-528e-4702-a735-13dfa97a220f.b62aa209392ed49d278c2fb0a404e019.jpeg",
+      "availability": "in_stock",
+      "sponsored": false,
+      "price_min": 12.99,
+      "canonical_url": "https://www.walmart.com/ip/632350391",
+      "seller": {
+        "id": "FBFFCAA691F54C28A66C0AAEC3BF1FFD",
+        "name": "PicassoToys",
+        "type": "marketplace",
+        "url": null
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [
+        "Online only",
+        "Save with Walmart plus"
+      ],
+      "promotions": [],
+      "unit_price": null,
+      "additional_offer_count": 4,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Shipping, arrives Sat, Dec 5"
+        }
+      ],
+      "description": "DREAM BIG & BUILD BIG - No limitations, scalable to build as big as desired by adding more pieces to create the master piece. PicassoTiles in colossal styles.\nGreat for Gift for Kids: This",
+      "option_names": [
+        "number_of_pieces"
+      ],
+      "variant_count": 6,
+      "variants": [
+        {
+          "available": null,
+          "discount_label": null,
+          "final_price": null,
+          "id": "5022526806",
+          "image_url": "https://i5.walmartimages.com/asr/8d073154-3b93-47cf-9782-c536be856486.bf6e75f856b1dcdafe268eda9f65db71.jpeg",
+          "name": "36",
+          "options": {
+            "number_of_pieces": "36"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        },
+        {
+          "available": null,
+          "discount_label": null,
+          "final_price": null,
+          "id": "17188102708",
+          "image_url": "https://i5.walmartimages.com/asr/a1522b9f-667a-4641-bc8f-05ec55dd9057.c0ae1af4564c7e3ff653ff594fb2038f.jpeg",
+          "name": "50",
+          "options": {
+            "number_of_pieces": "50"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        },
+        {
+          "available": null,
+          "discount_label": null,
+          "final_price": null,
+          "id": "943870025",
+          "image_url": "https://i5.walmartimages.com/asr/cce8c372-34b8-42c3-9783-60c6d151a504.06539f78f88eaf2b2a28f143b6d98554.jpeg",
+          "name": "61",
+          "options": {
+            "number_of_pieces": "61"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        },
+        {
+          "available": null,
+          "discount_label": null,
+          "final_price": null,
+          "id": "5023048078",
+          "image_url": "https://i5.walmartimages.com/asr/418f5e41-90ae-4724-af00-17a468e05436.bdc321cc8ada6ddda21ebd0b918c694d.jpeg",
+          "name": "71",
+          "options": {
+            "number_of_pieces": "71"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        },
+        {
+          "available": null,
+          "discount_label": null,
+          "final_price": null,
+          "id": "632350391",
+          "image_url": "https://i5.walmartimages.com/asr/c82433fe-528e-4702-a735-13dfa97a220f.b62aa209392ed49d278c2fb0a404e019.jpeg",
+          "name": "101",
+          "options": {
+            "number_of_pieces": "101"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        },
+        {
+          "available": null,
+          "discount_label": null,
+          "final_price": null,
+          "id": "880532483",
+          "image_url": "https://i5.walmartimages.com/asr/4683ecb8-23e2-48ec-9cb6-d4f0256f0cfe.f1cd3a2cc76fa3df6bf294aedd54751e.jpeg",
+          "name": "120",
+          "options": {
+            "number_of_pieces": "120"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        }
+      ]
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvTUFHTkEtVElMRVMtQ29tYm8tNDYtUGllY2UtTWFnbmV0aWMtQ29uc3RydWN0aW9uLVNldC1UaGUtT1JJR0lOQUwtTWFnbmV0aWMtQnVpbGRpbmctQnJhbmQvNTcwNzI0Mjk3NA",
+      "title": "MAGNA-TILES Combo 46-Piece Magnetic Construction Set, The ORIGINAL Magnetic Building Brand",
+      "url": "https://www.walmart.com/ip/MAGNA-TILES-Combo-46-Piece-Magnetic-Construction-Set-The-ORIGINAL-Magnetic-Building-Brand/5707242974",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 39.97,
+        "currency": "USD",
+        "text": "$39.97"
+      },
+      "original_price": null,
+      "rating": 4.5,
+      "review_count": 726,
+      "image_url": "https://i5.walmartimages.com/seo/MAGNA-TILES-Combo-46-Piece-Magnetic-Construction-Set-The-ORIGINAL-Magnetic-Building-Brand_d906ee05-2c59-4a4c-9c33-bb006429de01.c2ece686e7d90078cc18e24e193b02e2.png",
+      "availability": "in_stock",
+      "sponsored": false,
+      "price_min": null,
+      "canonical_url": "https://www.walmart.com/ip/5707242974",
+      "seller": {
+        "id": "F55CDC31AB754BB68FE0B39041159D63",
+        "name": "Walmart.com",
+        "type": "official",
+        "url": "https://www.walmart.com"
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [
+        "Overall pick",
+        "Save with Walmart plus"
+      ],
+      "promotions": [],
+      "unit_price": null,
+      "additional_offer_count": 1,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Delivery as soon as 9am"
+        },
+        {
+          "condition": null,
+          "date": null,
+          "price": "Free",
+          "text": "Free shipping, arrives tomorrow"
+        },
+        {
+          "condition": null,
+          "date": null,
+          "price": "Free",
+          "text": "Free pickup as soon as 9am"
+        }
+      ],
+      "description": "Every piece works perfectly with all other Magna-Tiles sets you already own.\nBuild detailed creations with standard and 75% smaller micro-tiles.\nChild-friendly magnets let kids",
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvTUFHTkEtVElMRVMtbWljcm9NQUdTLVRyYXZlbC1NYWduZXRpYy1Db25zdHJ1Y3Rpb24tU2V0LVRoZS1PcmlnaW5hbC1NYWduZXRpYy1CdWlsZGluZy1CcmFuZC0yNi1QaWVjZS1UcmF2ZWwtVG95LWZvci1Cb3lzLWFuZC1HaXJscy84NzI3MzczODQ0",
+      "title": "MAGNA-TILES microMAGS Travel Magnetic Construction Set, The Original Magnetic Building Brand, 26 Piece Travel Toy for Boys and Girls",
+      "url": "https://www.walmart.com/ip/MAGNA-TILES-microMAGS-Travel-Magnetic-Construction-Set-The-Original-Magnetic-Building-Brand-26-Piece-Travel-Toy-for-Boys-and-Girls/8727373844",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 19.97,
+        "currency": "USD",
+        "text": "$19.97"
+      },
+      "original_price": null,
+      "rating": 4.7,
+      "review_count": 377,
+      "image_url": "https://i5.walmartimages.com/seo/MAGNA-TILES-microMAGS-Travel-Magnetic-Construction-Set-The-Original-Magnetic-Building-Brand-26-Piece-Travel-Toy-for-Boys-and-Girls_d23b606e-9022-4471-a3c4-3536bc19acea.f0a8e04476dcb5c65dca466e8985025b.jpeg",
+      "availability": "in_stock",
+      "sponsored": false,
+      "price_min": null,
+      "canonical_url": "https://www.walmart.com/ip/8727373844",
+      "seller": {
+        "id": "F55CDC31AB754BB68FE0B39041159D63",
+        "name": "Walmart.com",
+        "type": "official",
+        "url": "https://www.walmart.com"
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [
+        "Save with Walmart plus"
+      ],
+      "promotions": [],
+      "unit_price": {
+        "amount": 19.97,
+        "text": "$19.97/count",
+        "unit": "count"
+      },
+      "additional_offer_count": 2,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Delivery as soon as 9am"
+        },
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Shipping, arrives tomorrow"
+        },
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Pickup as soon as 9am"
+        }
+      ],
+      "description": "For ages 3 and up\nBuild fun 2D and 3D designs with microMAGS, the magnetic building toy that is smaller than traditional Magna-Tiles\nMagna-Tiles combine magnets, science and fun",
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvTUFHTkEtVElMRVMtUmFpbC1SYWNlcnMtMzMtUGllY2UtTWFnbmV0aWMtQ29uc3RydWN0aW9uLVNldC8xNTExODU2NjYzMg",
+      "title": "MAGNA-TILES Rail Racers 33-Piece Magnetic Construction Set",
+      "url": "https://www.walmart.com/ip/MAGNA-TILES-Rail-Racers-33-Piece-Magnetic-Construction-Set/15118566632",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 34.97,
+        "currency": "USD",
+        "text": "$34.97"
+      },
+      "original_price": {
+        "amount": 39.98,
+        "currency": "USD",
+        "text": "$39.98"
+      },
+      "rating": 4.4,
+      "review_count": 209,
+      "image_url": "https://i5.walmartimages.com/seo/MAGNA-TILES-Rail-Racers-33-Piece-Magnetic-Construction-Set_53de7fd7-fa9f-4323-86b2-b63a55455358.673b75dd7dd601742350a965f51bf5c0.png",
+      "availability": "in_stock",
+      "sponsored": false,
+      "price_min": null,
+      "canonical_url": "https://www.walmart.com/ip/15118566632",
+      "seller": {
+        "id": "F55CDC31AB754BB68FE0B39041159D63",
+        "name": "Walmart.com",
+        "type": "official",
+        "url": "https://www.walmart.com"
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [
+        "Rollback",
+        "Save with Walmart plus"
+      ],
+      "promotions": [
+        "Rollback"
+      ],
+      "unit_price": {
+        "amount": 34.97,
+        "text": "$34.97/count",
+        "unit": "count"
+      },
+      "additional_offer_count": 3,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Delivery as soon as 9am"
+        },
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Shipping, arrives today"
+        },
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Pickup as soon as 9am"
+        }
+      ],
+      "description": "For ages 3 and up\nIntroduces STEM concepts like speed, momentum, and problem-solving through hands-on play\nMagna-Tiles combine magnets, science and fun",
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvVGhlLU9yaWdpbmFsLW5ic3AtTUFHTkEtVElMRVMtQ29yYWwtUmVlZi0yNS1QaWVjZS1NYWduZXRpYy1Db25zdHJ1Y3Rpb24tU2V0LzE5NjA3MzUzNzYw",
+      "title": "The Original MAGNA-TILES Coral Reef 25-Piece Magnetic Construction Set",
+      "url": "https://www.walmart.com/ip/The-Original-nbsp-MAGNA-TILES-Coral-Reef-25-Piece-Magnetic-Construction-Set/19607353760",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 27.99,
+        "currency": "USD",
+        "text": "$27.99"
+      },
+      "original_price": {
+        "amount": 39.99,
+        "currency": "USD",
+        "text": "$39.99"
+      },
+      "rating": 4.9,
+      "review_count": 55,
+      "image_url": "https://i5.walmartimages.com/seo/The-Original-nbsp-MAGNA-TILES-Coral-Reef-25-Piece-Magnetic-Construction-Set_5b572dc2-a2c0-46a8-b97c-0480e5210b33.fbd74f9b424579ac4de0bca8f143c71b.jpeg",
+      "availability": "in_stock",
+      "sponsored": false,
+      "price_min": null,
+      "canonical_url": "https://www.walmart.com/ip/19607353760",
+      "seller": {
+        "id": "F55CDC31AB754BB68FE0B39041159D63",
+        "name": "Walmart.com",
+        "type": "official",
+        "url": "https://www.walmart.com"
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [
+        "Save with Walmart plus"
+      ],
+      "promotions": [],
+      "unit_price": null,
+      "additional_offer_count": null,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Shipping, arrives today"
+        }
+      ],
+      "description": "The Original MAGNA-TILES Coral Reef 25-Piece Magnetic Construction Set",
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvUElDQVNTTy1USUxFUy1NYWduZXRpYy1UaWxlcy1mb3ItS2lkcy0xMDFQQy1TVEVNLUJ1aWxkaW5nLUJsb2Nrcy1FZHVjYXRpb25hbC1NYWduZXQtVG95LzkyNDQyMTA4Ng",
+      "title": "PICASSO-TILES Magnetic Tiles for Kids, 101PC STEM Building Blocks Educational Magnet Toy",
+      "url": "https://www.walmart.com/ip/PICASSO-TILES-Magnetic-Tiles-for-Kids-101PC-STEM-Building-Blocks-Educational-Magnet-Toy/924421086",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 35.9,
+        "currency": "USD",
+        "text": "$35.90"
+      },
+      "original_price": {
+        "amount": 39.99,
+        "currency": "USD",
+        "text": "$39.99"
+      },
+      "rating": 4.6,
+      "review_count": 1564,
+      "image_url": "https://i5.walmartimages.com/seo/PICASSO-TILES-Magnetic-Tiles-for-Kids-101PC-STEM-Building-Blocks-Educational-Magnet-Toy_090c8110-3ab7-4518-9bb5-f2f214b28018.22baac0ab0022354ed8a6fa589e557aa.jpeg",
+      "availability": "in_stock",
+      "sponsored": false,
+      "price_min": 15.99,
+      "canonical_url": "https://www.walmart.com/ip/924421086",
+      "seller": {
+        "id": "FBFFCAA691F54C28A66C0AAEC3BF1FFD",
+        "name": "PicassoToys",
+        "type": "marketplace",
+        "url": null
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [
+        "Low stock"
+      ],
+      "promotions": [],
+      "unit_price": null,
+      "additional_offer_count": 1,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": "Free",
+          "text": "Free shipping, arrives in 3+ days"
+        }
+      ],
+      "description": "PicassoTiles 101-pc 3D Clear Color Magnet Building Block Set Construction Toy. PicassoTiles Magnet Building Block Set Construction Toy features a variety of fun and creative shapes to allow unique",
+      "option_names": [
+        "number_of_pieces"
+      ],
+      "variant_count": 2,
+      "variants": [
+        {
+          "available": null,
+          "discount_label": null,
+          "final_price": null,
+          "id": "460647481",
+          "image_url": "https://i5.walmartimages.com/asr/6b600cda-3d8e-4139-80ec-a0ccb8141759.0669f1e6f4addaf38318126920003043.jpeg",
+          "name": "32",
+          "options": {
+            "number_of_pieces": "32"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        },
+        {
+          "available": null,
+          "discount_label": null,
+          "final_price": null,
+          "id": "924421086",
+          "image_url": "https://i5.walmartimages.com/asr/090c8110-3ab7-4518-9bb5-f2f214b28018.22baac0ab0022354ed8a6fa589e557aa.jpeg",
+          "name": "101",
+          "options": {
+            "number_of_pieces": "101"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        }
+      ]
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvTUFHTkEtVElMRVMtQ2FzdGxlLTI1LVBpZWNlLU1hZ25ldGljLUNvbnN0cnVjdGlvbi1TZXQtVGhlLU9SSUdJTkFMLU1hZ25ldGljLUJ1aWxkaW5nLUJyYW5kLzU5ODIwNjk3MTM",
+      "title": "MAGNA-TILES Castle 25-Piece Magnetic Construction Set, The ORIGINAL Magnetic Building Brand",
+      "url": "https://www.walmart.com/ip/MAGNA-TILES-Castle-25-Piece-Magnetic-Construction-Set-The-ORIGINAL-Magnetic-Building-Brand/5982069713",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 39.99,
+        "currency": "USD",
+        "text": "$39.99"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 97,
+      "image_url": "https://i5.walmartimages.com/seo/MAGNA-TILES-Castle-25-Piece-Magnetic-Construction-Set-The-ORIGINAL-Magnetic-Building-Brand_27eeaab3-1fc3-4e30-a52d-77698eabe022.c20908bfc35fe5c22d157d867f9d2b55.jpeg",
+      "availability": "in_stock",
+      "sponsored": false,
+      "price_min": null,
+      "canonical_url": "https://www.walmart.com/ip/5982069713",
+      "seller": {
+        "id": "090071DBAC464B0D842A3AB6E8EA25FE",
+        "name": "MAGNA-TILES",
+        "type": "marketplace",
+        "url": null
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [],
+      "promotions": [],
+      "unit_price": {
+        "amount": 1,
+        "text": "$1.00/ea",
+        "unit": "ea"
+      },
+      "additional_offer_count": 1,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": "Free",
+          "text": "Free shipping, arrives in 3+ days"
+        }
+      ],
+      "description": "MAGNA-TILES Castle 25-Piece Magnetic Construction Set, The ORIGINAL Magnetic Building Brand",
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvTUFHTkEtVElMRVMtQ29tYm8tMjAtUGllY2UtTWFnbmV0aWMtQ29uc3RydWN0aW9uLVNldC10aGUtT3JpZ2luYWwtTWFnbmV0aWMtQnVpbGRpbmctQnJhbmQvNTMxNjE3NjkxNQ",
+      "title": "MAGNA-TILES Combo 20-Piece Magnetic Construction Set, the Original Magnetic Building Brand",
+      "url": "https://www.walmart.com/ip/MAGNA-TILES-Combo-20-Piece-Magnetic-Construction-Set-the-Original-Magnetic-Building-Brand/5316176915",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 19.97,
+        "currency": "USD",
+        "text": "$19.97"
+      },
+      "original_price": null,
+      "rating": 4.7,
+      "review_count": 229,
+      "image_url": "https://i5.walmartimages.com/seo/MAGNA-TILES-Combo-20-Piece-Magnetic-Construction-Set-the-Original-Magnetic-Building-Brand_dc545d65-6afc-4f56-931b-ac5810326055.fc64a02c597ca5174412c4639e06be23.jpeg",
+      "availability": "in_stock",
+      "sponsored": false,
+      "price_min": null,
+      "canonical_url": "https://www.walmart.com/ip/5316176915",
+      "seller": {
+        "id": "F55CDC31AB754BB68FE0B39041159D63",
+        "name": "Walmart.com",
+        "type": "official",
+        "url": "https://www.walmart.com"
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "Magna-Tiles"
+      ],
+      "badges": [
+        "Save with Walmart plus"
+      ],
+      "promotions": [],
+      "unit_price": null,
+      "additional_offer_count": null,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Delivery as soon as 9am"
+        },
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Shipping, arrives today"
+        },
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Pickup as soon as 9am"
+        }
+      ],
+      "description": "MAGNA-TILES Combo 20-Piece Magnetic Construction Set, the Original Magnetic Building Brand",
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvRnVuTWFnaWMtTWFnbmV0aWMtVGlsZXMtUm9hZC1TZXQtTWFnbmV0aWMtQnVpbGRpbmctVGlsZXMtd2l0aC0yLUNhcnMtUHJlc2Nob29sLU1vbnRlc3NvcmktVG95cy1NYWduZXRpYy1CbG9ja3MtR2lmdC1mb3ItMy1ZZWFyLU9sZC1Cb3lzLWFuZC1HaXJscy8xNzQ3MTg2NjcwMg",
+      "title": "FunMagic Magnetic Tiles Road Set, Magnetic Building Tiles with 2 Cars, Preschool Montessori Toys Magnetic Blocks Gift for 3+ Year Old Boys and Girls",
+      "url": "https://www.walmart.com/ip/FunMagic-Magnetic-Tiles-Road-Set-Magnetic-Building-Tiles-with-2-Cars-Preschool-Montessori-Toys-Magnetic-Blocks-Gift-for-3-Year-Old-Boys-and-Girls/17471866702",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 29.99,
+        "currency": "USD",
+        "text": "$29.99"
+      },
+      "original_price": {
+        "amount": 67.78,
+        "currency": "USD",
+        "text": "$67.78"
+      },
+      "rating": 4.7,
+      "review_count": 68,
+      "image_url": "https://i5.walmartimages.com/seo/FunMagic-Magnetic-Tiles-Road-Set-Magnetic-Building-Tiles-with-2-Cars-Preschool-Montessori-Toys-Magnetic-Blocks-Gift-for-3-Year-Old-Boys-and-Girls_c51bf972-1831-4b77-b91f-52aead899b6c.3300ec836eefbb74d6474dbcc5785a0c.jpeg",
+      "availability": "in_stock",
+      "sponsored": false,
+      "price_min": null,
+      "canonical_url": "https://www.walmart.com/ip/17471866702",
+      "seller": {
+        "id": "9B9C9A233BE14CDC950B8634D4ED5C44",
+        "name": "FunMagic Toy",
+        "type": "marketplace",
+        "url": null
+      },
+      "category_path": [
+        "Toys",
+        "Learning Toys",
+        "Montessori Toys"
+      ],
+      "badges": [
+        "Deal",
+        "Save with Walmart plus"
+      ],
+      "promotions": [
+        "Deal"
+      ],
+      "unit_price": null,
+      "additional_offer_count": null,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Shipping, arrives tomorrow"
+        }
+      ],
+      "description": "FunMagic Magnetic Tiles Road Set, Magnetic Building Tiles with 2 Cars, Preschool Montessori Toys Magnetic Blocks Gift for 3+ Year Old Boys and Girls\nFunMagic Magnetic Tiles Road Set,",
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvTUFHTkEtVElMRVMtQ29tYm8tNjItUGllY2UtTWFnbmV0aWMtQ29uc3RydWN0aW9uLVNldC1UaGUtT3JpZ2luYWwtTWFnbmV0aWMtQnVpbGRpbmctQnJhbmQvODc4ODY1NDY4OQ",
+      "title": "MAGNA-TILES Combo 62-Piece Magnetic Construction Set, The Original Magnetic Building Brand",
+      "url": "https://www.walmart.com/ip/MAGNA-TILES-Combo-62-Piece-Magnetic-Construction-Set-The-Original-Magnetic-Building-Brand/8788654689",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 59.95,
+        "currency": "USD",
+        "text": "$59.95"
+      },
+      "original_price": null,
+      "rating": 4.7,
+      "review_count": 59,
+      "image_url": "https://i5.walmartimages.com/seo/MAGNA-TILES-Combo-62-Piece-Magnetic-Construction-Set-The-Original-Magnetic-Building-Brand_4217d95f-a54d-4347-b4fc-4cead91e7e2d.1f3ecb1e5d676ec8e3e202a0ceadf1c3.jpeg",
+      "availability": "in_stock",
+      "sponsored": false,
+      "price_min": null,
+      "canonical_url": "https://www.walmart.com/ip/8788654689",
+      "seller": {
+        "id": "CEEC10174EC2467D9004A3E79D5D7D15",
+        "name": "Kaplan Early Learning",
+        "type": "marketplace",
+        "url": null
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [
+        "Only 8 left"
+      ],
+      "promotions": [],
+      "unit_price": null,
+      "additional_offer_count": 1,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": "Free",
+          "text": "Free shipping, arrives in 3+ days"
+        }
+      ],
+      "description": "MAGNA-TILES Combo 62-Piece Magnetic Construction Set, The Original Magnetic Building Brand",
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvTUFHTkEtVElMRVMtRG93bmhpbGwtRHVvLTQwLVBpZWNlLU1hZ25ldGljLUNvbnN0cnVjdGlvbi1TZXQtQWdlcy0zLzUwNDM5NzA1OTA",
+      "title": "MAGNA-TILES Downhill Duo 40-Piece Magnetic Construction Set, Ages 3+",
+      "url": "https://www.walmart.com/ip/MAGNA-TILES-Downhill-Duo-40-Piece-Magnetic-Construction-Set-Ages-3/5043970590",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 69.97,
+        "currency": "USD",
+        "text": "$69.97"
+      },
+      "original_price": null,
+      "rating": 4.5,
+      "review_count": 79,
+      "image_url": "https://i5.walmartimages.com/seo/MAGNA-TILES-Downhill-Duo-40-Piece-Magnetic-Construction-Set-Ages-3_b45ef020-9cf4-467c-9c18-330fda8ba479.14494359a56e88e72b4ac3117ac2e464.jpeg",
+      "availability": "in_stock",
+      "sponsored": false,
+      "price_min": null,
+      "canonical_url": "https://www.walmart.com/ip/5043970590",
+      "seller": {
+        "id": "F55CDC31AB754BB68FE0B39041159D63",
+        "name": "Walmart.com",
+        "type": "official",
+        "url": "https://www.walmart.com"
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [
+        "Save with Walmart plus"
+      ],
+      "promotions": [],
+      "unit_price": null,
+      "additional_offer_count": 3,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": "Free",
+          "text": "Free shipping, arrives tomorrow"
+        }
+      ],
+      "description": "Whats Included: 40 magnetic pieces, 4 Ramps, 2 Vehicles (Green and Purple), 2 Figures (Green and Purple), 6 Road Squares, 2 Finish Line Rectangles and 24 Squares\nChild-led way to introduce",
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvTUFHTkEtVElMRVMtRmFybS1BbmltYWxzLTI1LVBpZWNlLU1hZ25ldGljLUNvbnN0cnVjdGlvbi1TZXQtVGhlLU9SSUdJTkFMLU1hZ25ldGljLUJ1aWxkaW5nLUJyYW5kLzExNTEzMzYxMDA",
+      "title": "MAGNA-TILES Farm Animals 25-Piece Magnetic Construction Set, The ORIGINAL Magnetic Building Brand",
+      "url": "https://www.walmart.com/ip/MAGNA-TILES-Farm-Animals-25-Piece-Magnetic-Construction-Set-The-ORIGINAL-Magnetic-Building-Brand/1151336100",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 42.95,
+        "currency": "USD",
+        "text": "$42.95"
+      },
+      "original_price": null,
+      "rating": 4.9,
+      "review_count": 49,
+      "image_url": "https://i5.walmartimages.com/seo/MAGNA-TILES-Farm-Animals-25-Piece-Magnetic-Construction-Set-The-ORIGINAL-Magnetic-Building-Brand_5f58db15-c2ca-4c83-963b-b83a45df3928.2a38b987896853f05140dee9d2456996.png",
+      "availability": "in_stock",
+      "sponsored": false,
+      "price_min": null,
+      "canonical_url": "https://www.walmart.com/ip/1151336100",
+      "seller": {
+        "id": "CEEC10174EC2467D9004A3E79D5D7D15",
+        "name": "Kaplan Early Learning",
+        "type": "marketplace",
+        "url": null
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [],
+      "promotions": [],
+      "unit_price": {
+        "amount": 42.95,
+        "text": "$42.95/lb",
+        "unit": "lb"
+      },
+      "additional_offer_count": 1,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": "Free",
+          "text": "Free shipping, arrives in 3+ days"
+        }
+      ],
+      "description": "What Makes It Unique: Four, magnetic farm animal friends and the first-ever magnetic fence!\nIncluded Animals: Horse, Chicken, Pig and Cow to promote imaginative play.\nCompatible:",
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvTUFHTkEtVElMRVMtRG9nLUhvdXNlLTEzLVBpZWNlLU1hZ25ldGljLUNvbnN0cnVjdGlvbi1TZXQtVGhlLU9yaWdpbmFsLU1hZ25ldGljLUJ1aWxkaW5nLUJyYW5kLzE1MTc1NTE4MTE3",
+      "title": "MAGNA-TILES Dog House 13-Piece Magnetic Construction Set, The Original Magnetic Building Brand",
+      "url": "https://www.walmart.com/ip/MAGNA-TILES-Dog-House-13-Piece-Magnetic-Construction-Set-The-Original-Magnetic-Building-Brand/15175518117",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 17.97,
+        "currency": "USD",
+        "text": "$17.97"
+      },
+      "original_price": null,
+      "rating": 4.6,
+      "review_count": 97,
+      "image_url": "https://i5.walmartimages.com/seo/MAGNA-TILES-Dog-House-13-Piece-Magnetic-Construction-Set-The-Original-Magnetic-Building-Brand_9c970803-f49b-4ac6-976b-1e9139cbed8e.21c741b8629c13281cb72d19c18329eb.png",
+      "availability": "in_stock",
+      "sponsored": false,
+      "price_min": null,
+      "canonical_url": "https://www.walmart.com/ip/15175518117",
+      "seller": {
+        "id": "F55CDC31AB754BB68FE0B39041159D63",
+        "name": "Walmart.com",
+        "type": "official",
+        "url": "https://www.walmart.com"
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [
+        "Save with Walmart plus"
+      ],
+      "promotions": [],
+      "unit_price": {
+        "amount": 17.97,
+        "text": "$17.97/count",
+        "unit": "count"
+      },
+      "additional_offer_count": null,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Delivery as soon as 9am"
+        },
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Shipping, arrives today"
+        },
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Pickup as soon as 9am"
+        }
+      ],
+      "description": "Whats Included: 13 magnetic pieces, including a unique Dog figure and arch windows\nWhat Makes It Unique: The MAGNA-TILES Dog House 13-Piece Set is uniquely designed with microMAGS pieces",
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvTUFHTkEtVElMRVMtUmFpbC1SYWNlcnMtOC1QaWVjZS1SYWlsLVBhY2stVGhlLU9yaWdpbmFsLU1hZ25ldGljLUJ1aWxkaW5nLUJyYW5kLzE5MTQ2MDU1NjQw",
+      "title": "MAGNA-TILES Rail Racers 8-Piece Rail Pack, The Original Magnetic Building Brand",
+      "url": "https://www.walmart.com/ip/MAGNA-TILES-Rail-Racers-8-Piece-Rail-Pack-The-Original-Magnetic-Building-Brand/19146055640",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 24.99,
+        "currency": "USD",
+        "text": "$24.99"
+      },
+      "original_price": null,
+      "rating": 4.3,
+      "review_count": 86,
+      "image_url": "https://i5.walmartimages.com/seo/MAGNA-TILES-Rail-Racers-8-Piece-Rail-Pack-The-Original-Magnetic-Building-Brand_1de4602b-e139-4789-a4e9-627900204569.35ae704299b42db33f2870e56e8a7a74.jpeg",
+      "availability": "in_stock",
+      "sponsored": false,
+      "price_min": null,
+      "canonical_url": "https://www.walmart.com/ip/19146055640",
+      "seller": {
+        "id": "090071DBAC464B0D842A3AB6E8EA25FE",
+        "name": "MAGNA-TILES",
+        "type": "marketplace",
+        "url": null
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [
+        "100+ bought since yesterday"
+      ],
+      "promotions": [],
+      "unit_price": null,
+      "additional_offer_count": null,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": "Free",
+          "text": "Free shipping, arrives in 3+ days"
+        }
+      ],
+      "description": "8 patent-pending clear magnetic rails\nWhat Makes It Unique: Designed as an expansion pack for MAGNA-TILES Rail Racers sets, the Rail Pack empowers kids to push boundaries, build bigger",
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvVGhlLU9yaWdpbmFsLU1BR05BLVRJTEVTLW1pY3JvTUFHUy1DdWJlLVBhY2stOS1QaWVjZS1NYWduZXRpYy1Db25zdHJ1Y3Rpb24tU2V0LzE5Njk1NjYxOTIz",
+      "title": "The Original MAGNA-TILES microMAGS Cubes 9-Piece Magnetic Construction Set",
+      "url": "https://www.walmart.com/ip/The-Original-MAGNA-TILES-microMAGS-Cube-Pack-9-Piece-Magnetic-Construction-Set/19695661923",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 13.99,
+        "currency": "USD",
+        "text": "$13.99"
+      },
+      "original_price": {
+        "amount": 18,
+        "currency": "USD",
+        "text": "$18.00"
+      },
+      "rating": 4.7,
+      "review_count": 43,
+      "image_url": "https://i5.walmartimages.com/seo/The-Original-MAGNA-TILES-microMAGS-Cube-Pack-9-Piece-Magnetic-Construction-Set_5c53cad5-0941-4148-81bf-a9cd31e59f37.4673780a373edf8e3edff87277287226.jpeg",
+      "availability": "in_stock",
+      "sponsored": false,
+      "price_min": null,
+      "canonical_url": "https://www.walmart.com/ip/19695661923",
+      "seller": {
+        "id": "F55CDC31AB754BB68FE0B39041159D63",
+        "name": "Walmart.com",
+        "type": "official",
+        "url": "https://www.walmart.com"
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [
+        "Save with Walmart plus"
+      ],
+      "promotions": [],
+      "unit_price": null,
+      "additional_offer_count": 3,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Shipping, arrives today"
+        }
+      ],
+      "description": "What's Included: 9 microMAGS Cubes in assorted colors and a storage case\nWhat Makes It Unique: The MAGNA-TILES microMAGS Cubes features 8 magnets per cube, delivering strong connections,",
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvV29uZGVyU3RvbmUtTWFnbmV0aWMtVGlsZXMtTWFnbmV0aWMtQnVpbGRpbmctQmxvY2tzLWZvci1LaWRzLUVkdWNhdGlvbmFsLVNURU0tQ29uc3RydWN0aW9uLVRveXMtZm9yLUJveXMtR2lybHMtQWdlcy0zLTkvMjAyMjQzMTE5MjI",
+      "title": "WonderStone Magnetic Tiles, Magnetic Building Blocks for Kids, Educational STEM Construction Toys for Boys & Girls Ages 3-9",
+      "url": "https://www.walmart.com/ip/WonderStone-Magnetic-Tiles-Magnetic-Building-Blocks-for-Kids-Educational-STEM-Construction-Toys-for-Boys-Girls-Ages-3-9/20224311922",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 14.99,
+        "currency": "USD",
+        "text": "$14.99"
+      },
+      "original_price": {
+        "amount": 29.96,
+        "currency": "USD",
+        "text": "$29.96"
+      },
+      "rating": 3.7,
+      "review_count": 87,
+      "image_url": "https://i5.walmartimages.com/seo/WonderStone-Magnetic-Tiles-Magnetic-Building-Blocks-for-Kids-Educational-STEM-Construction-Toys-for-Boys-Girls-Ages-3-9_98067845-f4de-4f30-9a53-015e0b2948ea.4b3bdb1d226e5e8f895aa8a403e42348.jpeg",
+      "availability": "in_stock",
+      "sponsored": false,
+      "price_min": 14.99,
+      "canonical_url": "https://www.walmart.com/ip/20224311922",
+      "seller": {
+        "id": "7D51E3B3DD40442482E30FEB47CACE9C",
+        "name": "Wonder Stone Toys",
+        "type": "marketplace",
+        "url": null
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [
+        "Deal",
+        "Save with Walmart plus"
+      ],
+      "promotions": [
+        "Deal"
+      ],
+      "unit_price": null,
+      "additional_offer_count": 4,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Shipping, arrives tomorrow"
+        }
+      ],
+      "description": "Upgraded Magnetic Tiles SetWonderStone 100 PCS Magnetic Building Tiles Set comes with a storage bag , a creative idea booklet and 2 small cars. It includes a variety of shapes and rainbow colors,",
+      "option_names": [
+        "character"
+      ],
+      "variant_count": 3,
+      "variants": [
+        {
+          "available": null,
+          "discount_label": null,
+          "final_price": null,
+          "id": "20219963531",
+          "image_url": "https://i5.walmartimages.com/asr/3a1c1704-45fe-48c9-8270-04a8599df5b7.f529bc97d8083f49a0b6bcd453f2cf5c.jpeg",
+          "name": "Candy",
+          "options": {
+            "character": "Candy"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        },
+        {
+          "available": null,
+          "discount_label": null,
+          "final_price": null,
+          "id": "20238704103",
+          "image_url": "https://i5.walmartimages.com/asr/f3876f24-c7c4-4ee9-b8fe-8dd331e991fc.1ce13b1f3189d8b3714603772bd918b9.jpeg",
+          "name": "Nature",
+          "options": {
+            "character": "Nature"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        },
+        {
+          "available": null,
+          "discount_label": null,
+          "final_price": null,
+          "id": "20219863553",
+          "image_url": "https://i5.walmartimages.com/asr/4f15607c-e8d8-4bfe-8968-6f1f608b5f03.8495918bad82663d75e4ab786b2e99bb.jpeg",
+          "name": "Rainbow",
+          "options": {
+            "character": "Rainbow"
+          },
+          "price_before_discount": null,
+          "sku": null,
+          "stock": null
+        }
+      ]
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvTUFHTkEtVElMRVMtRmlyZS1SZXNjdWUtMjctUGllY2UtTWFnbmV0aWMtQ29uc3RydWN0aW9uLVNldC1UaGUtT3JpZ2luYWwtTWFnbmV0aWMtQnVpbGRpbmctQnJhbmQvMTUxMzk2MjQyNzE",
+      "title": "MAGNA-TILES Fire Rescue 27-Piece Magnetic Construction Set, The Original Magnetic Building Brand",
+      "url": "https://www.walmart.com/ip/MAGNA-TILES-Fire-Rescue-27-Piece-Magnetic-Construction-Set-The-Original-Magnetic-Building-Brand/15139624271",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 39.99,
+        "currency": "USD",
+        "text": "$39.99"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 72,
+      "image_url": "https://i5.walmartimages.com/seo/MAGNA-TILES-Fire-Rescue-27-Piece-Magnetic-Construction-Set-The-Original-Magnetic-Building-Brand_a921d673-8028-45c0-89b7-0eb3772f6695.a3ee627cbc72f4a027f62daab350a52c.png",
+      "availability": "in_stock",
+      "sponsored": false,
+      "price_min": null,
+      "canonical_url": "https://www.walmart.com/ip/15139624271",
+      "seller": {
+        "id": "090071DBAC464B0D842A3AB6E8EA25FE",
+        "name": "MAGNA-TILES",
+        "type": "marketplace",
+        "url": null
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [],
+      "promotions": [],
+      "unit_price": null,
+      "additional_offer_count": null,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": "Free",
+          "text": "Free shipping, arrives in 3+ days"
+        }
+      ],
+      "description": "MAGNA-TILES Fire Rescue 27-Piece Magnetic Construction Set, The Original Magnetic Building Brand",
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvVGhlLU9yaWdpbmFsLU1BR05BLVRJTEVTLVVuZGVyc2VhLUFkdmVudHVyZS01OC1QaWVjZS1NYWduZXRpYy1Db25zdHJ1Y3Rpb24tU2V0LzE5NjQxMzA1NTYz",
+      "title": "The Original MAGNA-TILES Undersea Adventure 58-Piece Magnetic Construction Set",
+      "url": "https://www.walmart.com/ip/The-Original-MAGNA-TILES-Undersea-Adventure-58-Piece-Magnetic-Construction-Set/19641305563",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 89.99,
+        "currency": "USD",
+        "text": "$89.99"
+      },
+      "original_price": null,
+      "rating": 4.9,
+      "review_count": 20,
+      "image_url": "https://i5.walmartimages.com/seo/The-Original-MAGNA-TILES-Undersea-Adventure-58-Piece-Magnetic-Construction-Set_8cfa7ddd-9aaf-4d66-875f-0c432e9d1d7e.5452b87cf3949e4ef98ab2992f927ea9.jpeg",
+      "availability": "in_stock",
+      "sponsored": false,
+      "price_min": null,
+      "canonical_url": "https://www.walmart.com/ip/19641305563",
+      "seller": {
+        "id": "090071DBAC464B0D842A3AB6E8EA25FE",
+        "name": "MAGNA-TILES",
+        "type": "marketplace",
+        "url": null
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [],
+      "promotions": [],
+      "unit_price": null,
+      "additional_offer_count": null,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": "Free",
+          "text": "Free shipping, arrives in 3+ days"
+        }
+      ],
+      "description": "What's Included: 58 magnetic pieces, including an XL baseplate, quarter domes and quarter arcs for building pod-like structures, teal straight and curved slides, trapdoor tiles, new sensory tiles,",
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvTUFHTkEtVElMRVMtMzItUGllY2UtQ2xlYXItQ29sb3JzLVNldC1UaGUtT3JpZ2luYWwtQXdhcmQtV2lubmluZy1NYWduZXRpYy1CdWlsZGluZy1UaWxlcy81MDYxODEwOA",
+      "title": "MAGNA-TILES 32-Piece Clear Colors Set, The Original Award-Winning Magnetic Building Tiles",
+      "url": "https://www.walmart.com/ip/MAGNA-TILES-32-Piece-Clear-Colors-Set-The-Original-Award-Winning-Magnetic-Building-Tiles/50618108",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 47,
+        "currency": "USD",
+        "text": "$47.00"
+      },
+      "original_price": null,
+      "rating": 4.9,
+      "review_count": 156,
+      "image_url": "https://i5.walmartimages.com/seo/MAGNA-TILES-32-Piece-Clear-Colors-Set-The-Original-Award-Winning-Magnetic-Building-Tiles_2ffc895a-2414-4b91-a8a1-6434f0edb1a9.5c2ab0f4db07df66d570f3adb85c56c0.png",
+      "availability": "in_stock",
+      "sponsored": false,
+      "price_min": null,
+      "canonical_url": "https://www.walmart.com/ip/50618108",
+      "seller": {
+        "id": "D536DEA454A0474AB75AD20DAEF05446",
+        "name": "sjtime inc",
+        "type": "marketplace",
+        "url": null
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [],
+      "promotions": [],
+      "unit_price": null,
+      "additional_offer_count": 3,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": "Free",
+          "text": "Free shipping, arrives in 3+ days"
+        }
+      ],
+      "description": "The original 3D magnetic building sets",
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    }
+  ],
+  "sponsored": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvTWFnbmV0aWMtVGlsZXMtZm9yLUtpZHMtRWR1Y2F0aW9uYWwtTWFnbmV0aWMtQnVpbGRpbmctQmxvY2tzLWZvci1Cb3lzLUdpcmxzLVNURU0tUHJlc2Nob29sLUtpZGVyZ2FydGVuLUxlYXJuaW5nLVRveXMvNTMwNjY0OTExMw",
+      "title": "Magnetic Tiles for Kids,Educational Magnetic Building Blocks for Boys Girls, STEM Preschool Kidergarten Learning Toys",
+      "url": "https://www.walmart.com/ip/Magnetic-Tiles-for-Kids-Educational-Magnetic-Building-Blocks-for-Boys-Girls-STEM-Preschool-Kidergarten-Learning-Toys/5306649113",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 14.99,
+        "currency": "USD",
+        "text": "$14.99"
+      },
+      "original_price": {
+        "amount": 37.78,
+        "currency": "USD",
+        "text": "$37.78"
+      },
+      "rating": 4.6,
+      "review_count": 6726,
+      "image_url": "https://i5.walmartimages.com/seo/Magnetic-Tiles-for-Kids-Educational-Magnetic-Building-Blocks-for-Boys-Girls-STEM-Preschool-Kidergarten-Learning-Toys_ffd0d43d-91a5-4aef-ba1f-3ecfa9c54859.409085d7abebe036d1670846e8987b68.jpeg",
+      "availability": "in_stock",
+      "sponsored": true,
+      "price_min": 14.99,
+      "canonical_url": "https://www.walmart.com/ip/5306649113",
+      "seller": {
+        "id": "9B9C9A233BE14CDC950B8634D4ED5C44",
+        "name": "FunMagic Toy",
+        "type": "marketplace",
+        "url": null
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [
+        "Deal",
+        "Save with Walmart plus"
+      ],
+      "promotions": [
+        "Deal"
+      ],
+      "unit_price": null,
+      "additional_offer_count": null,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Shipping, arrives in 3+ days"
+        }
+      ],
+      "description": null,
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvRnVuTWFnaWMtTWFnbmV0aWMtVGlsZXMtNjBwY3MtTWFnbmV0aWMtQmxvY2tzLUtpZHMtTWFnbmV0LUJ1aWxkaW5nLVNldC1TVEVNLVNlbnNvcnktRWR1Y2F0aW9uYWwtVG95cy1HaWZ0LVRvZGRsZXJzLUtpZHMtMy00LTUtNi03LTgtOS1ZZWFyLU9sZC8xMTY1NzU1NTA2Ng",
+      "title": "FunMagic Magnetic Tiles, 60pcs Magnetic Blocks for Kids, Magnet Building Set,STEM Sensory Educational Toys Gift for Toddlers Kids 3 4 5 6 7 8 Year Old",
+      "url": "https://www.walmart.com/ip/FunMagic-Magnetic-Tiles-60pcs-Magnetic-Blocks-Kids-Magnet-Building-Set-STEM-Sensory-Educational-Toys-Gift-Toddlers-Kids-3-4-5-6-7-8-9-Year-Old/11657555066",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 22.99,
+        "currency": "USD",
+        "text": "$22.99"
+      },
+      "original_price": {
+        "amount": 51.78,
+        "currency": "USD",
+        "text": "$51.78"
+      },
+      "rating": 4.7,
+      "review_count": 170,
+      "image_url": "https://i5.walmartimages.com/seo/FunMagic-Magnetic-Tiles-60pcs-Magnetic-Blocks-Kids-Magnet-Building-Set-STEM-Sensory-Educational-Toys-Gift-Toddlers-Kids-3-4-5-6-7-8-9-Year-Old_7b2fd32b-64f1-43b4-8bde-cb138d3cef8f.a49d96797958352d764f0ef5cbb837f0.jpeg",
+      "availability": "in_stock",
+      "sponsored": true,
+      "price_min": 22.99,
+      "canonical_url": "https://www.walmart.com/ip/11657555066",
+      "seller": {
+        "id": "9B9C9A233BE14CDC950B8634D4ED5C44",
+        "name": "FunMagic Toy",
+        "type": "marketplace",
+        "url": null
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [
+        "Deal",
+        "Save with Walmart plus"
+      ],
+      "promotions": [
+        "Deal"
+      ],
+      "unit_price": null,
+      "additional_offer_count": null,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Shipping, arrives tomorrow"
+        }
+      ],
+      "description": null,
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvRnVuTWFnaWMtTWFnbmV0aWMtVGlsZXMtQnVpbGRpbmctU2V0LVNwYWNlLVRoZW1lLU1hZ25ldC1CbG9ja3MtTWFnbmV0aWMtQ2FyLVNURU0tRWR1Y2F0aW9uYWwtUHJldGVuZC1QbGF5LVRveS1HaWZ0LUtpZHMtQm95cy1HaXJscy1BZ2VzLTMvMjA1NzEwMTUzODc",
+      "title": "FunMagic Magnetic Tiles Building Set , Space Theme Magnet Blocks with Astronaut and Magnetic Car, STEM Educational Toy Gift for Kids Ages 3+",
+      "url": "https://www.walmart.com/ip/FunMagic-Magnetic-Tiles-Building-Set-Space-Theme-Magnet-Blocks-Magnetic-Car-STEM-Educational-Pretend-Play-Toy-Gift-Kids-Boys-Girls-Ages-3/20571015387",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 35.99,
+        "currency": "USD",
+        "text": "$35.99"
+      },
+      "original_price": {
+        "amount": 71.97,
+        "currency": "USD",
+        "text": "$71.97"
+      },
+      "rating": 5,
+      "review_count": 30,
+      "image_url": "https://i5.walmartimages.com/seo/FunMagic-Magnetic-Tiles-Building-Set-Space-Theme-Magnet-Blocks-Magnetic-Car-STEM-Educational-Pretend-Play-Toy-Gift-Kids-Boys-Girls-Ages-3_6537277e-8446-4a85-aa58-04a3bf6602cd.9997326cf83e8a9292660135c18b753c.jpeg",
+      "availability": "in_stock",
+      "sponsored": true,
+      "price_min": null,
+      "canonical_url": "https://www.walmart.com/ip/20571015387",
+      "seller": {
+        "id": "4A836485DDA248BD9461A3775AC06FFF",
+        "name": "DATA SPRING TECHNOLOGY LIMITED",
+        "type": "marketplace",
+        "url": null
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [
+        "Save with Walmart plus"
+      ],
+      "promotions": [],
+      "unit_price": null,
+      "additional_offer_count": null,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": "Free",
+          "text": "Free shipping, arrives tomorrow"
+        }
+      ],
+      "description": null,
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvTmVvZm9ybWVycy05Ni1QaWVjZS1NYWduZXRpYy1UaWxlcy0zRC1CdWlsZGluZy1CbG9ja3MtS2lkcy81MzQ4NzQ2OTQ1",
+      "title": "Neoformers 96-Piece Magnetic Tiles 3D Building Blocks (Kids)",
+      "url": "https://www.walmart.com/ip/Neoformers-96-Piece-Magnetic-Tiles-3D-Building-Blocks-Kids/5348746945",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 29.99,
+        "currency": "USD",
+        "text": "$29.99"
+      },
+      "original_price": null,
+      "rating": 4.4,
+      "review_count": 268,
+      "image_url": "https://i5.walmartimages.com/seo/Neoformers-96-Piece-Magnetic-Tiles-3D-Building-Blocks-Kids_0c4ca422-8eaa-41ae-bada-2c14a7422101.2692297408ace770b1482f96cc704449.jpeg",
+      "availability": "in_stock",
+      "sponsored": true,
+      "price_min": 15.99,
+      "canonical_url": "https://www.walmart.com/ip/5348746945",
+      "seller": {
+        "id": "A6CBC5031A534E68923DEC5A67C5840F",
+        "name": "Ningbo Beiliqi Information",
+        "type": "marketplace",
+        "url": null
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [
+        "Save with Walmart plus"
+      ],
+      "promotions": [],
+      "unit_price": null,
+      "additional_offer_count": null,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": null,
+          "text": "Shipping, arrives in 3+ days"
+        }
+      ],
+      "description": null,
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvRnVuTWFnaWMtTWFnbmV0aWMtVGlsZXMtRWR1Y2F0aW9uYWwtU1RFTS1NYWduZXRpYy1CbG9ja3MtQ3JlYXRpdmUtRW5naW5lZXJpbmctQnVpbGRpbmctVG95cy1mb3ItVG9kZGxlcnMtS2lkcy0zLTgvMjA1NzkyNTIzNTY",
+      "title": "FunMagic Construction Magnetic Tiles, Educational STEM Magnetic Blocks With Worker Figures, Creative Engineering Building Toys for Toddlers & Kids 3-8",
+      "url": "https://www.walmart.com/ip/FunMagic-Magnetic-Tiles-Educational-STEM-Magnetic-Blocks-Creative-Engineering-Building-Toys-for-Toddlers-Kids-3-8/20579252356",
+      "shop": "walmart.com",
+      "price": {
+        "amount": 35.99,
+        "currency": "USD",
+        "text": "$35.99"
+      },
+      "original_price": {
+        "amount": 71.97,
+        "currency": "USD",
+        "text": "$71.97"
+      },
+      "rating": 4.9,
+      "review_count": 31,
+      "image_url": "https://i5.walmartimages.com/seo/FunMagic-Magnetic-Tiles-Educational-STEM-Magnetic-Blocks-Creative-Engineering-Building-Toys-for-Toddlers-Kids-3-8_9452768a-b78d-42e3-b411-771566f9532b.efd78c8e0bf80324f394e222bea71275.jpeg",
+      "availability": "in_stock",
+      "sponsored": true,
+      "price_min": null,
+      "canonical_url": "https://www.walmart.com/ip/20579252356",
+      "seller": {
+        "id": "4A836485DDA248BD9461A3775AC06FFF",
+        "name": "DATA SPRING TECHNOLOGY LIMITED",
+        "type": "marketplace",
+        "url": null
+      },
+      "category_path": [
+        "Toys",
+        "Building Sets & Blocks",
+        "Magnetic Toys",
+        "All Magnetic Toys"
+      ],
+      "badges": [
+        "Save with Walmart plus"
+      ],
+      "promotions": [],
+      "unit_price": null,
+      "additional_offer_count": null,
+      "delivery": [
+        {
+          "condition": null,
+          "date": null,
+          "price": "Free",
+          "text": "Free shipping, arrives tomorrow"
+        }
+      ],
+      "description": null,
+      "option_names": [],
+      "variant_count": 0,
+      "variants": []
+    }
+  ],
+  "search": {
+    "total_results": 143,
+    "page": 1,
+    "max_page": 5,
+    "filters": [
+      {
+        "name": "Suggested",
+        "type": "suggested",
+        "min": null,
+        "max": null,
+        "values": [
+          {
+            "name": "2 to 4 Years",
+            "count": null
+          },
+          {
+            "name": "5 to 7 Years",
+            "count": null
+          },
+          {
+            "name": "8 to 11 Years",
+            "count": null
+          },
+          {
+            "name": "Tween",
+            "count": null
+          },
+          {
+            "name": "12 to 24 Months",
+            "count": null
+          },
+          {
+            "name": "Minnie Mouse",
+            "count": null
+          },
+          {
+            "name": "Disney Pixar Cars",
+            "count": null
+          }
+        ]
+      },
+      {
+        "name": "Age",
+        "type": "age_range_general",
+        "min": null,
+        "max": null,
+        "values": [
+          {
+            "name": "0 to 12 Months",
+            "count": null
+          },
+          {
+            "name": "12 to 24 Months",
+            "count": null
+          },
+          {
+            "name": "2 to 4 Years",
+            "count": null
+          },
+          {
+            "name": "5 to 7 Years",
+            "count": null
+          },
+          {
+            "name": "8 to 11 Years",
+            "count": null
+          },
+          {
+            "name": "12 Years & Up",
+            "count": null
+          },
+          {
+            "name": "4 & Under",
+            "count": null
+          }
+        ]
+      },
+      {
+        "name": "Brand",
+        "type": "brand",
+        "min": null,
+        "max": null,
+        "values": [
+          {
+            "name": "MAGNA-TILES",
+            "count": null
+          },
+          {
+            "name": "Wonderstone",
+            "count": null
+          },
+          {
+            "name": "Tytan",
+            "count": null
+          },
+          {
+            "name": "Best Choice Products",
+            "count": null
+          },
+          {
+            "name": "OROLIVING",
+            "count": null
+          },
+          {
+            "name": "Neoformers",
+            "count": null
+          },
+          {
+            "name": "KWANITHINK",
+            "count": null
+          },
+          {
+            "name": "Toy Life",
+            "count": null
+          },
+          {
+            "name": "BEEPRINCESS",
+            "count": null
+          },
+          {
+            "name": "Lucky Doug",
+            "count": null
+          },
+          {
+            "name": "Wideland",
+            "count": null
+          },
+          {
+            "name": "Adofi",
+            "count": null
+          },
+          {
+            "name": "GZXIHTZ",
+            "count": null
+          },
+          {
+            "name": "Mag Genius",
+            "count": null
+          },
+          {
+            "name": "Ravensburger",
+            "count": null
+          },
+          {
+            "name": "Magblock",
+            "count": null
+          },
+          {
+            "name": "Little Pi",
+            "count": null
+          },
+          {
+            "name": "CreateOn",
+            "count": null
+          },
+          {
+            "name": "Generic",
+            "count": null
+          },
+          {
+            "name": "Manss",
+            "count": null
+          },
+          {
+            "name": "Pandatop",
+            "count": null
+          },
+          {
+            "name": "EverPlay",
+            "count": null
+          },
+          {
+            "name": "Agelkvoy",
+            "count": null
+          },
+          {
+            "name": "AURA PLAYY",
+            "count": null
+          },
+          {
+            "name": "Fun Express",
+            "count": null
+          },
+          {
+            "name": "Jocossol",
+            "count": null
+          },
+          {
+            "name": "MODANU",
+            "count": null
+          },
+          {
+            "name": "TRIANI",
+            "count": null
+          },
+          {
+            "name": "beefunni",
+            "count": null
+          },
+          {
+            "name": "Bella Globe",
+            "count": null
+          },
+          {
+            "name": "BMAG",
+            "count": null
+          },
+          {
+            "name": "BUBUQE",
+            "count": null
+          },
+          {
+            "name": "Click N' Play",
+            "count": null
+          },
+          {
+            "name": "CYFW",
+            "count": null
+          },
+          {
+            "name": "Excellerations",
+            "count": null
+          },
+          {
+            "name": "GoXteam",
+            "count": null
+          },
+          {
+            "name": "Hotel Elves",
+            "count": null
+          },
+          {
+            "name": "iHaHa",
+            "count": null
+          },
+          {
+            "name": "Jasonwell",
+            "count": null
+          },
+          {
+            "name": "KFFKFF",
+            "count": null
+          },
+          {
+            "name": "Laenfoky",
+            "count": null
+          },
+          {
+            "name": "Liltom",
+            "count": null
+          },
+          {
+            "name": "Magformers",
+            "count": null
+          },
+          {
+            "name": "Magical Magnet",
+            "count": null
+          },
+          {
+            "name": "Magleo",
+            "count": null
+          },
+          {
+            "name": "MAGZ",
+            "count": null
+          },
+          {
+            "name": "People Blocks",
+            "count": null
+          },
+          {
+            "name": "Playbees",
+            "count": null
+          },
+          {
+            "name": "Playmags",
+            "count": null
+          },
+          {
+            "name": "Shape Mags",
+            "count": null
+          },
+          {
+            "name": "Smart Pockets",
+            "count": null
+          },
+          {
+            "name": "TEAMD",
+            "count": null
+          },
+          {
+            "name": "Tinamiri Supermag",
+            "count": null
+          },
+          {
+            "name": "Topboutique",
+            "count": null
+          },
+          {
+            "name": "UQN",
+            "count": null
+          },
+          {
+            "name": "Urban Toys",
+            "count": null
+          },
+          {
+            "name": "UREC",
+            "count": null
+          },
+          {
+            "name": "Zunammy",
+            "count": null
+          }
+        ]
+      },
+      {
+        "name": "Customer Rating",
+        "type": "customer_rating_range_facet_new_filter_v0",
+        "min": null,
+        "max": null,
+        "values": [
+          {
+            "name": "4 - 5 Stars",
+            "count": null
+          },
+          {
+            "name": "3 - 3.9 Stars",
+            "count": null
+          }
+        ]
+      },
+      {
+        "name": "Character",
+        "type": "character",
+        "min": null,
+        "max": null,
+        "values": [
+          {
+            "name": "Big Bird",
+            "count": null
+          },
+          {
+            "name": "Toy Story",
+            "count": null
+          }
+        ]
+      },
+      {
+        "name": "Price",
+        "type": "price",
+        "min": 0,
+        "max": 120,
+        "values": []
+      },
+      {
+        "name": "Lifestage",
+        "type": "age_group",
+        "min": null,
+        "max": null,
+        "values": [
+          {
+            "name": "Infant",
+            "count": null
+          },
+          {
+            "name": "Toddler",
+            "count": null
+          },
+          {
+            "name": "Child",
+            "count": null
+          },
+          {
+            "name": "Tween",
+            "count": null
+          },
+          {
+            "name": "Teen",
+            "count": null
+          },
+          {
+            "name": "Adult",
+            "count": null
+          },
+          {
+            "name": "Senior",
+            "count": null
+          }
+        ]
+      },
+      {
+        "name": "Piece Count",
+        "type": "piece_count_office",
+        "min": null,
+        "max": null,
+        "values": [
+          {
+            "name": "1 - 10",
+            "count": null
+          },
+          {
+            "name": "11 - 25",
+            "count": null
+          },
+          {
+            "name": "26 - 50",
+            "count": null
+          },
+          {
+            "name": "51 - 100",
+            "count": null
+          },
+          {
+            "name": "101 - 200",
+            "count": null
+          },
+          {
+            "name": "201 - 300",
+            "count": null
+          },
+          {
+            "name": "301 - 400",
+            "count": null
+          },
+          {
+            "name": "501 - 1000",
+            "count": null
+          },
+          {
+            "name": "1001 - 5000",
+            "count": null
+          }
+        ]
+      },
+      {
+        "name": "Theme",
+        "type": "theme",
+        "min": null,
+        "max": null,
+        "values": [
+          {
+            "name": "Halloween",
+            "count": null
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "type": "color",
+        "min": null,
+        "max": null,
+        "values": [
+          {
+            "name": "Multicolor",
+            "count": null
+          },
+          {
+            "name": "Pink",
+            "count": null
+          },
+          {
+            "name": "Blue",
+            "count": null
+          },
+          {
+            "name": "Red",
+            "count": null
+          },
+          {
+            "name": "Green",
+            "count": null
+          },
+          {
+            "name": "Black",
+            "count": null
+          },
+          {
+            "name": "Clear",
+            "count": null
+          },
+          {
+            "name": "Purple",
+            "count": null
+          },
+          {
+            "name": "Orange",
+            "count": null
+          },
+          {
+            "name": "Yellow",
+            "count": null
+          },
+          {
+            "name": "Beige",
+            "count": null
+          },
+          {
+            "name": "Brown",
+            "count": null
+          },
+          {
+            "name": "Other",
+            "count": null
+          },
+          {
+            "name": "Assorted",
+            "count": null
+          },
+          {
+            "name": "Off-White",
+            "count": null
+          }
+        ]
+      },
+      {
+        "name": "Number of Pieces",
+        "type": "number_of_pieces",
+        "min": null,
+        "max": null,
+        "values": [
+          {
+            "name": "1",
+            "count": null
+          },
+          {
+            "name": "2",
+            "count": null
+          },
+          {
+            "name": "13",
+            "count": null
+          },
+          {
+            "name": "20",
+            "count": null
+          },
+          {
+            "name": "25",
+            "count": null
+          },
+          {
+            "name": "26",
+            "count": null
+          },
+          {
+            "name": "27",
+            "count": null
+          },
+          {
+            "name": "32",
+            "count": null
+          },
+          {
+            "name": "36",
+            "count": null
+          },
+          {
+            "name": "40",
+            "count": null
+          },
+          {
+            "name": "42",
+            "count": null
+          },
+          {
+            "name": "46",
+            "count": null
+          },
+          {
+            "name": "50",
+            "count": null
+          },
+          {
+            "name": "60",
+            "count": null
+          },
+          {
+            "name": "62",
+            "count": null
+          },
+          {
+            "name": "96",
+            "count": null
+          },
+          {
+            "name": "100",
+            "count": null
+          },
+          {
+            "name": "101",
+            "count": null
+          },
+          {
+            "name": "102",
+            "count": null
+          },
+          {
+            "name": "120",
+            "count": null
+          }
+        ]
+      },
+      {
+        "name": "Material",
+        "type": "material",
+        "min": null,
+        "max": null,
+        "values": [
+          {
+            "name": "Plastic",
+            "count": null
+          }
+        ]
+      },
+      {
+        "name": "Features",
+        "type": "features",
+        "min": null,
+        "max": null,
+        "values": [
+          {
+            "name": "Storage",
+            "count": null
+          }
+        ]
+      },
+      {
+        "name": "Item Conditions",
+        "type": "offer_condition_group_codes_filter_v0",
+        "min": null,
+        "max": null,
+        "values": [
+          {
+            "name": "New",
+            "count": null
+          }
+        ]
+      },
+      {
+        "name": "Departments",
+        "type": "cat_id",
+        "min": null,
+        "max": null,
+        "values": [
+          {
+            "name": "Toys",
+            "count": null
+          }
+        ]
+      },
+      {
+        "name": "Deals",
+        "type": "special_offers",
+        "min": null,
+        "max": null,
+        "values": [
+          {
+            "name": "Clearance",
+            "count": null
+          },
+          {
+            "name": "Reduced Price",
+            "count": null
+          },
+          {
+            "name": "Rollback",
+            "count": null
+          }
+        ]
+      },
+      {
+        "name": "Retailer",
+        "type": "retailer_type",
+        "min": null,
+        "max": null,
+        "values": [
+          {
+            "name": "Walmart",
+            "count": null
+          },
+          {
+            "name": "Pro Sellers",
+            "count": null
+          },
+          {
+            "name": "Marketplace Sellers fulfilled by Walmart",
+            "count": null
+          }
+        ]
+      },
+      {
+        "name": "Gifting",
+        "type": "Gifting",
+        "min": null,
+        "max": null,
+        "values": [
+          {
+            "name": "Gift eligible",
+            "count": null
+          }
+        ]
+      },
+      {
+        "name": "Availability",
+        "type": "exclude_oos",
+        "min": null,
+        "max": null,
+        "values": [
+          {
+            "name": "Show available items only",
+            "count": null
+          }
+        ]
+      }
+    ],
+    "store": {
+      "id": "3081",
+      "name": null,
+      "city": "Sacramento",
+      "state": "CA",
+      "postal_code": "95829"
+    }
+  },
+  "next_cursor": null,
+  "meta": {
+    "as_of": "2026-12-02T13:25:59.130Z",
+    "country": "US",
+    "credits_used": 5,
+    "credits_left": 10099
+  }
+}

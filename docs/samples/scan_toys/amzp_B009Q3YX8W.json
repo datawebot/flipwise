@@ -1,0 +1,199 @@
+{
+  "request_id": "4702deec-a5e2-4dfe-8421-56d80632b9ff",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDA5UTNZWDhX",
+    "title": "Melissa & Doug Slice & Bake Christmas Wooden Cookie Play Set",
+    "url": "https://www.amazon.com/dp/B009Q3YX8W",
+    "shop": "amazon.com",
+    "price": {
+      "amount": 24.99,
+      "currency": "USD",
+      "text": "$24.99"
+    },
+    "original_price": {
+      "amount": 30.99,
+      "currency": "USD",
+      "text": "$30.99"
+    },
+    "rating": 4.9,
+    "review_count": 3990,
+    "image_url": "https://m.media-amazon.com/images/I/81aWoW5dzwL._AC_SL1500_.jpg",
+    "availability": "in_stock",
+    "sponsored": null,
+    "details": {
+      "brand": null,
+      "category_path": [
+        "Toys & Games",
+        "Dress Up & Pretend Play",
+        "Kitchen Toys",
+        "Kitchen Playsets"
+      ],
+      "description": null,
+      "feature_bullets": [
+        "Slice, pretend to bake, and decorate wooden holiday cookies",
+        "Includes a tube of 12 sliceable wooden cookies with 12 decorative toppings, an oven mitt, wooden cookie sheet, knife, and spatula",
+        "Cookies store in a durable dough tube and are fun to slice with wooden knife",
+        "A \"sweet\" introduction to pretend kitchen play; encourages counting, sorting and matching, and fine motor skills",
+        "Makes a great gift for preschoolers, ages 3 to 6, for hands-on, screen-free play"
+      ],
+      "price_min": null,
+      "price_max": null,
+      "discount_label": "-19%",
+      "stock": null,
+      "sold_count": 10000,
+      "sold_count_basis": "monthly",
+      "identifiers": [
+        {
+          "type": "asin",
+          "value": "B009Q3YX8W"
+        },
+        {
+          "type": "parent_asin",
+          "value": "B0H8SP7KWY"
+        }
+      ],
+      "specs_raw": [],
+      "images": [
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81aWoW5dzwL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81BnoNOKmsL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81m8E8ewD4L._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71kov+Av38L._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81Oq0MU-UuL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81gMdFr0WEL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81fsLPLCPFL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81vZMLKCzbL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81M4Dd7PiXL._AC_SL1500_.jpg"
+        }
+      ],
+      "image_count": 9,
+      "option_names": [
+        "Size"
+      ],
+      "variant_count": 1,
+      "variants": [
+        {
+          "available": true,
+          "discount_label": null,
+          "final_price": 24.99,
+          "id": "B009Q3YX8W",
+          "image_url": "https://m.media-amazon.com/images/I/81aWoW5dzwL._AC_SL1500_.jpg",
+          "name": "13.5 x 10.5 x 3.1",
+          "options": {
+            "Size": "13.5 x 10.5 x 3.1"
+          },
+          "price_before_discount": 30.99,
+          "sku": null,
+          "stock": null
+        }
+      ],
+      "seller": {
+        "id": "ATVPDKIKX0DER",
+        "name": "Amazon.com",
+        "type": "official",
+        "url": "https://www.amazon.com"
+      },
+      "rating_scale": 5,
+      "warnings": [],
+      "best_sellers_rank": [],
+      "condition": "new",
+      "dimensions": null,
+      "weight": null,
+      "model_number": null,
+      "manufacturer": null,
+      "date_first_available": null,
+      "ships_from": "Amazon.com",
+      "fulfilled_by_amazon": true,
+      "prime": true,
+      "amazons_choice": true,
+      "best_seller_badge": null,
+      "deal_badge": null,
+      "coupon": null,
+      "unit_price": null,
+      "subscribe_save_price": null,
+      "shipping_price": 0,
+      "delivery": [
+        {
+          "condition": "on orders shipped by Amazon over $35",
+          "date": "Tuesday, December 8",
+          "price": "FREE",
+          "text": "FREE delivery Tuesday, December 8 on orders shipped by Amazon over $35"
+        },
+        {
+          "condition": null,
+          "date": "Friday, December 4",
+          "price": "FREE",
+          "text": "Or Prime members get FREE delivery Friday, December 4 . Join Prime"
+        }
+      ],
+      "return_policy": "FREE refund/replacement until Jan 31, 2027",
+      "offers_count": 6,
+      "offers_min_price": 24.99,
+      "max_order_quantity": 25,
+      "brand_store_url": null,
+      "rating_distribution": {},
+      "review_summary": null,
+      "product_overview": [],
+      "whats_in_the_box": [],
+      "important_information": [],
+      "videos": [
+        {
+          "duration_seconds": 46,
+          "thumbnail": "https://m.media-amazon.com/images/I/71evBXqIo9L.SX522_.jpg",
+          "title": "Product Overview Video",
+          "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/0b0f1a94-3add-4867-948c-e224fac48823/default.vertical.jobtemplate.hls.m3u8"
+        }
+      ],
+      "related_products": [],
+      "part_number": null,
+      "ingredients": null,
+      "from_the_manufacturer": null,
+      "from_the_brand": null,
+      "documents": [],
+      "warranty_and_support": [],
+      "sustainability_features": [],
+      "protection_plans": [],
+      "other_sellers": [],
+      "newer_model": null,
+      "sponsored_products": [],
+      "delivery_location": {
+        "city": "Victoria",
+        "postal_code": "77904",
+        "text": "Victoria 77904"
+      },
+      "top_reviews": []
+    }
+  },
+  "meta": {
+    "as_of": "2026-12-02T13:43:04.798Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 10038
+  }
+}

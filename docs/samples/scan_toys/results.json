@@ -1,0 +1,970 @@
+{
+  "run_at": "2026-12-02T13:46:49Z",
+  "credits_spent": 119,
+  "cap": 250,
+  "keywords": [
+    "lego",
+    "hot wheels",
+    "barbie",
+    "paw patrol",
+    "play-doh",
+    "fisher-price",
+    "melissa and doug",
+    "squishmallows",
+    "hexbug",
+    "magna-tiles",
+    "nerf"
+  ],
+  "filter_stats": {
+    "total": 205,
+    "official": 154,
+    "discounted": 73,
+    "toys": 58,
+    "prefilter": 9
+  },
+  "candidates": 9,
+  "results": [
+    {
+      "title": "Melissa & Doug Farm Wooden Cube Puzzle with Storage Tray - 6 Puzzles in 1 (16 Pcs) - FSC Certified",
+      "walmart_url": "https://www.walmart.com/ip/24621020",
+      "buy": 8.53,
+      "was": 69.99,
+      "discount_pct": 87.8,
+      "keyword": "melissa and doug",
+      "walmart_as_of": "2026-12-02T13:24:37.451Z",
+      "warnings": [
+        "Amazon sells this listing"
+      ],
+      "walmart_gtin": [
+        "772007757"
+      ],
+      "walmart_mpn": "775",
+      "brand": "Melissa & Doug",
+      "weight": null,
+      "dimensions": null,
+      "amazon_query": "Melissa & Doug Farm Wooden Cube Puzzle with Storage Tray",
+      "amazon_checked": [
+        {
+          "title": "Melissa & Doug Pets Wooden Cube Puzzle With Storage Tray (16 pcs)",
+          "url": "https://www.amazon.com/dp/B000FULOBE",
+          "price": 12.99,
+          "gtin": [
+            "772037716"
+          ],
+          "mpn": "mnd3771",
+          "same_gtin": false,
+          "same_mpn": false,
+          "seller": "Amazon.com",
+          "offers_count": 2,
+          "bsr": [
+            {
+              "category": "Toys & Games",
+              "rank": 27762
+            },
+            {
+              "category": "Pegged Puzzles",
+              "rank": 79
+            }
+          ],
+          "sold_count": 400,
+          "fba": true,
+          "as_of": "2026-12-02T13:27:50.232Z",
+          "similarity": 0.67
+        },
+        {
+          "title": "Melissa & Doug Farm Wooden Cube Puzzle with Storage Tray",
+          "url": "https://www.amazon.com/dp/B000096QJQ",
+          "price": 8.53,
+          "gtin": [
+            "681147000650",
+            "772007757"
+          ],
+          "mpn": "mnd775",
+          "same_gtin": true,
+          "same_mpn": false,
+          "seller": "Amazon.com",
+          "offers_count": 10,
+          "bsr": [
+            {
+              "category": "Toys & Games",
+              "rank": 1971
+            },
+            {
+              "category": "3-D Puzzles",
+              "rank": 4
+            },
+            {
+              "category": "Brain Teaser Puzzles",
+              "rank": 13
+            }
+          ],
+          "sold_count": 6000,
+          "fba": true,
+          "as_of": "2026-12-02T13:28:19.240Z",
+          "similarity": 0.63
+        }
+      ],
+      "amazon_match": {
+        "title": "Melissa & Doug Farm Wooden Cube Puzzle with Storage Tray",
+        "url": "https://www.amazon.com/dp/B000096QJQ",
+        "price": 8.53,
+        "gtin": [
+          "681147000650",
+          "772007757"
+        ],
+        "mpn": "mnd775",
+        "same_gtin": true,
+        "same_mpn": false,
+        "seller": "Amazon.com",
+        "offers_count": 10,
+        "bsr": [
+          {
+            "category": "Toys & Games",
+            "rank": 1971
+          },
+          {
+            "category": "3-D Puzzles",
+            "rank": 4
+          },
+          {
+            "category": "Brain Teaser Puzzles",
+            "rank": 13
+          }
+        ],
+        "sold_count": 6000,
+        "fba": true,
+        "as_of": "2026-12-02T13:28:19.240Z",
+        "similarity": 0.63
+      },
+      "sell": 8.53,
+      "cost": 10.3771,
+      "referral": 1.2795,
+      "fba": 4.6575,
+      "profit": -7.7841,
+      "roi": -75.01,
+      "break_even": 17.6878,
+      "max_buy": null,
+      "status": "Skip",
+      "reason": "profit -7.78, ROI -75.0%"
+    },
+    {
+      "title": "Melissa & Doug Food Groups - 21 Wooden Pieces and 4 Crates, Multi",
+      "walmart_url": "https://www.walmart.com/ip/33359756",
+      "buy": 12.51,
+      "was": 30.99,
+      "discount_pct": 59.6,
+      "keyword": "melissa and doug",
+      "walmart_as_of": "2026-12-02T13:24:37.451Z",
+      "warnings": [
+        "Amazon sells this listing"
+      ],
+      "walmart_gtin": [
+        "772002714"
+      ],
+      "walmart_mpn": "51954",
+      "brand": "Melissa & Doug",
+      "weight": null,
+      "dimensions": null,
+      "amazon_query": "Melissa & Doug Food Groups",
+      "amazon_checked": [
+        {
+          "title": "Melissa & Doug Food Groups, 21-Piece Wooden Toys Set of Pretend Play Food & Kids Play Kitchen Accessories, Preschool Toys for Girls & Boys Ages 3+",
+          "url": "https://www.amazon.com/dp/B0000BX8MA",
+          "price": 12.51,
+          "gtin": [
+            "772002714"
+          ],
+          "mpn": "271",
+          "same_gtin": true,
+          "same_mpn": false,
+          "seller": "Amazon.com",
+          "offers_count": 4,
+          "bsr": [
+            {
+              "category": "Toys & Games",
+              "rank": 623
+            },
+            {
+              "category": "Toy Foods",
+              "rank": 4
+            }
+          ],
+          "sold_count": 10000,
+          "fba": true,
+          "as_of": "2026-12-02T13:29:59.115Z",
+          "similarity": 0.51
+        }
+      ],
+      "amazon_match": {
+        "title": "Melissa & Doug Food Groups, 21-Piece Wooden Toys Set of Pretend Play Food & Kids Play Kitchen Accessories, Preschool Toys for Girls & Boys Ages 3+",
+        "url": "https://www.amazon.com/dp/B0000BX8MA",
+        "price": 12.51,
+        "gtin": [
+          "772002714"
+        ],
+        "mpn": "271",
+        "same_gtin": true,
+        "same_mpn": false,
+        "seller": "Amazon.com",
+        "offers_count": 4,
+        "bsr": [
+          {
+            "category": "Toys & Games",
+            "rank": 623
+          },
+          {
+            "category": "Toy Foods",
+            "rank": 4
+          }
+        ],
+        "sold_count": 10000,
+        "fba": true,
+        "as_of": "2026-12-02T13:29:59.115Z",
+        "similarity": 0.51
+      },
+      "sell": 12.51,
+      "cost": 14.6357,
+      "referral": 1.8765,
+      "fba": 4.6575,
+      "profit": -8.6597,
+      "roi": -59.17,
+      "break_even": 22.6979,
+      "max_buy": 1.6130841121495325,
+      "status": "Skip",
+      "reason": "profit -8.66, ROI -59.2%"
+    },
+    {
+      "title": "Melissa & Doug Top & Bake Wooden Pizza Counter Play Set (41 Pcs) - FSC Certified",
+      "walmart_url": "https://www.walmart.com/ip/453094338",
+      "buy": 25.1,
+      "was": 59.99,
+      "discount_pct": 58.2,
+      "keyword": "melissa and doug",
+      "walmart_as_of": "2026-12-02T13:24:37.451Z",
+      "warnings": [
+        "Amazon sells this listing"
+      ],
+      "walmart_gtin": [
+        "772094658"
+      ],
+      "walmart_mpn": "9465",
+      "brand": "Melissa & Doug",
+      "weight": null,
+      "dimensions": null,
+      "amazon_query": "Melissa & Doug Top & Bake Wooden Pizza Counter Play Set (41",
+      "amazon_checked": [
+        {
+          "title": "Melissa & Doug Top & Bake Wooden Pizza Counter Pretend Play Set",
+          "url": "https://www.amazon.com/dp/B075KX9NS7",
+          "price": 25.1,
+          "gtin": [
+            "772094658"
+          ],
+          "mpn": "9465",
+          "same_gtin": true,
+          "same_mpn": true,
+          "seller": "Amazon.com",
+          "offers_count": 12,
+          "bsr": [
+            {
+              "category": "Toys & Games",
+              "rank": 1219
+            },
+            {
+              "category": "Toy Foods",
+              "rank": 7
+            }
+          ],
+          "sold_count": 10000,
+          "fba": true,
+          "as_of": "2026-12-02T13:32:37.099Z",
+          "similarity": 0.73
+        }
+      ],
+      "amazon_match": {
+        "title": "Melissa & Doug Top & Bake Wooden Pizza Counter Pretend Play Set",
+        "url": "https://www.amazon.com/dp/B075KX9NS7",
+        "price": 25.1,
+        "gtin": [
+          "772094658"
+        ],
+        "mpn": "9465",
+        "same_gtin": true,
+        "same_mpn": true,
+        "seller": "Amazon.com",
+        "offers_count": 12,
+        "bsr": [
+          {
+            "category": "Toys & Games",
+            "rank": 1219
+          },
+          {
+            "category": "Toy Foods",
+            "rank": 7
+          }
+        ],
+        "sold_count": 10000,
+        "fba": true,
+        "as_of": "2026-12-02T13:32:37.099Z",
+        "similarity": 0.73
+      },
+      "sell": 25.1,
+      "cost": 28.107,
+      "referral": 3.765,
+      "fba": 4.6575,
+      "profit": -11.4295,
+      "roi": -40.66,
+      "break_even": 38.5465,
+      "max_buy": 10.821351545650613,
+      "status": "Skip",
+      "reason": "profit -11.43, ROI -40.7%"
+    },
+    {
+      "title": "Melissa & Doug Wooden Scoop & Serve Ice Cream Counter Play Food Child Multicolor Wood 28 Piece",
+      "walmart_url": "https://www.walmart.com/ip/50382748",
+      "buy": 25.19,
+      "was": 59.99,
+      "discount_pct": 58.0,
+      "keyword": "melissa and doug",
+      "walmart_as_of": "2026-12-02T13:24:37.451Z",
+      "warnings": [
+        "Amazon sells this listing"
+      ],
+      "walmart_gtin": [
+        "772092869"
+      ],
+      "walmart_mpn": "9286",
+      "brand": "Melissa & Doug",
+      "weight": null,
+      "dimensions": null,
+      "amazon_query": "Melissa & Doug Wooden Scoop & Serve Ice Cream Counter Play Food",
+      "amazon_checked": [
+        {
+          "title": "Melissa & Doug Wooden Scoop & Serve Ice Cream Counter, Pretend Play Store, 28 Toy Food & Play Kitchen Accessories, Preschool Toys for Girls & Boys 3+",
+          "url": "https://www.amazon.com/dp/B01B1V10KA",
+          "price": 25.19,
+          "gtin": [
+            "681128221234",
+            "772092869"
+          ],
+          "mpn": "9286",
+          "same_gtin": true,
+          "same_mpn": true,
+          "seller": "Amazon.com",
+          "offers_count": 10,
+          "bsr": [
+            {
+              "category": "Toys & Games",
+              "rank": 68
+            },
+            {
+              "category": "Toy Foods",
+              "rank": 1
+            }
+          ],
+          "sold_count": 40000,
+          "fba": true,
+          "as_of": "2026-12-02T13:33:58.167Z",
+          "similarity": 0.68
+        }
+      ],
+      "amazon_match": {
+        "title": "Melissa & Doug Wooden Scoop & Serve Ice Cream Counter, Pretend Play Store, 28 Toy Food & Play Kitchen Accessories, Preschool Toys for Girls & Boys 3+",
+        "url": "https://www.amazon.com/dp/B01B1V10KA",
+        "price": 25.19,
+        "gtin": [
+          "681128221234",
+          "772092869"
+        ],
+        "mpn": "9286",
+        "same_gtin": true,
+        "same_mpn": true,
+        "seller": "Amazon.com",
+        "offers_count": 10,
+        "bsr": [
+          {
+            "category": "Toys & Games",
+            "rank": 68
+          },
+          {
+            "category": "Toy Foods",
+            "rank": 1
+          }
+        ],
+        "sold_count": 40000,
+        "fba": true,
+        "as_of": "2026-12-02T13:33:58.167Z",
+        "similarity": 0.68
+      },
+      "sell": 25.19,
+      "cost": 28.2033,
+      "referral": 3.7785,
+      "fba": 4.6575,
+      "profit": -11.4493,
+      "roi": -40.6,
+      "break_even": 38.6598,
+      "max_buy": 10.876347951114306,
+      "status": "Skip",
+      "reason": "profit -11.45, ROI -40.6%"
+    },
+    {
+      "title": "Nerf Minecraft Firebrand & Stormlander, Foam Edges, 8 Nerf Elite Darts, Holiday Action Gift for Kids Ages 8+",
+      "walmart_url": "https://www.walmart.com/ip/19395465869",
+      "buy": 20,
+      "was": 45.98,
+      "discount_pct": 56.5,
+      "keyword": "nerf",
+      "walmart_as_of": "2026-12-02T11:38:18.057Z",
+      "warnings": [],
+      "walmart_gtin": [
+        "195166348933"
+      ],
+      "walmart_mpn": "g44062210",
+      "brand": "Nerf",
+      "weight": "2.65 lb",
+      "dimensions": null,
+      "amazon_query": "Nerf Minecraft Firebrand & Stormlander",
+      "amazon_checked": [
+        {
+          "title": "Nerf Minecraft Firebrand Dart-Blasting Axe, 6 Elite Foam Darts, Pull Down Priming, Minecraft Toys, Ages 8+",
+          "url": "https://www.amazon.com/dp/B0CJZFB8YQ",
+          "price": 18.99,
+          "gtin": [
+            "195166247991"
+          ],
+          "mpn": "f8953",
+          "same_gtin": false,
+          "same_mpn": false,
+          "seller": "Amazon.com",
+          "offers_count": 22,
+          "bsr": [
+            {
+              "category": "Toys & Games",
+              "rank": 3346
+            },
+            {
+              "category": "Toy Foam Blasters",
+              "rank": 18
+            }
+          ],
+          "sold_count": 3000,
+          "fba": true,
+          "as_of": "2026-12-02T13:35:22.454Z",
+          "similarity": 0.56
+        },
+        {
+          "title": "Nerf Minecraft Pillager's Dart-Blasting Crossbow, Includes 3 Elite Darts, Real Crossbow Action, Toys for 8 Year Old Boys and Girls and Up",
+          "url": "https://www.amazon.com/dp/B0F44FM91Q",
+          "price": 8.49,
+          "gtin": [
+            "195166322438"
+          ],
+          "mpn": "f4415s21",
+          "same_gtin": false,
+          "same_mpn": false,
+          "seller": null,
+          "offers_count": null,
+          "bsr": [
+            {
+              "category": "Toys & Games",
+              "rank": 205282
+            },
+            {
+              "category": "Toy Foam Blasters",
+              "rank": 910
+            }
+          ],
+          "sold_count": null,
+          "fba": null,
+          "as_of": "2026-12-02T13:35:50.801Z",
+          "similarity": 0.49
+        }
+      ],
+      "amazon_match": null,
+      "status": "Skip",
+      "reason": "No Amazon listing with the same GTIN/model in top results"
+    },
+    {
+      "title": "Barbie Skipper Babysitter Doll with Twin Nursery Playset with Crib, Swing, See-Saw & Accessories",
+      "walmart_url": "https://www.walmart.com/ip/5212541036",
+      "buy": 15,
+      "was": 32.39,
+      "discount_pct": 53.7,
+      "keyword": "barbie",
+      "walmart_as_of": "2026-12-02T13:22:50.768Z",
+      "warnings": [],
+      "walmart_gtin": [
+        "194735234639"
+      ],
+      "walmart_mpn": "hxm99",
+      "brand": "Barbie",
+      "weight": "1.89 lb",
+      "dimensions": null,
+      "amazon_query": "Barbie Skipper Babysitter Doll with Twin Nursery Playset with Crib",
+      "amazon_checked": [
+        {
+          "title": "Barbie Skipper Babysitters, Inc. Crib Playset with Doll, Baby Doll with Sleepy Eyes, Furniture & Accessories",
+          "url": "https://www.amazon.com/dp/B0B626QF18",
+          "price": 21.28,
+          "gtin": [
+            "194735098309",
+            "194735112159"
+          ],
+          "mpn": "hjy34",
+          "same_gtin": false,
+          "same_mpn": false,
+          "seller": "Chewys Toy Chest",
+          "offers_count": 56,
+          "bsr": [
+            {
+              "category": "Toys & Games",
+              "rank": 67039
+            },
+            {
+              "category": "Doll Playsets",
+              "rank": 381
+            }
+          ],
+          "sold_count": 100,
+          "fba": true,
+          "as_of": "2026-12-02T13:37:12.922Z",
+          "similarity": 0.59
+        },
+        {
+          "title": "Barbie Skipper Babysitters Inc Dolls & Playset, Nap 'n Nurture Nursery, Skipper Doll, Baby Doll, Crib & 10+ Accessories, Working Toy Bouncer",
+          "url": "https://www.amazon.com/dp/B07NC793XK",
+          "price": 107.17,
+          "gtin": [],
+          "mpn": null,
+          "same_gtin": false,
+          "same_mpn": false,
+          "seller": null,
+          "offers_count": null,
+          "bsr": null,
+          "sold_count": null,
+          "fba": null,
+          "as_of": "2026-12-02T13:37:43.250Z",
+          "similarity": 0.55
+        }
+      ],
+      "amazon_match": null,
+      "status": "Skip",
+      "reason": "No Amazon listing with the same GTIN/model in top results"
+    },
+    {
+      "title": "Barbie Gymnastics Playset with Brunette Fashion Doll, Balance Beam, 10+ Accessories & Flip Feature",
+      "walmart_url": "https://www.walmart.com/ip/5020183109",
+      "buy": 15,
+      "was": 32.39,
+      "discount_pct": 53.7,
+      "keyword": "barbie",
+      "walmart_as_of": "2026-12-02T13:22:50.768Z",
+      "warnings": [],
+      "walmart_gtin": [
+        "194735176014"
+      ],
+      "walmart_mpn": "hrg53",
+      "brand": "Barbie",
+      "weight": "1.51 lb",
+      "dimensions": null,
+      "amazon_query": "Barbie Gymnastics Playset with Brunette Fashion Doll",
+      "amazon_checked": [
+        {
+          "title": "​Barbie Gymnastics Doll & Accessories Playset",
+          "url": "https://www.amazon.com/dp/B0CB6JWL75",
+          "price": 20.99,
+          "gtin": [
+            "194735175895"
+          ],
+          "mpn": "hrg52",
+          "same_gtin": false,
+          "same_mpn": false,
+          "seller": "Amazon.com",
+          "offers_count": 34,
+          "bsr": [
+            {
+              "category": "Toys & Games",
+              "rank": 252
+            },
+            {
+              "category": "Doll Playsets",
+              "rank": 1
+            }
+          ],
+          "sold_count": 20000,
+          "fba": true,
+          "as_of": "2026-12-02T13:40:45.086Z",
+          "similarity": 0.47
+        },
+        {
+          "title": "Barbie Chelsea Can Be Playset with Brunette Chelsea Rockstar Doll (6-in), Guitar, Microphone, Headphones, 2 VIP Tickets, Star-Shaped Glasses, Great Gift for Ages 3 Years Old & Up",
+          "url": "https://www.amazon.com/dp/B08HG3V2JN",
+          "price": 16.87,
+          "gtin": [
+            "887961919059"
+          ],
+          "mpn": "gtn89",
+          "same_gtin": false,
+          "same_mpn": false,
+          "seller": "Catalog of Awesome",
+          "offers_count": 10,
+          "bsr": [
+            {
+              "category": "Toys & Games",
+              "rank": 94126
+            },
+            {
+              "category": "Dolls",
+              "rank": 1717
+            }
+          ],
+          "sold_count": 50,
+          "fba": true,
+          "as_of": "2026-12-02T13:41:11.636Z",
+          "similarity": 0.4
+        }
+      ],
+      "amazon_match": null,
+      "status": "Skip",
+      "reason": "No Amazon listing with the same GTIN/model in top results"
+    },
+    {
+      "title": "Melissa & Doug Slice and Bake Wooden Cookie Play Food Set",
+      "walmart_url": "https://www.walmart.com/ip/17387243",
+      "buy": 24.97,
+      "was": 49.98,
+      "discount_pct": 50.0,
+      "keyword": "melissa and doug",
+      "walmart_as_of": "2026-12-02T13:24:37.451Z",
+      "warnings": [],
+      "walmart_gtin": [],
+      "walmart_mpn": null,
+      "brand": null,
+      "weight": null,
+      "dimensions": null,
+      "amazon_query": "Melissa & Doug Slice and Bake Wooden Cookie Play Food Set",
+      "amazon_checked": [
+        {
+          "title": "Melissa & Doug Slice & Bake Cookie Set Wooden Pretend Play Food Toys",
+          "url": "https://www.amazon.com/dp/B00146K0I6",
+          "price": 21.13,
+          "gtin": [
+            "681147005211",
+            "772040747"
+          ],
+          "mpn": "4074",
+          "same_gtin": false,
+          "same_mpn": false,
+          "seller": "Amazon.com",
+          "offers_count": 10,
+          "bsr": [
+            {
+              "category": "Toys & Games",
+              "rank": 1252
+            },
+            {
+              "category": "Toy Foods",
+              "rank": 8
+            }
+          ],
+          "sold_count": 7000,
+          "fba": true,
+          "as_of": "2026-12-02T13:42:38.166Z",
+          "similarity": 0.83
+        },
+        {
+          "title": "Melissa & Doug Slice & Bake Christmas Wooden Cookie Play Set",
+          "url": "https://www.amazon.com/dp/B009Q3YX8W",
+          "price": 24.99,
+          "gtin": [],
+          "mpn": null,
+          "same_gtin": false,
+          "same_mpn": false,
+          "seller": "Amazon.com",
+          "offers_count": 6,
+          "bsr": [],
+          "sold_count": 10000,
+          "fba": true,
+          "as_of": "2026-12-02T13:43:04.798Z",
+          "similarity": 0.82
+        }
+      ],
+      "amazon_match": null,
+      "status": "Skip",
+      "reason": "No Amazon listing with the same GTIN/model in top results"
+    },
+    {
+      "title": "Fisher-Price Pink Bouncesational Inflatable Bounce House with Built-in Pump",
+      "walmart_url": "https://www.walmart.com/ip/19408067655",
+      "buy": 67,
+      "was": 119.99,
+      "discount_pct": 44.2,
+      "keyword": "fisher-price",
+      "walmart_as_of": "2026-12-02T13:24:08.582Z",
+      "warnings": [],
+      "walmart_gtin": [
+        "821808154142"
+      ],
+      "walmart_mpn": "1193585usx26",
+      "brand": "Fisher-Price",
+      "weight": "16.76 lb",
+      "dimensions": null,
+      "amazon_query": "Fisher-Price Pink Bouncesational Inflatable Bounce House with Built-in Pump",
+      "amazon_checked": [
+        {
+          "title": "QPAU 3-in-1 Inflatable Bounce House with Pump for Toddlers 1-3",
+          "url": "https://www.amazon.com/dp/B0FN7MWBTL",
+          "price": 46.99,
+          "gtin": [],
+          "mpn": "xl005",
+          "same_gtin": false,
+          "same_mpn": false,
+          "seller": "QPAU Official",
+          "offers_count": 2,
+          "bsr": [
+            {
+              "category": "Toys & Games",
+              "rank": 8707
+            },
+            {
+              "category": "Children's Outdoor Inflatable Bouncers",
+              "rank": 5
+            }
+          ],
+          "sold_count": 500,
+          "fba": true,
+          "as_of": "2026-12-02T13:46:15.959Z",
+          "similarity": 0.54
+        },
+        {
+          "title": "QPAU 3-in-1 Inflatable Bounce House with Pump for Toddlers 1-3",
+          "url": "https://www.amazon.com/dp/B0F9WKQFYK",
+          "price": 41.49,
+          "gtin": [],
+          "mpn": null,
+          "same_gtin": false,
+          "same_mpn": false,
+          "seller": "QPAU Official",
+          "offers_count": 3,
+          "bsr": [
+            {
+              "category": "Toys & Games",
+              "rank": 8707
+            },
+            {
+              "category": "Children's Outdoor Inflatable Bouncers",
+              "rank": 5
+            }
+          ],
+          "sold_count": 1000,
+          "fba": true,
+          "as_of": "2026-12-02T13:46:48.500Z",
+          "similarity": 0.54
+        }
+      ],
+      "amazon_match": null,
+      "status": "Skip",
+      "reason": "No Amazon listing with the same GTIN/model in top results"
+    }
+  ],
+  "ledger": [
+    {
+      "label": "walmart product",
+      "credits": 1,
+      "left": 10098,
+      "as_of": "2026-12-02T13:26:56.514Z"
+    },
+    {
+      "label": "amazon search",
+      "credits": 5,
+      "left": 10093,
+      "as_of": "2026-12-02T13:27:22.949Z"
+    },
+    {
+      "label": "amazon product",
+      "credits": 1,
+      "left": 10092,
+      "as_of": "2026-12-02T13:27:50.232Z"
+    },
+    {
+      "label": "amazon product",
+      "credits": 1,
+      "left": 10091,
+      "as_of": "2026-12-02T13:28:19.240Z"
+    },
+    {
+      "label": "walmart product",
+      "credits": 1,
+      "left": 10090,
+      "as_of": "2026-12-02T13:28:48.219Z"
+    },
+    {
+      "label": "amazon search",
+      "credits": 5,
+      "left": 10085,
+      "as_of": "2026-12-02T13:29:31.530Z"
+    },
+    {
+      "label": "amazon product",
+      "credits": 1,
+      "left": 10084,
+      "as_of": "2026-12-02T13:29:59.115Z"
+    },
+    {
+      "label": "walmart product",
+      "credits": 1,
+      "left": 10083,
+      "as_of": "2026-12-02T13:30:28.499Z"
+    },
+    {
+      "label": "amazon search",
+      "credits": 5,
+      "left": 10078,
+      "as_of": "2026-12-02T13:31:10.712Z"
+    },
+    {
+      "label": "amazon product",
+      "credits": 1,
+      "left": 10077,
+      "as_of": "2026-12-02T13:32:37.099Z"
+    },
+    {
+      "label": "walmart product",
+      "credits": 1,
+      "left": 10076,
+      "as_of": "2026-12-02T13:33:05.870Z"
+    },
+    {
+      "label": "amazon search",
+      "credits": 5,
+      "left": 10071,
+      "as_of": "2026-12-02T13:33:30.406Z"
+    },
+    {
+      "label": "amazon product",
+      "credits": 1,
+      "left": 10070,
+      "as_of": "2026-12-02T13:33:58.167Z"
+    },
+    {
+      "label": "walmart product",
+      "credits": 1,
+      "left": 10069,
+      "as_of": "2026-12-02T13:34:27.019Z"
+    },
+    {
+      "label": "amazon search",
+      "credits": 5,
+      "left": 10064,
+      "as_of": "2026-12-02T13:34:54.548Z"
+    },
+    {
+      "label": "amazon product",
+      "credits": 1,
+      "left": 10063,
+      "as_of": "2026-12-02T13:35:22.454Z"
+    },
+    {
+      "label": "amazon product",
+      "credits": 1,
+      "left": 10062,
+      "as_of": "2026-12-02T13:35:50.801Z"
+    },
+    {
+      "label": "walmart product",
+      "credits": 1,
+      "left": 10061,
+      "as_of": "2026-12-02T13:36:19.698Z"
+    },
+    {
+      "label": "amazon search",
+      "credits": 5,
+      "left": 10056,
+      "as_of": "2026-12-02T13:36:45.723Z"
+    },
+    {
+      "label": "amazon product",
+      "credits": 1,
+      "left": 10055,
+      "as_of": "2026-12-02T13:37:12.922Z"
+    },
+    {
+      "label": "amazon product",
+      "credits": 1,
+      "left": 10054,
+      "as_of": "2026-12-02T13:37:43.250Z"
+    },
+    {
+      "label": "walmart product",
+      "credits": 1,
+      "left": 10053,
+      "as_of": "2026-12-02T13:38:24.660Z"
+    },
+    {
+      "label": "amazon search",
+      "credits": 5,
+      "left": 10048,
+      "as_of": "2026-12-02T13:40:20.261Z"
+    },
+    {
+      "label": "amazon product",
+      "credits": 1,
+      "left": 10047,
+      "as_of": "2026-12-02T13:40:45.086Z"
+    },
+    {
+      "label": "amazon product",
+      "credits": 1,
+      "left": 10046,
+      "as_of": "2026-12-02T13:41:11.636Z"
+    },
+    {
+      "label": "walmart product",
+      "credits": 1,
+      "left": 10045,
+      "as_of": "2026-12-02T13:41:43.500Z"
+    },
+    {
+      "label": "amazon search",
+      "credits": 5,
+      "left": 10040,
+      "as_of": "2026-12-02T13:42:14.111Z"
+    },
+    {
+      "label": "amazon product",
+      "credits": 1,
+      "left": 10039,
+      "as_of": "2026-12-02T13:42:38.166Z"
+    },
+    {
+      "label": "amazon product",
+      "credits": 1,
+      "left": 10038,
+      "as_of": "2026-12-02T13:43:04.798Z"
+    },
+    {
+      "label": "walmart product",
+      "credits": 1,
+      "left": 10037,
+      "as_of": "2026-12-02T13:43:33.147Z"
+    },
+    {
+      "label": "amazon search",
+      "credits": 5,
+      "left": 10032,
+      "as_of": "2026-12-02T13:44:03.381Z"
+    },
+    {
+      "label": "amazon product",
+      "credits": 1,
+      "left": 10031,
+      "as_of": "2026-12-02T13:46:15.959Z"
+    },
+    {
+      "label": "amazon product",
+      "credits": 1,
+      "left": 10030,
+      "as_of": "2026-12-02T13:46:48.500Z"
+    }
+  ]
+}

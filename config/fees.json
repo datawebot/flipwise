@@ -1,0 +1,100 @@
+{
+  "_meta": {
+    "description": "Amazon US fee table and cost defaults used by Flipwise (public/app.js, served from /api/fees).",
+    "last_updated": "2026-12-02",
+    "verification": {
+      "referral": {
+        "verified": true,
+        "checked_on": "2026-12-02",
+        "source": "https://sell.amazon.com/pricing",
+        "note": "Rates and minimums copied from Amazon's official public pricing page (first copied 2026-11-26, re-checked 2026-12-02; electronics_accessories added). The page states no effective date. Fees assume the Professional selling plan ($39.99/month); the Individual plan adds $0.99 per item sold, which is not included."
+      },
+      "fba": {
+        "verified": false,
+        "reason": "Amazon does not publish the full FBA fee table on a public page that could be fetched; it points sellers to the Revenue Calculator and Fee Preview in Seller Central.",
+        "how_to_verify": "Open https://sellercentral.amazon.com/revcal (FBA Revenue Calculator), enter 3-5 real ASINs from your categories, and replace default_fee_by_category_usd with the fulfillment fees it shows. Then set verified to true.",
+        "third_party_source": "https://amzprep.com/amazon-fba-fees/",
+        "size_tier_source": "https://www.sellerlabs.com/blog/amazon-fba-size-tiers-2026-packaging/ (tiers, 139 divisor, 2 in bulky minimum) and https://amzprep.com/amazon-fba-fees/ (fees); both third-party, read 2026-12-03"
+      }
+    },
+    "notes": [
+      "Referral fee = max(sale price x category rate, minimum referral fee). 'Sale price' is the total price: item price + shipping + gift wrap.",
+      "Tiers: by default (tier_basis 'total') the first tier whose up_to >= sale price sets the rate for the WHOLE price. With tier_basis 'portion' each tier's rate applies only to the part of the price inside that tier (electronics_accessories: 15% of the first $100 + 8% of the rest).",
+      "FBA fees in 2026 depend on size tier, shipping weight AND price band (under $10 / $10-50 / over $50). The per-category defaults below are rough averages for a typical standard-size item, not exact fees.",
+      "Third-party sources report a 3.5% surcharge on the FBA fulfillment fee from 17 Apr 2026 and holiday peak fees from 15 Oct 2026 to 14 Jan 2027."
+    ]
+  },
+
+  "referral": {
+    "minimum_fee_usd": 0.30,
+    "default_category": "other",
+    "categories": {
+      "toys_games":       { "label": "Toys & Games",           "tiers": [ { "up_to": null, "rate": 0.15 } ] },
+      "home_kitchen":     { "label": "Home & Kitchen",         "tiers": [ { "up_to": null, "rate": 0.15 } ] },
+      "sports_outdoors":  { "label": "Sports & Outdoors",      "tiers": [ { "up_to": null, "rate": 0.15 } ] },
+      "office_products":  { "label": "Office Products",        "tiers": [ { "up_to": null, "rate": 0.15 } ] },
+      "pet_supplies":     { "label": "Pet Supplies",           "tiers": [ { "up_to": null, "rate": 0.15 } ], "note": "Veterinary diets are 22%." },
+      "electronics":      { "label": "Consumer Electronics & Computers", "tiers": [ { "up_to": null, "rate": 0.08 } ] },
+      "electronics_accessories": { "label": "Electronics Accessories", "tier_basis": "portion", "tiers": [ { "up_to": 100.00, "rate": 0.15 }, { "up_to": null, "rate": 0.08 } ], "note": "15% on the portion of the total sales price up to $100, 8% on any portion above $100. E.g. phone cases, cables, chargers." },
+      "beauty_health":    { "label": "Beauty, Health & Personal Care", "tiers": [ { "up_to": 10.00, "rate": 0.08 }, { "up_to": null, "rate": 0.15 } ] },
+      "baby":             { "label": "Baby Products",          "tiers": [ { "up_to": 10.00, "rate": 0.08 }, { "up_to": null, "rate": 0.15 } ] },
+      "grocery":          { "label": "Grocery & Gourmet",      "tiers": [ { "up_to": 15.00, "rate": 0.08 }, { "up_to": null, "rate": 0.15 } ], "minimum_fee_usd": 0, "note": "Official page lists no minimum ('--') for this category." },
+      "other":            { "label": "Other / unknown",        "tiers": [ { "up_to": null, "rate": 0.15 } ] }
+    }
+  },
+
+  "fba": {
+    "_status": "ESTIMATES - not verified against an official Amazon source. See _meta.verification.fba. size_tiers is used when the Amazon page gives the item size and weight; default_fee_by_category_usd is the fallback.",
+    "fulfillment_fee_surcharge_pct": 0.035,
+    "size_tiers": {
+      "_status": "ESTIMATES from third-party summaries, not verified against Amazon. Tier limits, the 139 divisor and the 2 in bulky minimum: sellerlabs.com/blog/amazon-fba-size-tiers-2026-packaging (2 Oct 2026; in force since 15 Jan 2026). Fees: amzprep.com/amazon-fba-fees (non-peak rates 15 Jan - 14 Oct 2026, page modified 26 Nov 2026). Holiday peak fees (15 Oct - 14 Jan, about +$0.32 a unit on average) are not included.",
+      "dim_divisor": 139,
+      "bulky_min_side_in": 2,
+      "price_bands_usd": [10, 50],
+      "_fee_note": "fee = [under $10, $10-$50, over $50]. above_lb/per_step/step_lb: add per_step for every started step_lb above above_lb.",
+      "tiers": [
+        {"key": "small_standard", "label": "Small standard", "max_lb": 1, "max_sides_in": [15, 12, 0.75], "dim_weight": false, "bands": [{"up_to_lb": 0.125, "fee": [2.43, 3.32, 3.58]}, {"up_to_lb": 0.25, "fee": [2.49, 3.42, 3.68]}, {"up_to_lb": 0.375, "fee": [2.56, 3.45, 3.71]}, {"up_to_lb": 0.5, "fee": [2.66, 3.54, 3.8]}, {"up_to_lb": 0.625, "fee": [2.77, 3.68, 3.94]}, {"up_to_lb": 0.75, "fee": [2.82, 3.78, 4.04]}, {"up_to_lb": 0.875, "fee": [2.92, 3.91, 4.17]}, {"up_to_lb": 1, "fee": [2.95, 3.96, 4.22]}]},
+        {"key": "large_standard", "label": "Large standard", "max_lb": 20, "max_sides_in": [18, 14, 8], "dim_weight": true, "bands": [{"up_to_lb": 0.25, "fee": [2.91, 3.73, 3.99]}, {"up_to_lb": 0.5, "fee": [3.13, 3.95, 4.21]}, {"up_to_lb": 0.75, "fee": [3.38, 4.2, 4.46]}, {"up_to_lb": 1, "fee": [3.78, 4.6, 4.86]}, {"up_to_lb": 1.25, "fee": [4.22, 5.04, 5.3]}, {"up_to_lb": 1.5, "fee": [4.6, 5.42, 5.68]}, {"up_to_lb": 1.75, "fee": [4.75, 5.57, 5.83]}, {"up_to_lb": 2, "fee": [5.0, 5.82, 6.08]}, {"up_to_lb": 2.25, "fee": [5.1, 5.92, 6.18]}, {"up_to_lb": 2.5, "fee": [5.28, 6.1, 6.36]}, {"up_to_lb": 2.75, "fee": [5.44, 6.26, 6.52]}, {"up_to_lb": 3, "fee": [5.85, 6.67, 6.93]}, {"up_to_lb": 20, "fee": [6.15, 6.97, 7.23], "above_lb": 3, "per_step": 0.08, "step_lb": 0.25}]},
+        {"key": "small_bulky", "label": "Small bulky", "max_lb": 50, "max_sides_in": [37, 28, 20], "max_length_girth_in": 130, "dim_weight": true, "bands": [{"up_to_lb": 50, "fee": [6.78, 7.55, 7.55], "above_lb": 1, "per_step": 0.38, "step_lb": 1}]},
+        {"key": "large_bulky", "label": "Large bulky", "max_lb": 50, "max_sides_in": [59, 33, 33], "max_length_girth_in": 130, "dim_weight": true, "bands": [{"up_to_lb": 50, "fee": [8.58, 9.35, 9.35], "above_lb": 1, "per_step": 0.38, "step_lb": 1}]},
+        {"key": "extra_large", "label": "Extra-large", "max_lb": null, "max_sides_in": null, "dim_weight": true, "unit_weight_over_lb": 150, "bands": [{"up_to_lb": 50, "fee": [25.56, 26.33, 26.33], "above_lb": 1, "per_step": 0.38, "step_lb": 1}, {"up_to_lb": 70, "fee": [36.55, 37.32, 37.32], "above_lb": 51, "per_step": 0.75, "step_lb": 1}, {"up_to_lb": 150, "fee": [50.55, 51.32, 51.32], "above_lb": 71, "per_step": 0.75, "step_lb": 1}, {"up_to_lb": null, "fee": [194.18, 194.95, 194.95], "above_lb": 151, "per_step": 0.19, "step_lb": 1}]}
+      ]
+    },
+    "default_fee_by_category_usd": {
+      "toys_games": 4.50,
+      "home_kitchen": 5.00,
+      "sports_outdoors": 5.00,
+      "office_products": 4.00,
+      "pet_supplies": 5.00,
+      "electronics": 4.50,
+      "electronics_accessories": 3.50,
+      "beauty_health": 3.50,
+      "baby": 4.50,
+      "grocery": 3.75,
+      "other": 5.00
+    },
+    "size_tier_reference_usd": {
+      "_note": "Rough reference ranges for showing users where the default comes from. Not used for exact calculation.",
+      "small_standard": { "range": [3.06, 3.60], "example": "phone case, small toy (up to ~1 lb)" },
+      "large_standard": { "range": [3.70, 7.50], "example": "boxed LEGO set, kitchen gadget (up to ~20 lb)" },
+      "small_bulky":    { "range": [9.00, 30.00], "example": "large toy, small furniture" }
+    }
+  },
+
+  "cost_defaults": {
+    "sales_tax_pct": 0.07,
+    "inbound_shipping_per_unit_usd": 0.75,
+    "prep_per_unit_usd": 0.50
+  },
+
+  "status_thresholds": {
+    "min_roi_pct": 30,
+    "min_profit_usd": 3.00,
+    "good_match_score": 80,
+    "uncertain_match_score": 50,
+    "max_amazon_sellers_before_warning": 20,
+    "low_sales_rank": 100000,
+    "trusted_seller_min_rating": 4.5,
+    "trusted_seller_min_reviews": 1000
+  }
+}

@@ -1,0 +1,708 @@
+{
+  "request_id": "887afd56-35c4-4b3f-9f66-d7c5daaf4087",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDFCMVYxMEtB",
+    "title": "Melissa & Doug Wooden Scoop & Serve Ice Cream Counter, Pretend Play Store, 28 Toy Food & Play Kitchen Accessories, Preschool Toys for Girls & Boys 3+",
+    "url": "https://www.amazon.com/dp/B01B1V10KA",
+    "shop": "amazon.com",
+    "price": {
+      "amount": 25.19,
+      "currency": "USD",
+      "text": "$25.19"
+    },
+    "original_price": {
+      "amount": 70.99,
+      "currency": "USD",
+      "text": "$70.99"
+    },
+    "rating": 4.9,
+    "review_count": 18770,
+    "image_url": "https://m.media-amazon.com/images/I/7106ox8f2jL._AC_SL1500_.jpg",
+    "availability": "in_stock",
+    "sponsored": null,
+    "details": {
+      "brand": "Melissa & Doug",
+      "category_path": [
+        "Toys & Games",
+        "Dress Up & Pretend Play",
+        "Kitchen Toys",
+        "Play Food"
+      ],
+      "description": "Bring home the magic of a real ice cream shop with the Melissa & Doug Wooden Scoop & Serve Ice Cream Counter. This 28-piece set offers everything young chefs need to scoop, stack, and serve delicious treats. An amazing addition to any toddler kitchen playset, this Melissa and Doug ice cream set includes eight colorful scoops, six tasty toppings, cones, a cup, utensils, a menu card, and play money — inspiring hours of creative, screen-free fun. Kids love the vibrant colors & details, while parents appreciate its quality and educational value, making it a standout among toddler learning toys for boys and girls alike. For more thrilling role play, combine this with Melissa & Doug toys like a toy vending machine, an Ice Cream toy playset & other play kitchen accessories, to build a pretend play world! For 35+ years, Melissa and Doug has crafted imaginative preschool toys and durable wooden toys built to nurture childhood wonder, with everything from a life-sized grocery store playset to a play kitchen playset and play food to serve plush toys & puppets, to costumes, arts & crafts, and road trip activities for kids. It’s the kind of kid-powered play that builds independence and confidence! From the Manufacturer From classic wooden toys to crafts, pretend play, and games, Melissa & Doug products provide a launch pad to ignite imagination and a sense of wonder in all children so they can discover themselves, their passions, and their purpose. Since the company’s founding more than 25 years ago, Melissa & Doug has consistently delivered innovative products that inspire open-ended thinking, encourage kids to see new possibilities, and offer Countless Ways to Play. It’s part of a bigger vision to Take Back Childhood. Because by giving children a true childhood with the space and freedom to explore their world, we give them a path to realizing their full potential!",
+      "feature_bullets": [
+        "Complete Ice Cream Shop: Kids love scooping & stacking bright wooden scoops & toppings, with a kid friendly ice cream toy scooper, & serving on a countertop with special ports to hold all their treats",
+        "Skill-Building Pretend Play Toys: Kids will boost their memory, hand-eye coordination & counting skills by remembering orders, customizing meals & handling play money, just like a real ice cream shop",
+        "Open-Ended, Screen-Free Play: This premium set of wooden toys features smooth finishes, vibrant toy kitchen accessories, & a sturdy countertop—which also doubles as a toy storage box, for easy cleanup",
+        "Educational Toys for Any Occasion: When buying a birthday gift & holiday gifts for kids, or rewarding little milestones, celebrate the moments that matter with Melissa and Doug toys for boys & girls",
+        "Wholesome Play for 35+ Years: Melissa & Doug inspires kid-powered play with its learning toys for kids, baby & toddler toys, puzzles, games, building toys & stuffed animals, dolls, & even a doll house"
+      ],
+      "price_min": null,
+      "price_max": null,
+      "discount_label": "-65%",
+      "stock": null,
+      "sold_count": 40000,
+      "sold_count_basis": "monthly",
+      "identifiers": [
+        {
+          "type": "asin",
+          "value": "B01B1V10KA"
+        },
+        {
+          "type": "parent_asin",
+          "value": "B0G1X3BJQH"
+        },
+        {
+          "type": "mpn",
+          "value": "9286"
+        },
+        {
+          "type": "gtin",
+          "value": "000772092869"
+        },
+        {
+          "type": "gtin",
+          "value": "681128221234"
+        }
+      ],
+      "specs_raw": [
+        {
+          "name": "Brand Name",
+          "value": "Melissa & Doug"
+        },
+        {
+          "name": "Age Range Description",
+          "value": "Kid"
+        },
+        {
+          "name": "Included Components",
+          "value": "28‑piece set: wooden ice cream counter, 8 scoops, 6 toppings, 2 cones, cup, scooper, tongs, spoon, reusable menu card, 6 bills, counter, 8 wooden ice cream scoops, 6 toppings, 2 cones, plastic cup, scooper, wooden spoon, tongs, reusable menu card, six bills"
+        },
+        {
+          "name": "Unit Count",
+          "value": "1 Count"
+        },
+        {
+          "name": "Sub Brand",
+          "value": "Doug"
+        },
+        {
+          "name": "UPC",
+          "value": "000772092869 681128221234"
+        },
+        {
+          "name": "Global Trade Identification Number",
+          "value": "00000772092869"
+        },
+        {
+          "name": "Number of Packs",
+          "value": "1"
+        },
+        {
+          "name": "Set Name",
+          "value": "Scoop & Serve Ice Cream Counter"
+        },
+        {
+          "name": "Item Type Name",
+          "value": "Pretend Play"
+        },
+        {
+          "name": "Manufacturer",
+          "value": "Melissa & Doug"
+        },
+        {
+          "name": "Model Number",
+          "value": "9286"
+        },
+        {
+          "name": "Manufacturer Part Number",
+          "value": "9286"
+        },
+        {
+          "name": "Manufacturer Warranty Description",
+          "value": "No Warranty"
+        },
+        {
+          "name": "Best Sellers Rank",
+          "value": "#68 in Toys & Games ( See Top 100 in Toys & Games ) #1 in Toy Foods"
+        },
+        {
+          "name": "ASIN",
+          "value": "B01B1V10KA"
+        },
+        {
+          "name": "Customer Reviews",
+          "value": "4.9 4.9 out of 5 stars (18,770) 4.9 out of 5 stars"
+        },
+        {
+          "name": "Manufacturer recommended age",
+          "value": "36 months - 6 years"
+        },
+        {
+          "name": "Size",
+          "value": "13.4 x 8.7 x 7.7"
+        },
+        {
+          "name": "Item Dimensions",
+          "value": "13.43 x 7.72 x 8.7 inches"
+        },
+        {
+          "name": "Item Weight",
+          "value": "2.13 kg"
+        },
+        {
+          "name": "Color",
+          "value": "Multi-color"
+        },
+        {
+          "name": "Theme",
+          "value": "Food, Ice Cream"
+        },
+        {
+          "name": "Material Type",
+          "value": "Wood"
+        },
+        {
+          "name": "Educational Objective",
+          "value": "Number Recognition"
+        }
+      ],
+      "images": [
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/7106ox8f2jL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71Cs8E+J9DL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81UYA8MLBfL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71m4TFGAElL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81VjrkFxVQL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81o1tLaORfL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81kJBGtyTaL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81TI7koOc2L._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81iFIH02JWL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71wMh+-b6GL._AC_SL1500_.jpg"
+        }
+      ],
+      "image_count": 10,
+      "option_names": [
+        "Edition"
+      ],
+      "variant_count": 1,
+      "variants": [
+        {
+          "available": true,
+          "discount_label": null,
+          "final_price": 25.19,
+          "id": "B01B1V10KA",
+          "image_url": "https://m.media-amazon.com/images/I/7106ox8f2jL._AC_SL1500_.jpg",
+          "name": "MAIN",
+          "options": {
+            "Edition": "MAIN"
+          },
+          "price_before_discount": 70.99,
+          "sku": null,
+          "stock": null
+        }
+      ],
+      "seller": {
+        "id": "ATVPDKIKX0DER",
+        "name": "Amazon.com",
+        "type": "official",
+        "url": "https://www.amazon.com"
+      },
+      "rating_scale": 5,
+      "warnings": [],
+      "best_sellers_rank": [
+        {
+          "category": "Toys & Games",
+          "rank": 68
+        },
+        {
+          "category": "Toy Foods",
+          "rank": 1
+        }
+      ],
+      "condition": "new",
+      "dimensions": null,
+      "weight": "2.13 kg",
+      "model_number": "9286",
+      "manufacturer": "Melissa & Doug",
+      "date_first_available": null,
+      "ships_from": "Amazon.com",
+      "fulfilled_by_amazon": true,
+      "prime": null,
+      "amazons_choice": true,
+      "best_seller_badge": null,
+      "deal_badge": null,
+      "coupon": null,
+      "unit_price": null,
+      "subscribe_save_price": null,
+      "shipping_price": 0,
+      "delivery": [
+        {
+          "condition": "on orders shipped by Amazon over $35",
+          "date": "Tuesday, December 8",
+          "price": "FREE",
+          "text": "FREE delivery Tuesday, December 8 on orders shipped by Amazon over $35"
+        },
+        {
+          "condition": null,
+          "date": "Sunday, December 6",
+          "price": "fastest",
+          "text": "Or fastest delivery Sunday, December 6"
+        }
+      ],
+      "return_policy": "FREE refund/replacement until Jan 31, 2027",
+      "offers_count": 10,
+      "offers_min_price": 25.19,
+      "max_order_quantity": 3,
+      "brand_store_url": null,
+      "rating_distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 5,
+        "5": 94
+      },
+      "review_summary": "Customers find this pretend play toy to be well-made and durable, with a sturdy plastic menu and pieces that don't fall apart. The ice cream counter receives positive feedback for its cuteness, with one customer noting its adorable variety of toppings, and customers report their children play with it for hours. Customers consider it a great value, with one mentioning it's their best investment.",
+      "product_overview": [],
+      "whats_in_the_box": [
+        "28‑piece set: wooden ice cream counter, 8 scoops, 6 toppings, 2 cones, cup, scooper, tongs, spoon, reusable menu card, 6 bills",
+        "counter, 8 wooden ice cream scoops, 6 toppings, 2 cones, plastic cup, scooper, wooden spoon, tongs, reusable menu card, six bills"
+      ],
+      "important_information": [
+        {
+          "name": "Directions",
+          "value": "Remove the ice cream counter play set from its packaging."
+        }
+      ],
+      "videos": [
+        {
+          "duration_seconds": 63,
+          "thumbnail": "https://m.media-amazon.com/images/I/615cR2Lq6pL.SX522_.jpg",
+          "title": "Melissa & Doug Wooden Scoop and Serve Ice Cream Counter",
+          "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/0c469991-17e6-4920-b72f-bfb94636b3a4/default.jobtemplate.hls.m3u8"
+        },
+        {
+          "duration_seconds": 72,
+          "thumbnail": "https://m.media-amazon.com/images/I/81VeiPu9qIL.SX522_.jpg",
+          "title": "Melissa & Doug, Scoop & Serve Ice Cream Counter",
+          "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/ca77194f-bde6-495a-83a6-29f7f11026b6/default.jobtemplate.hls.m3u8"
+        }
+      ],
+      "related_products": [
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81KvUmtBmwL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DFTWN3K4",
+          "sponsored": true,
+          "title": "Wooden Ice Cream Counter Playset, Pretend Play Food Store Toy, Play Kitchen Accesso...",
+          "url": "https://www.amazon.com/dp/B0DFTWN3K4"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81QStzCNm7L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DGLGM8B4",
+          "sponsored": true,
+          "title": "Wooden Ice Cream Toys Set Pretend Play Food Store for Kids Serve Ice Cream Counter ...",
+          "url": "https://www.amazon.com/dp/B0DGLGM8B4"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71rK1E-w9qL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0HJ2V5P4P",
+          "sponsored": true,
+          "title": "Unicorn Race Track Slide Toy W/ Light-Up Horn, Toy for 1-3 Years Old Girls | Toddle...",
+          "url": "https://www.amazon.com/dp/B0HJ2V5P4P"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71gs0kT-IKL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B00H4SKSPS",
+          "sponsored": true,
+          "title": "Melissa & Doug Fridge Fillers Grocery Play Food Cartons (8 Pieces) Wooden Toy Groceries, Pretend Play Food, Kitchen Accessories for Kids Ages 3+ - FSC Certified",
+          "url": "https://www.amazon.com/dp/B00H4SKSPS"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81wrnzIw1zL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0C3HBCDT2",
+          "sponsored": true,
+          "title": "100 PCS Cutting Play Food Toy for Kids Kitchen, Pretend Food Toys for Toddlers, Pla...",
+          "url": "https://www.amazon.com/dp/B0C3HBCDT2"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71at1uHrk4L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FH9RZC6N",
+          "sponsored": true,
+          "title": "TOY Life Wooden Ocean Puzzles for Toddlers 1-3, 6 Animal Montessori Toys | Sea Creature Picture Guide Boards for Learning, Educational Xmas Gift for 1 2 3 Year Old Preschool Boys Girls, Ages 2-4",
+          "url": "https://www.amazon.com/dp/B0FH9RZC6N"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71atop+52mL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DB2LKG9J",
+          "sponsored": true,
+          "title": "Wooden Ice Cream Toys – 32 pcs Pretend Ice Cream Play Set with Scooper, Menu, Fake Money & Storage | Wooden Play Store Counter Shop & Toy Gift for Toddlers Girls Boys Ages 3 4 5 6 7 8",
+          "url": "https://www.amazon.com/dp/B0DB2LKG9J"
+        },
+        {
+          "group": "Featured items you may like",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/91MSwcg5jkL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B08NWGM9FD",
+          "sponsored": false,
+          "title": "Amazon Basics Pretend Play Food Toy Set for Kids Ages 3 and Up, 150 Pieces, Multicolor",
+          "url": "https://www.amazon.com/dp/B08NWGM9FD"
+        },
+        {
+          "group": "Featured items you may like",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/718vRh1nyXL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B0D4PPXMZ3",
+          "sponsored": false,
+          "title": "Wooden Ice Cream Counter Toys Set, Pretend Play Food Set for Kids | ice cream counter shop for kids, pretend play food with scoop & menu & fake money, gift for boys and girls ages 3+",
+          "url": "https://www.amazon.com/dp/B0D4PPXMZ3"
+        },
+        {
+          "group": "Featured items you may like",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/61ZnUquTtKL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B08P5KKWBQ",
+          "sponsored": false,
+          "title": "Amazon Basics Wooden Shape Sorter and Rainbow Stacker Classic Baby Toy Set-Sorting Play for Infants Age 12M+, Medium, Multicolor",
+          "url": "https://www.amazon.com/dp/B08P5KKWBQ"
+        },
+        {
+          "group": "Featured items you may like",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/71dmCkrd4hL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B075KX9NS7",
+          "sponsored": false,
+          "title": "Melissa & Doug Top & Bake Wooden Pizza Counter Pretend Play Set | 41 Pieces, Wooden Pizza Countertop and Oven, Felt & Wood Toppings, Pretend Play Cooking Toy, Preschool Toys for Kids, Ages 3+",
+          "url": "https://www.amazon.com/dp/B075KX9NS7"
+        },
+        {
+          "group": "Featured items you may like",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/811-GSK+fLL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B0CC1ZQN1Y",
+          "sponsored": false,
+          "title": "WHOHOLL Wooden Ice Cream Toys Kids Play Store Pretend Toy for Toddlers, Play Kitchen Accessories with Scoop, Menu, Ice Cream Play Set Birthday for Boys Girls 3 4 5 6 Year Old",
+          "url": "https://www.amazon.com/dp/B0CC1ZQN1Y"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/ba0bbeba-5039-46c3-b07f-b3d3f5112507.__AC_SR166,182___.jpg",
+          "product_id": "B07PBXRJ7G",
+          "sponsored": false,
+          "title": "Melissa & Doug Let's Play House Dust! Sweep! Mop! 6 Piece Pretend Play Set",
+          "url": "https://www.amazon.com/dp/B07PBXRJ7G"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/25e4fb2a-5dbc-4b24-b756-8744f1de9704.__AC_SR166,182___.jpg",
+          "product_id": "B000FS70QE",
+          "sponsored": false,
+          "title": "Melissa & Doug Farm Animals Jumbo Knob Wooden Puzzle Wooden Peg Chunky Baby Puzzle, Preschoool Le...",
+          "url": "https://www.amazon.com/dp/B000FS70QE"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/16503328-36aa-4cc6-ad4a-f72cf2f7001a.__AC_SR166,182___.jpg",
+          "product_id": "B01B1V10KA",
+          "sponsored": false,
+          "title": "Melissa & Doug Wooden Scoop and Serve Ice Cream Counter With Play Food and Accessories (28 Pcs) P...",
+          "url": "https://www.amazon.com/dp/B01B1V10KA"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/9bca84bb-2160-4e19-bc12-a384dac322fb.__AC_SR166,182___.jpg",
+          "product_id": "B01B1UUNCW",
+          "sponsored": false,
+          "title": "Melissa & Doug Double-Sided Magnetic Tabletop Art Easel - Dry-Erase Board and Chalkboard",
+          "url": "https://www.amazon.com/dp/B01B1UUNCW"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/dafdac3c-5cb5-43ca-9da5-482ca8da8265.__AC_SR166,182___.jpg",
+          "product_id": "B01B1TIJWE",
+          "sponsored": false,
+          "title": "Melissa & Doug On the Go Water Wow! Reusable Water-Reveal Activity Pad - Safari - FSC Certified",
+          "url": "https://www.amazon.com/dp/B01B1TIJWE"
+        },
+        {
+          "group": "From the brand",
+          "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/114b053f-0a2e-405d-a97a-7abe5360ba15.__AC_SR166,182___.jpg",
+          "product_id": "1223062503",
+          "sponsored": false,
+          "title": "Melissa & Doug Latches Wooden Activity Board",
+          "url": "https://www.amazon.com/dp/1223062503"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/61qrAP4G7CL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0H3CCYQBG",
+          "sponsored": true,
+          "title": "Original Plasma Car with Light Up Wheels Ride On Toy for Kids, Pink/Purple | Wiggle Car for Kids, Ride On Toys for Kids 4-8, No Batteries or Pedals, Indoor Outdoor Ride On, Holds 100 lbs, Ages 3 and Up",
+          "url": "https://www.amazon.com/dp/B0H3CCYQBG"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/61E5ovm+CoL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0HJPY7KDS",
+          "sponsored": true,
+          "title": "Pretend Play Kids' Toaster",
+          "url": "https://www.amazon.com/dp/B0HJPY7KDS"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71L8qayDM8L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B06ZY7QJGM",
+          "sponsored": true,
+          "title": "Original 3D Wooden Brain Teaser Puzzle - 3D Puzzle for Kids 6+ & Adults, Desk Toy D...",
+          "url": "https://www.amazon.com/dp/B06ZY7QJGM"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81S9pmqE6lL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GTQNZLNG",
+          "sponsored": true,
+          "title": "Ice Cream Toy for Kids 3-6, Wooden Ice Cream Shop Play Set with Counter, Apron, DIY...",
+          "url": "https://www.amazon.com/dp/B0GTQNZLNG"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JCwmfRlKAsSUQFI9k4p-DTIAAAGiNvXhPQEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICARUhri&w=0&bi=imv1c_ek8OQ8ltAPbJQio2foSzgEQ2oJSh9qKur7R4ZZLO7hRUQYoHl0QnDqZs1q8Korw7BuW0U8bpk05kyYzs744KCskVxaaln7d_Y7MAGruARNEu78BkSh6UI8JMztZLmdUBANIhiLtUH-Sose59uu5dyB99iBC2u_IitBk64RqZA6gklk1aq6fxnpY-m34Md8Z20AFj5khLHwdI7E5unesNlJDeZKZ6vVfzzZcDEUAGxs6-mJeZjP1ia1vJ1mkaJbk5qLzAOD3jboh_RZ67_pUmATpmE1Qj0t8BlTN6Fhiin2cT_aZCswqM1ISFnIFoikMKARK1sXNBjJw5ZspAJ7CSm6xaRKBUytjT0nw4K5W7QQvdRb21o7oUHjtppPtsVEyJVdem-X9yLNnmwqIxCInEY7M",
+          "product_id": "B0DLKW6N5R",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0DLKW6N5R"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JCHeH4s5HxnGaXw1QN2ejZwAAAGiNvXhPgEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICB_3oJk&w=0&bi=imv1c_ek8OQ8ltAPbJQio2foSzgEQ2oJSh9qKur7R4ZZLO7hRUQYoHl0QnDqZs1q8Korw7BuW0U8bpk05kyYzs7_R0_bZSytQf4L7O68936EEFRtVek8ZkSh6UI8JMztZLmdXhHdYphF2x6PWoTeObr-5dMP5kaAuyTf_CsQPKCPmA60nJf6xPq6ex4r_8VgitLtUpU--F0RtLHwfITUfHHnoanszEichgkNXnABsXPKIoGPDtskmXbI9ZdLbXdwh0MKh0PInfCQL8cOqZK4vpyzaMZBx4TUFOZMf_CiVIBYXbh4pp8sIkutrgx9oU9Xi33P3RQwEoyCsfseMiZ2qieYU-xbJPKRa88s7Cn2fqJiWj42Gr3qtLPJ1FCxXNjvhsXbu0qXFrJ-SsopEKfDkuHV9YS-s",
+          "product_id": "B0CSHSN1LY",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0CSHSN1LY"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JKO63rXatDFhcfb6jRt7HpkAAAGiNvXhPgEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICDqCrxr&w=0&bi=imv1c_ek8OQ8ltAPbJQio2foSzgEQ2oJSh9qKur7R4ZZLO7hRUQYoHl0QnDqZs1q8Korw7BuW0U8bpk05kyYLsnwJI-3qZDSEZZUzNGnAz5s53f69Tb8ZkSh6UI8JMztZLmdXh8dPNha1EAfCotxp2tu5dPOJ4aPNXQPPCtQk-FQWBAbDca0Raa7Ax4sMh9NC34cyd1mqCBE-eVpIZs9cAFfQ8ULYXv_OzppIKSMxtM-X9cNvlCk-8McTqy-aEZckEDoL4T8h54eh7MKWaoCdRii69-2gBxHMHL6FGQtSQtojA4mkh5wqxnQwc8YMrcrdtkvA2D0_iUEWc3Rmg2A4xxG3IRFPbeYPDkp1OGlqNRt7cqhB57Mu7vjnM6dqDig5PBnCMZf8Ltmyz6RTPgiA",
+          "product_id": "B08H8DT32C",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B08H8DT32C"
+        }
+      ],
+      "part_number": "9286",
+      "ingredients": null,
+      "from_the_manufacturer": {
+        "images": [
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/3adaa158-cac0-4c4c-9b77-cc4ebcf0fe7c.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/9f32f3f4-9b82-4cde-9b0d-3c7bc1497ff8.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/97d7fb78-5e77-4d5b-9c79-528619c0a685.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/0c5bea2a-4b99-4798-8544-a7c0a31941cf.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/6aac84ac-96e9-43ea-911a-e8268dbb476e.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/1dc61fac-cc4d-49fa-9bcf-61389fa9c855.__CR0,0,1464,600_PT0_SX1464_V1___.jpg"
+        ],
+        "text": "How does this toy help with learning? It helps kids develop fine motor skills with the scooper, practices counting with money and scoops, and encourages social skills as they role-play being a customer or an ice cream parlor owner. How does the magic scooper work? The scooper has a magnet inside that allows it to 'pick up' one of the eight wooden ice cream scoops and then release it onto a cone or into the cup, providing a fun and frustration-free play experience. How many ice cream flavors are included? The set comes with eight different wooden scoops of ice cream, including classic flavors like vanilla and chocolate, allowing for lots of creative combinations for customers to choose from. Is this toy good for a three-year-old? Yes, the Scoop & Serve Ice Cream Counter is designed and safety-tested for children ages 3 and up. The pieces are chunky and easy for small hands to grasp and manipulate. Are batteries needed for this toy? No batteries are required. This entire wooden play set is powered by a child's imagination, from the magnetic scooper to the pretend money, for uninterrupted, screen-free play."
+      },
+      "from_the_brand": {
+        "images": [
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/15daf52f-b67d-4e76-b391-f1badbf3d77d.__CR0,0,1464,625_PT0_SX1464_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/c9ddee36-a1cd-41a0-b844-aee37631a550.__CR0,0,362,453_PT0_SX362_V1___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/ba0bbeba-5039-46c3-b07f-b3d3f5112507.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/82e0f9ac-5441-4060-afe3-627b0de6d11c.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/8a14b8ba-802d-410d-872f-8ecbe44068ab.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/4a418076-8fa5-4c1b-9852-e16456213be5.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/25e4fb2a-5dbc-4b24-b756-8744f1de9704.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/3a70785d-4340-4c76-92d5-7caabdc56554.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/6d513d4c-e695-4efe-913b-bee7b803556a.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/e2def0cb-c7ea-4a46-b063-fc514f11e82a.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/16503328-36aa-4cc6-ad4a-f72cf2f7001a.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/75c37cc6-2573-4bad-b1a0-9006ce7d4f33.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/80789781-4941-4706-b2c1-032179bb9bdf.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/7a2f50ae-4d0c-4ac3-a295-d5a205255566.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/9bca84bb-2160-4e19-bc12-a384dac322fb.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/4608c4d9-f195-476d-a174-ef926f0778e8.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/f0660d49-f1f7-4469-a105-a72fc5dc1ab7.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/455de677-bfb4-4744-bef8-46475d4504b6.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/dafdac3c-5cb5-43ca-9da5-482ca8da8265.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/c2a309c5-b2c7-464f-a824-f573ce41a694.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/02392178-fcd8-4482-a509-f6e6d7f0c4cb.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/6014ffa3-34f8-4205-bd45-72970b49a788.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/114b053f-0a2e-405d-a97a-7abe5360ba15.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/d105b02f-abc3-4664-992a-bcf3a5610212.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/6aee8f6a-d45a-4b5f-a8e5-3abe27b5b2c1.__AC_SR166,182___.jpg",
+          "https://m.media-amazon.com/images/S/aplus-media-library-service-media/102e92cd-694a-47ce-87b3-45a5da9bc516.__AC_SR166,182___.jpg"
+        ],
+        "text": "PRETEND PLAY Visit the Store PUZZLES Visit the Store PLAY FOOD SETS Visit the Store ARTS & CRAFTS Visit the Store ON-THE-GO ACTIVITIES Visit the Store DEVELOPMENTAL TOYS Visit the Store"
+      },
+      "documents": [],
+      "warranty_and_support": [
+        {
+          "name": "Warranty & Support",
+          "value": "Amazon.com Return Policy : Amazon.com Voluntary 30-Day Return Guarantee: You can return many items you have purchased within 30 days following delivery of the item to you. Our Voluntary 30-Day Return Guarantee does not affect your legal right of withdrawal in any way. You can find out more about the exceptions and conditions here ."
+        },
+        {
+          "name": "Manufacturer Warranty Description",
+          "value": "No Warranty"
+        }
+      ],
+      "sustainability_features": [],
+      "protection_plans": [],
+      "other_sellers": [],
+      "newer_model": null,
+      "sponsored_products": [
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81KvUmtBmwL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DFTWN3K4",
+          "sponsored": true,
+          "title": "Wooden Ice Cream Counter Playset, Pretend Play Food Store Toy, Play Kitchen Accesso...",
+          "url": "https://www.amazon.com/dp/B0DFTWN3K4"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81QStzCNm7L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DGLGM8B4",
+          "sponsored": true,
+          "title": "Wooden Ice Cream Toys Set Pretend Play Food Store for Kids Serve Ice Cream Counter ...",
+          "url": "https://www.amazon.com/dp/B0DGLGM8B4"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71rK1E-w9qL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0HJ2V5P4P",
+          "sponsored": true,
+          "title": "Unicorn Race Track Slide Toy W/ Light-Up Horn, Toy for 1-3 Years Old Girls | Toddle...",
+          "url": "https://www.amazon.com/dp/B0HJ2V5P4P"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71gs0kT-IKL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B00H4SKSPS",
+          "sponsored": true,
+          "title": "Melissa & Doug Fridge Fillers Grocery Play Food Cartons (8 Pieces) Wooden Toy Groceries, Pretend Play Food, Kitchen Accessories for Kids Ages 3+ - FSC Certified",
+          "url": "https://www.amazon.com/dp/B00H4SKSPS"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81wrnzIw1zL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0C3HBCDT2",
+          "sponsored": true,
+          "title": "100 PCS Cutting Play Food Toy for Kids Kitchen, Pretend Food Toys for Toddlers, Pla...",
+          "url": "https://www.amazon.com/dp/B0C3HBCDT2"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71at1uHrk4L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0FH9RZC6N",
+          "sponsored": true,
+          "title": "TOY Life Wooden Ocean Puzzles for Toddlers 1-3, 6 Animal Montessori Toys | Sea Creature Picture Guide Boards for Learning, Educational Xmas Gift for 1 2 3 Year Old Preschool Boys Girls, Ages 2-4",
+          "url": "https://www.amazon.com/dp/B0FH9RZC6N"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71atop+52mL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0DB2LKG9J",
+          "sponsored": true,
+          "title": "Wooden Ice Cream Toys – 32 pcs Pretend Ice Cream Play Set with Scooper, Menu, Fake Money & Storage | Wooden Play Store Counter Shop & Toy Gift for Toddlers Girls Boys Ages 3 4 5 6 7 8",
+          "url": "https://www.amazon.com/dp/B0DB2LKG9J"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/61qrAP4G7CL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0H3CCYQBG",
+          "sponsored": true,
+          "title": "Original Plasma Car with Light Up Wheels Ride On Toy for Kids, Pink/Purple | Wiggle Car for Kids, Ride On Toys for Kids 4-8, No Batteries or Pedals, Indoor Outdoor Ride On, Holds 100 lbs, Ages 3 and Up",
+          "url": "https://www.amazon.com/dp/B0H3CCYQBG"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/61E5ovm+CoL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0HJPY7KDS",
+          "sponsored": true,
+          "title": "Pretend Play Kids' Toaster",
+          "url": "https://www.amazon.com/dp/B0HJPY7KDS"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/71L8qayDM8L._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B06ZY7QJGM",
+          "sponsored": true,
+          "title": "Original 3D Wooden Brain Teaser Puzzle - 3D Puzzle for Kids 6+ & Adults, Desk Toy D...",
+          "url": "https://www.amazon.com/dp/B06ZY7QJGM"
+        },
+        {
+          "group": "Products related to this item",
+          "image_url": "https://m.media-amazon.com/images/I/81S9pmqE6lL._AC_UF480,480_SR480,480_.jpg",
+          "product_id": "B0GTQNZLNG",
+          "sponsored": true,
+          "title": "Ice Cream Toy for Kids 3-6, Wooden Ice Cream Shop Play Set with Counter, Apron, DIY...",
+          "url": "https://www.amazon.com/dp/B0GTQNZLNG"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JCwmfRlKAsSUQFI9k4p-DTIAAAGiNvXhPQEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICARUhri&w=0&bi=imv1c_ek8OQ8ltAPbJQio2foSzgEQ2oJSh9qKur7R4ZZLO7hRUQYoHl0QnDqZs1q8Korw7BuW0U8bpk05kyYzs744KCskVxaaln7d_Y7MAGruARNEu78BkSh6UI8JMztZLmdUBANIhiLtUH-Sose59uu5dyB99iBC2u_IitBk64RqZA6gklk1aq6fxnpY-m34Md8Z20AFj5khLHwdI7E5unesNlJDeZKZ6vVfzzZcDEUAGxs6-mJeZjP1ia1vJ1mkaJbk5qLzAOD3jboh_RZ67_pUmATpmE1Qj0t8BlTN6Fhiin2cT_aZCswqM1ISFnIFoikMKARK1sXNBjJw5ZspAJ7CSm6xaRKBUytjT0nw4K5W7QQvdRb21o7oUHjtppPtsVEyJVdem-X9yLNnmwqIxCInEY7M",
+          "product_id": "B0DLKW6N5R",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0DLKW6N5R"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JCHeH4s5HxnGaXw1QN2ejZwAAAGiNvXhPgEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICB_3oJk&w=0&bi=imv1c_ek8OQ8ltAPbJQio2foSzgEQ2oJSh9qKur7R4ZZLO7hRUQYoHl0QnDqZs1q8Korw7BuW0U8bpk05kyYzs7_R0_bZSytQf4L7O68936EEFRtVek8ZkSh6UI8JMztZLmdXhHdYphF2x6PWoTeObr-5dMP5kaAuyTf_CsQPKCPmA60nJf6xPq6ex4r_8VgitLtUpU--F0RtLHwfITUfHHnoanszEichgkNXnABsXPKIoGPDtskmXbI9ZdLbXdwh0MKh0PInfCQL8cOqZK4vpyzaMZBx4TUFOZMf_CiVIBYXbh4pp8sIkutrgx9oU9Xi33P3RQwEoyCsfseMiZ2qieYU-xbJPKRa88s7Cn2fqJiWj42Gr3qtLPJ1FCxXNjvhsXbu0qXFrJ-SsopEKfDkuHV9YS-s",
+          "product_id": "B0CSHSN1LY",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B0CSHSN1LY"
+        },
+        {
+          "group": "Similar brands on Amazon",
+          "image_url": "https://aax-us-east-retail-direct.amazon.com/e/is/D8A8F2B64B75DAA625F6833085AA5FF3/impb?b=JKO63rXatDFhcfb6jRt7HpkAAAGiNvXhPgEAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDIgICDqCrxr&w=0&bi=imv1c_ek8OQ8ltAPbJQio2foSzgEQ2oJSh9qKur7R4ZZLO7hRUQYoHl0QnDqZs1q8Korw7BuW0U8bpk05kyYLsnwJI-3qZDSEZZUzNGnAz5s53f69Tb8ZkSh6UI8JMztZLmdXh8dPNha1EAfCotxp2tu5dPOJ4aPNXQPPCtQk-FQWBAbDca0Raa7Ax4sMh9NC34cyd1mqCBE-eVpIZs9cAFfQ8ULYXv_OzppIKSMxtM-X9cNvlCk-8McTqy-aEZckEDoL4T8h54eh7MKWaoCdRii69-2gBxHMHL6FGQtSQtojA4mkh5wqxnQwc8YMrcrdtkvA2D0_iUEWc3Rmg2A4xxG3IRFPbeYPDkp1OGlqNRt7cqhB57Mu7vjnM6dqDig5PBnCMZf8Ltmyz6RTPgiA",
+          "product_id": "B08H8DT32C",
+          "sponsored": true,
+          "title": null,
+          "url": "https://www.amazon.com/dp/B08H8DT32C"
+        }
+      ],
+      "delivery_location": {
+        "city": "The Bronx",
+        "postal_code": "10473",
+        "text": "The Bronx 10473"
+      },
+      "top_reviews": []
+    }
+  },
+  "meta": {
+    "as_of": "2026-12-02T13:33:58.167Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 10070
+  }
+}

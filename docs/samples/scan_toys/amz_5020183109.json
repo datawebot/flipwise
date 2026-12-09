@@ -1,0 +1,187 @@
+{
+  "request_id": "7e5d64b0-cfef-409f-914b-a0d33123b4d3",
+  "status": "done",
+  "products": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENCNkpCSlpY",
+      "title": "Barbie Careers Gymnastics Doll & Themed Accessories Playset",
+      "url": "https://www.amazon.com/dp/B0CB6JBJZX",
+      "shop": "amazon.com",
+      "price": null,
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 4900,
+      "image_url": "https://m.media-amazon.com/images/I/71QI4wjnL0L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENCNkpXTDc1",
+      "title": "​Barbie Gymnastics Doll & Accessories Playset",
+      "url": "https://www.amazon.com/dp/B0CB6JWL75",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 20.99,
+        "currency": "USD",
+        "text": "$20.99"
+      },
+      "original_price": {
+        "amount": 25.59,
+        "currency": "USD",
+        "text": "$25.59"
+      },
+      "rating": 4.8,
+      "review_count": 4900,
+      "image_url": "https://m.media-amazon.com/images/I/817XhkGaVIL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDhINVZWMlZQ",
+      "title": "Barbie Rhythmic Gymnast Doll & Themed Accessories",
+      "url": "https://www.amazon.com/dp/B08H5VV2VP",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 9.93,
+        "currency": "USD",
+        "text": "$9.93"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 2500,
+      "image_url": "https://m.media-amazon.com/images/I/719itr1BTkL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEczUTVIR0NQ",
+      "title": "Barbie Team Barbie Roll and Reveal Soccer Player Doll and Accessories",
+      "url": "https://www.amazon.com/dp/B0G3Q5HGCP",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 27.9,
+        "currency": "USD",
+        "text": "$27.90"
+      },
+      "original_price": null,
+      "rating": 4.7,
+      "review_count": 116,
+      "image_url": "https://m.media-amazon.com/images/I/61+uw8DXNBL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEI2MjdSVkg2",
+      "title": "​Barbie Doll, Kids Toys, Brunette Doll with Pet Puppy",
+      "url": "https://www.amazon.com/dp/B0B627RVH6",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 16.5,
+        "currency": "USD",
+        "text": "$16.50"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 885,
+      "image_url": "https://m.media-amazon.com/images/I/61xjw-z+PGL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZHRkozSE1a",
+      "title": "​Barbie Fashionistas Doll #244 with Purple-Streaked Brown Hair",
+      "url": "https://www.amazon.com/dp/B0FGFJ3HMZ",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 7.99,
+        "currency": "USD",
+        "text": "$7.99"
+      },
+      "original_price": {
+        "amount": 11.99,
+        "currency": "USD",
+        "text": "$11.99"
+      },
+      "rating": 4.8,
+      "review_count": 377,
+      "image_url": "https://m.media-amazon.com/images/I/51xqarIgITL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEc0NE1YVkNW",
+      "title": "Barbie Signature Totally Hair Don’t Care Brooklyn Doll",
+      "url": "https://www.amazon.com/dp/B0G44MXVCV",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 50,
+        "currency": "USD",
+        "text": "$50.00"
+      },
+      "original_price": null,
+      "rating": 4.5,
+      "review_count": 31,
+      "image_url": "https://m.media-amazon.com/images/I/91e6jK8MfqL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEc0M1lIREIy",
+      "title": "Barbie Deluxe Style Doll #16 in Pink Vinyl Barbiecore Skirt",
+      "url": "https://www.amazon.com/dp/B0G43YHDB2",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 19.99,
+        "currency": "USD",
+        "text": "$19.99"
+      },
+      "original_price": null,
+      "rating": 4.6,
+      "review_count": 188,
+      "image_url": "https://m.media-amazon.com/images/I/71iHmFldjwL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEczWDlNQkpZ",
+      "title": "Barbie Team Barbie Roll and Reveal Tennis Player Doll and Accessories",
+      "url": "https://www.amazon.com/dp/B0G3X9MBJY",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 27.9,
+        "currency": "USD",
+        "text": "$27.90"
+      },
+      "original_price": null,
+      "rating": 4.7,
+      "review_count": 116,
+      "image_url": "https://m.media-amazon.com/images/I/61WeZUItTxL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDhIRzNWMkpO",
+      "title": "Barbie Chelsea Can Be Playset with Brunette Chelsea Rockstar Doll (6-in), Guitar, Microphone, Headphones, 2 VIP Tickets, Star-Shaped Glasses, Great Gift for Ages 3 Years Old & Up",
+      "url": "https://www.amazon.com/dp/B08HG3V2JN",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 16.87,
+        "currency": "USD",
+        "text": "$16.87"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 1000,
+      "image_url": "https://m.media-amazon.com/images/I/514Ko2TIEjL.jpg",
+      "availability": null,
+      "sponsored": false
+    }
+  ],
+  "next_cursor": null,
+  "meta": {
+    "as_of": "2026-12-02T13:40:20.261Z",
+    "country": "US",
+    "credits_used": 5,
+    "credits_left": 10048
+  }
+}

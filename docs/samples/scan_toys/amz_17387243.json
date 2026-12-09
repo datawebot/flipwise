@@ -1,0 +1,318 @@
+{
+  "request_id": "8356aabf-9229-40e9-9ad3-953405eb27a7",
+  "status": "done",
+  "products": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAxNDZLMEk2",
+      "title": "Melissa & Doug Slice & Bake Cookie Set Wooden Pretend Play Food Toys",
+      "url": "https://www.amazon.com/dp/B00146K0I6",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 21.13,
+        "currency": "USD",
+        "text": "$21.13"
+      },
+      "original_price": {
+        "amount": 30.99,
+        "currency": "USD",
+        "text": "$30.99"
+      },
+      "rating": 4.9,
+      "review_count": 18400,
+      "image_url": "https://m.media-amazon.com/images/I/71Go-ywlovL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDA5UTNZWDhX",
+      "title": "Melissa & Doug Slice & Bake Christmas Wooden Cookie Play Set",
+      "url": "https://www.amazon.com/dp/B009Q3YX8W",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 24.99,
+        "currency": "USD",
+        "text": "$24.99"
+      },
+      "original_price": {
+        "amount": 30.99,
+        "currency": "USD",
+        "text": "$30.99"
+      },
+      "rating": 4.9,
+      "review_count": 3900,
+      "image_url": "https://m.media-amazon.com/images/I/81aWoW5dzwL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENZR1cyNFdK",
+      "title": "Wooden Cookie Play Food Set for Kids Kitchen Accessories Food Toys",
+      "url": "https://www.amazon.com/dp/B0CYGW24WJ",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 21.99,
+        "currency": "USD",
+        "text": "$21.99"
+      },
+      "original_price": {
+        "amount": 31.99,
+        "currency": "USD",
+        "text": "$31.99"
+      },
+      "rating": 4.8,
+      "review_count": 2800,
+      "image_url": "https://m.media-amazon.com/images/I/81fLBSG7vNL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEM4QjlZMldN",
+      "title": "JOYIN Learning Toys Play Food Set for Kids, Cutting Food for Preschool Activities, Play Kitchen Accessories, Educational Toys, Color Sorting Set for Boys & Girls, Back to School Gifts for Kids",
+      "url": "https://www.amazon.com/dp/B0C8B9Y2WM",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 23.99,
+        "currency": "USD",
+        "text": "$23.99"
+      },
+      "original_price": {
+        "amount": 29.99,
+        "currency": "USD",
+        "text": "$29.99"
+      },
+      "rating": 4.8,
+      "review_count": 3100,
+      "image_url": "https://m.media-amazon.com/images/I/913pg0-YKWL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAwMEJYOE1B",
+      "title": "Melissa & Doug Food Groups, 21-Piece Wooden Toys Set of Pretend Play Food & Kids Play Kitchen Accessories, Preschool Toys for Girls & Boys Ages 3+",
+      "url": "https://www.amazon.com/dp/B0000BX8MA",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 12.51,
+        "currency": "USD",
+        "text": "$12.51"
+      },
+      "original_price": {
+        "amount": 23.79,
+        "currency": "USD",
+        "text": "$23.79"
+      },
+      "rating": 4.8,
+      "review_count": 37400,
+      "image_url": "https://m.media-amazon.com/images/I/81Az1cZRd9L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEM2TEhHM0Qy",
+      "title": "78Pc Cutting Play Food with Storage Bag, Fake Food with Pizza Toy",
+      "url": "https://www.amazon.com/dp/B0C6LHG3D2",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 21.79,
+        "currency": "USD",
+        "text": "$21.79"
+      },
+      "original_price": {
+        "amount": 22.94,
+        "currency": "USD",
+        "text": "$22.94"
+      },
+      "rating": 4.8,
+      "review_count": 3700,
+      "image_url": "https://m.media-amazon.com/images/I/81UDHRydS8L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDk1MlZaUlQy",
+      "title": "Play Kitchen Accessories, Wooden Play Food, Cooking Set with Stainless Steel Cookware Pots and Pans Utensils, Apron, Chef Hat, ​Cutting Food Kitchen Playset for Girls and Boys",
+      "url": "https://www.amazon.com/dp/B0952VZRT2",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 26.99,
+        "currency": "USD",
+        "text": "$26.99"
+      },
+      "original_price": {
+        "amount": 29.96,
+        "currency": "USD",
+        "text": "$29.96"
+      },
+      "rating": 4.7,
+      "review_count": 1600,
+      "image_url": "https://m.media-amazon.com/images/I/81FOpSXbw+L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDA2SzIwSVU0",
+      "title": "Melissa & Doug Triple-Layer Party Cake Wooden Play Food Set - Birthday Cake Pretend Food Play Set for Toddlers, Kids Ages 3+",
+      "url": "https://www.amazon.com/dp/B006K20IU4",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 18.19,
+        "currency": "USD",
+        "text": "$18.19"
+      },
+      "original_price": {
+        "amount": 30.99,
+        "currency": "USD",
+        "text": "$30.99"
+      },
+      "rating": 4.8,
+      "review_count": 3900,
+      "image_url": "https://m.media-amazon.com/images/I/71nJNz-QKgL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAyTEswTUZL",
+      "title": "Melissa & Doug Bake & Decorate Wooden Cupcake Kit, with Play Food, Toppings & Play Kitchen Accessories, Preschool Learning Toys for Girls & Boys 3+",
+      "url": "https://www.amazon.com/dp/B002LK0MFK",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 21.81,
+        "currency": "USD",
+        "text": "$21.81"
+      },
+      "original_price": {
+        "amount": 30.99,
+        "currency": "USD",
+        "text": "$30.99"
+      },
+      "rating": 4.8,
+      "review_count": 2600,
+      "image_url": "https://m.media-amazon.com/images/I/71ZHh34C-IL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDFCMVVUSUVH",
+      "title": "Melissa & Doug Wooden Make-a-Cake Mixer Pretend Play Baking Set",
+      "url": "https://www.amazon.com/dp/B01B1UTIEG",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 17.97,
+        "currency": "USD",
+        "text": "$17.97"
+      },
+      "original_price": {
+        "amount": 35.99,
+        "currency": "USD",
+        "text": "$35.99"
+      },
+      "rating": 4.8,
+      "review_count": 4700,
+      "image_url": "https://m.media-amazon.com/images/I/61qXcJNyWQL.jpg",
+      "availability": null,
+      "sponsored": false
+    }
+  ],
+  "sponsored": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEQ4VkNSTTVW",
+      "title": "Slice and Bake Wooden Cookie Play Food Set for Kids Kitchen - Toy Food",
+      "url": "https://www.amazon.com/dp/B0D8VCRM5V",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 21.99,
+        "currency": "USD",
+        "text": "$21.99"
+      },
+      "original_price": null,
+      "rating": 4.7,
+      "review_count": 362,
+      "image_url": "https://m.media-amazon.com/images/I/81PvTR3MLfL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAwMDY1OEw0",
+      "title": "Melissa & Doug Wooden Pizza Party Play Set, 36 Self-Stick Toppings, Pizza Toy Kitchen Set & Play Kitchen Accessories, Preschool Toys for Boys & Girls 3+",
+      "url": "https://www.amazon.com/dp/B0000658L4",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 24.97,
+        "currency": "USD",
+        "text": "$24.97"
+      },
+      "original_price": {
+        "amount": 30.99,
+        "currency": "USD",
+        "text": "$30.99"
+      },
+      "rating": 4.8,
+      "review_count": 12800,
+      "image_url": "https://m.media-amazon.com/images/I/71yZkS9gHmL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEhDTlFSNkZI",
+      "title": "LiKee Wooden Cookie Play Food Set, Pretend Baking Toys for Kids Ages 3+",
+      "url": "https://www.amazon.com/dp/B0HCNQR6FH",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 9.99,
+        "currency": "USD",
+        "text": "$9.99"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 9,
+      "image_url": "https://m.media-amazon.com/images/I/71iz9g5t7KL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEc3UlY0UTRY",
+      "title": "Wooden Cookie Play Set, Slice and Bake Cookie Play Food Set",
+      "url": "https://www.amazon.com/dp/B0G7RV4Q4X",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 19.99,
+        "currency": "USD",
+        "text": "$19.99"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 39,
+      "image_url": "https://m.media-amazon.com/images/I/81ZzEnt6SvL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEREM1hSQ0pI",
+      "title": "17 PCS Wooden Bakery Toy Food Playset for Kids, Pretend Picnic Play Food for Toddlers 3+, Play Kitchen Accessories with Shopping Bag, Cutting Food Toys, Gift for Girls Boys and Girls",
+      "url": "https://www.amazon.com/dp/B0DD3XRCJH",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 25.99,
+        "currency": "USD",
+        "text": "$25.99"
+      },
+      "original_price": {
+        "amount": 27.99,
+        "currency": "USD",
+        "text": "$27.99"
+      },
+      "rating": 4.6,
+      "review_count": 113,
+      "image_url": "https://m.media-amazon.com/images/I/719qC4WZF6L.jpg",
+      "availability": null,
+      "sponsored": true
+    }
+  ],
+  "next_cursor": null,
+  "meta": {
+    "as_of": "2026-12-02T13:42:14.111Z",
+    "country": "US",
+    "credits_used": 5,
+    "credits_left": 10040
+  }
+}

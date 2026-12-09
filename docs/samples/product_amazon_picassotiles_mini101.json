@@ -1,0 +1,279 @@
+{
+  "request_id": "fde961ce-e8b1-4d5a-8145-e3526f8d4997",
+  "status": "done",
+  "product": {
+    "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDlKMkg5SFJa",
+    "title": "PicassoTiles Mini Diamond 101pc Set",
+    "url": "https://www.amazon.com/dp/B09J2H9HRZ",
+    "shop": "amazon.com",
+    "price": {
+      "amount": 35.99,
+      "currency": "USD",
+      "text": "$35.99"
+    },
+    "original_price": null,
+    "rating": null,
+    "review_count": null,
+    "image_url": "https://m.media-amazon.com/images/I/71wqsjYHhkL._AC_SL1500_.jpg",
+    "availability": "in_stock",
+    "sponsored": null,
+    "details": {
+      "brand": "PicassoTiles",
+      "category_path": [
+        "Toys & Games",
+        "Building Toys",
+        "Magnetic Building"
+      ],
+      "description": "PicassoTiles 101-piece magnetic tiles building block travel-sized toy (SKU: PTM101) features tiles with a unique diamond-shaped surface. It can be used alone or combined with other PicassoTiles mini magnet construction toys as integrated add-on pieces, offering endless possibilities for creating structures that nurture children's creativity and intelligence.",
+      "feature_bullets": [
+        "Protect Children's Vision: Limit Screen Time",
+        "Endless Building Possibilities with Scalable Design",
+        "Fosters Early Creativity and Learning",
+        "Promotes Social Interaction and Achievement",
+        "Timeless Educational Fun for School-Age Children",
+        "Ideal for Preschool, Group Activities, and Easy Storage"
+      ],
+      "price_min": null,
+      "price_max": null,
+      "discount_label": null,
+      "stock": 1,
+      "sold_count": null,
+      "sold_count_basis": null,
+      "identifiers": [
+        {
+          "type": "asin",
+          "value": "B09J2H9HRZ"
+        },
+        {
+          "type": "mpn",
+          "value": "PTM101"
+        },
+        {
+          "type": "gtin",
+          "value": "817338023003"
+        }
+      ],
+      "specs_raw": [
+        {
+          "name": "Brand Name",
+          "value": "PicassoTiles"
+        },
+        {
+          "name": "Model Number",
+          "value": "PTM101"
+        },
+        {
+          "name": "Unit Count",
+          "value": "101 Count"
+        },
+        {
+          "name": "UPC",
+          "value": "817338023003"
+        },
+        {
+          "name": "Global Trade Identification Number",
+          "value": "00817338023003"
+        },
+        {
+          "name": "Manufacturer",
+          "value": "PicassoTiles"
+        },
+        {
+          "name": "Manufacturer Part Number",
+          "value": "63138265"
+        },
+        {
+          "name": "ASIN",
+          "value": "B09J2H9HRZ"
+        },
+        {
+          "name": "Color",
+          "value": "Blue, Red, Yellow"
+        },
+        {
+          "name": "Number of Pieces",
+          "value": "101"
+        },
+        {
+          "name": "Item Dimensions",
+          "value": "9 x 7 x 2 inches"
+        },
+        {
+          "name": "Item Weight",
+          "value": "1.4 kg"
+        }
+      ],
+      "images": [
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71wqsjYHhkL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71tb6N4IDnL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/71xBF8KljJL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81Pd5vJc2dL._AC_SL1500_.jpg"
+        },
+        {
+          "alt": null,
+          "url": "https://m.media-amazon.com/images/I/81UwsxCLSvL._AC_SL1500_.jpg"
+        }
+      ],
+      "image_count": 5,
+      "option_names": [],
+      "variant_count": 0,
+      "variants": [],
+      "seller": null,
+      "rating_scale": null,
+      "warnings": [],
+      "best_sellers_rank": [],
+      "condition": null,
+      "dimensions": null,
+      "weight": "1.4 kg",
+      "model_number": "PTM101",
+      "manufacturer": "PicassoTiles",
+      "date_first_available": null,
+      "ships_from": null,
+      "fulfilled_by_amazon": null,
+      "prime": null,
+      "amazons_choice": false,
+      "best_seller_badge": null,
+      "deal_badge": null,
+      "coupon": null,
+      "unit_price": {
+        "amount": 0.27,
+        "text": "$0.27 / count",
+        "unit": "count"
+      },
+      "subscribe_save_price": null,
+      "shipping_price": 0,
+      "delivery": [
+        {
+          "condition": "on orders shipped by Amazon over $35",
+          "date": "Wednesday, December 9",
+          "price": "FREE",
+          "text": "FREE delivery Wednesday, December 9 on orders shipped by Amazon over $35"
+        }
+      ],
+      "return_policy": null,
+      "offers_count": null,
+      "offers_min_price": null,
+      "max_order_quantity": null,
+      "brand_store_url": "https://www.amazon.com/stores/PicassoTiles/page/5DA64870-F2C0-453D-B6DD-F697890B60A6",
+      "rating_distribution": {},
+      "review_summary": null,
+      "product_overview": [],
+      "whats_in_the_box": [],
+      "important_information": [],
+      "videos": [],
+      "related_products": [
+        {
+          "group": "Consider these alternative items",
+          "image_url": null,
+          "product_id": "B09XMN7YGW",
+          "sponsored": false,
+          "title": "Anbalulu Magnetic Tiles 100PCS with 2 Cars, set for Kids Ages 3-9 | STEM Educational Construction Building Blocks, Magnetic Construction Toy Gifts for Boys and Girls",
+          "url": "https://www.amazon.com/dp/B09XMN7YGW"
+        },
+        {
+          "group": "Consider these alternative items",
+          "image_url": null,
+          "product_id": "B0B5TP2267",
+          "sponsored": false,
+          "title": "Jasonwell 100pcs Magnetic Tiles Building Blocks Set for Boys Girls Preschool Educational Magnet Construction Kit Stacking STEM Toys Christmas Birthday Gift for Kids Toddler 3 4 5 6 7 8 9 10 + Year Old",
+          "url": "https://www.amazon.com/dp/B0B5TP2267"
+        },
+        {
+          "group": "Consider these alternative items",
+          "image_url": null,
+          "product_id": "B0DB622LWW",
+          "sponsored": false,
+          "title": "Jasonwell 110PCS Magnetic Tiles Building Blocks Set for Boys Girls Preschool Educational Magnet Construction Kit Stacking STEM Toys Christmas Birthday Gifts for Kids Toddlers 3 4 5 6 7 8 9 + Year Old",
+          "url": "https://www.amazon.com/dp/B0DB622LWW"
+        },
+        {
+          "group": "Customers also viewed these products",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/91-6LJiHixL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B07VT7N2LV",
+          "sponsored": false,
+          "title": "PicassoTiles 100 Piece Mini Magnetic Tiles, Travel STEM Toy for Kids 3+ | Diamond-shaped design, geometric shapes, Montessori-inspired play, screen-free creativity, construction building playset",
+          "url": "https://www.amazon.com/dp/B07VT7N2LV"
+        },
+        {
+          "group": "Customers also viewed these products",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/8147BcR6-HL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B07V9XN4K1",
+          "sponsored": false,
+          "title": "PicassoTiles 30 PCS Magnetic Race Track Toy Set STEM Educational Building | Ages 3+, BPA-free materials, promotes hand-eye coordination & engineering skills, Hands-On Learning & Screen Free Play",
+          "url": "https://www.amazon.com/dp/B07V9XN4K1"
+        },
+        {
+          "group": "Customers also viewed these products",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/91-m-uu9HvL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B01C9AP64I",
+          "sponsored": false,
+          "title": "PicassoTiles Magnetic Tiles Building Blocks STEM Toy Set for Kids Ages 3+ | geometric shapes, educational preschool playset, clear window design, ideal starter pack, early brain learning, pretend play",
+          "url": "https://www.amazon.com/dp/B01C9AP64I"
+        },
+        {
+          "group": "Customers also viewed these products",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/91PaqQw0LuL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B00APVXSM6",
+          "sponsored": false,
+          "title": "PicassoTiles 60 Piece Magnetic Tiles Clear 3D Building Blocks STEM Ages 3+ | Montessori sensory learning, easy small-hand grip, multiplayer group play fun, preschool classroom gifting, smooth safe edges",
+          "url": "https://www.amazon.com/dp/B00APVXSM6"
+        },
+        {
+          "group": "Customers also viewed these products",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/713sFLO-HbL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B012BNYGJY",
+          "sponsored": false,
+          "title": "PicassoTiles Magnetic Vehicle Set, STEM Car Building Toy for Kids Ages 3+ | 2 wheelbase trucks, educational construction magnets, creative play accessories, active learning tiles, spatial development",
+          "url": "https://www.amazon.com/dp/B012BNYGJY"
+        },
+        {
+          "group": "Customers also viewed these products",
+          "image_url": "https://images-na.ssl-images-amazon.com/images/I/91vRiHmagZL._AC_UL165_SR165,165_.jpg",
+          "product_id": "B0CP1TZ9H3",
+          "sponsored": false,
+          "title": "PicassoTiles 52 PCS Magnetic Tiles Ocean Animal STEM Set 8 Figures Ages 3+ | 44 blocks, 22 aquatic prints, BPA-free & non-toxic plastic, strong hold, roleplay, sensory discovery, motor skills",
+          "url": "https://www.amazon.com/dp/B0CP1TZ9H3"
+        }
+      ],
+      "part_number": "63138265",
+      "ingredients": null,
+      "from_the_manufacturer": null,
+      "from_the_brand": null,
+      "documents": [],
+      "warranty_and_support": [
+        {
+          "name": "Warranty & Support",
+          "value": "Amazon.com Return Policy : Amazon.com Voluntary 30-Day Return Guarantee: You can return many items you have purchased within 30 days following delivery of the item to you. Our Voluntary 30-Day Return Guarantee does not affect your legal right of withdrawal in any way. You can find out more about the exceptions and conditions here ."
+        }
+      ],
+      "sustainability_features": [],
+      "protection_plans": [],
+      "other_sellers": [],
+      "newer_model": null,
+      "sponsored_products": [],
+      "delivery_location": {
+        "city": "Ashburn",
+        "postal_code": "20146",
+        "text": "Ashburn 20146"
+      },
+      "top_reviews": []
+    }
+  },
+  "meta": {
+    "as_of": "2026-12-02T11:36:43.207Z",
+    "country": "US",
+    "credits_used": 1,
+    "credits_left": 166
+  }
+}

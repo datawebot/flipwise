@@ -1,0 +1,266 @@
+{
+  "request_id": "8467fd1d-3c79-4f40-be31-81cad05806b7",
+  "status": "done",
+  "products": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDdWVDdOMkxW",
+      "title": "PicassoTiles 100 Piece Mini Magnetic Tiles, Travel STEM Toy for Kids 3+",
+      "url": "https://www.amazon.com/dp/B07VT7N2LV",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 34.99,
+        "currency": "USD",
+        "text": "$34.99"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 2700,
+      "image_url": "https://m.media-amazon.com/images/I/91-6LJiHixL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDdWUTk2WVA4",
+      "title": "PicassoTiles Magnetic Tiles Building Blocks Mini Size Diamond Series Magnet Toys Travel Size On-The-Go Magnets Construction Sensory Toys Gifts Educational Set Toddlers STEM Learning Kit Playset PTM40",
+      "url": "https://www.amazon.com/dp/B07VQ96YP8",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 15.99,
+        "currency": "USD",
+        "text": "$15.99"
+      },
+      "original_price": null,
+      "rating": 4.7,
+      "review_count": 627,
+      "image_url": "https://m.media-amazon.com/images/I/813NGOzeKgL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDlKMkg5SFJa",
+      "title": "PicassoTiles Mini Diamond 101pc Set",
+      "url": "https://www.amazon.com/dp/B09J2H9HRZ",
+      "shop": "amazon.com",
+      "price": null,
+      "original_price": null,
+      "rating": null,
+      "review_count": null,
+      "image_url": "https://m.media-amazon.com/images/I/71wqsjYHhkL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZDRk1SSjFK",
+      "title": "80PCS Mini Magnetic Tiles, Diamond Pattern Travel Magnetic Tiles Building Set with Case, Construction Toys for Kids 4-8 Portable Classroom Educational Learning Toddler Toys for Boys Girls Gift Ages 3+",
+      "url": "https://www.amazon.com/dp/B0FCFMRJ1J",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 11.99,
+        "currency": "USD",
+        "text": "$11.99"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 251,
+      "image_url": "https://m.media-amazon.com/images/I/81Cm0vyPAvL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEM2MVA2TVE2",
+      "title": "Diamond Magnetic Tiles,116PCS Sturdy-Build STEM Toys for Kids",
+      "url": "https://www.amazon.com/dp/B0C61P6MQ6",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 34.99,
+        "currency": "USD",
+        "text": "$34.99"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 817,
+      "image_url": "https://m.media-amazon.com/images/I/81PYQ8OKSAL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZEUVJXODFK",
+      "title": "114pcs Magnetic Tiles for Kids, 3D Diamond Princess Ice Castle",
+      "url": "https://www.amazon.com/dp/B0FDQRW81J",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 37.98,
+        "currency": "USD",
+        "text": "$37.98"
+      },
+      "original_price": null,
+      "rating": 4.2,
+      "review_count": 208,
+      "image_url": "https://m.media-amazon.com/images/I/81PHtee9+1L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDdWVDUxOU5W",
+      "title": "PicassoTiles 60 pcs Mini Magnetic Tiles Magnet Toys Travel-Friendly On-The-Go Building Blocks for Kids Compact Lightweight Creative playset Preschool Montessori Early Learning STEM Kids Toy Ages 3+.",
+      "url": "https://www.amazon.com/dp/B07VT519NV",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 22.99,
+        "currency": "USD",
+        "text": "$22.99"
+      },
+      "original_price": null,
+      "rating": 4.7,
+      "review_count": 1400,
+      "image_url": "https://m.media-amazon.com/images/I/917wJyiOHJL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDBBUFZYU002",
+      "title": "PicassoTiles 60 Piece Magnetic Tiles Clear 3D Building Blocks STEM Ages 3+",
+      "url": "https://www.amazon.com/dp/B00APVXSM6",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 20.99,
+        "currency": "USD",
+        "text": "$20.99"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 36400,
+      "image_url": "https://m.media-amazon.com/images/I/91PaqQw0LuL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDgzWENCN1pM",
+      "title": "PicassoTiles 100 Piece Marble Run Magnetic Tiles Race Track STEM Ages 3+",
+      "url": "https://www.amazon.com/dp/B083XCB7ZL",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 39.99,
+        "currency": "USD",
+        "text": "$39.99"
+      },
+      "original_price": null,
+      "rating": 4.4,
+      "review_count": 3900,
+      "image_url": "https://m.media-amazon.com/images/I/91I96OG5NlL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMERXOTdMRzYz",
+      "title": "MAGNA-TILES microMAGS Travel Set Deluxe 55-Piece Magnetic Construction Set, The Original Magnetic Building Brand",
+      "url": "https://www.amazon.com/dp/B0DW97LG63",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 24.99,
+        "currency": "USD",
+        "text": "$24.99"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 578,
+      "image_url": "https://m.media-amazon.com/images/I/81wlkDWCEYL.jpg",
+      "availability": null,
+      "sponsored": false
+    }
+  ],
+  "sponsored": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENISFY2NE5E",
+      "title": "PicassoTiles 101 Piece Magnetic Tiles Building Set with Car & Bag Ages 3+",
+      "url": "https://www.amazon.com/dp/B0CHHV64ND",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 34.97,
+        "currency": "USD",
+        "text": "$34.97"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 531,
+      "image_url": "https://m.media-amazon.com/images/I/81sndVITZRL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDBBVTU2QzVX",
+      "title": "PicassoTiles 100 Piece Magnetic Tiles, Clear 3D Building Blocks for Kids 3+",
+      "url": "https://www.amazon.com/dp/B00AU56C5W",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 39.99,
+        "currency": "USD",
+        "text": "$39.99"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 40800,
+      "image_url": "https://m.media-amazon.com/images/I/91OfXhIP9AL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEczNk41TTc4",
+      "title": "Tytan Magnetic Tiles 25-Piece Building Set by ZURU",
+      "url": "https://www.amazon.com/dp/B0G36N5M78",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 14.52,
+        "currency": "USD",
+        "text": "$14.52"
+      },
+      "original_price": null,
+      "rating": 4.9,
+      "review_count": 31,
+      "image_url": "https://m.media-amazon.com/images/I/8137WV+ZVhL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEhKUjY1OVNN",
+      "title": "Mini Magnetic Tiles for Kids Ages 4-8, STEM Space Rocket, 36PCS",
+      "url": "https://www.amazon.com/dp/B0HJR659SM",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 19.99,
+        "currency": "USD",
+        "text": "$19.99"
+      },
+      "original_price": null,
+      "rating": 4.5,
+      "review_count": 227,
+      "image_url": "https://m.media-amazon.com/images/I/81Yvu2eQOeL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEdaVEZEVFJa",
+      "title": "42PCS Mini Magnetic Tiles Travel Set for Girls 3-8: Princess & Unicorn",
+      "url": "https://www.amazon.com/dp/B0GZTFDTRZ",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 27.49,
+        "currency": "USD",
+        "text": "$27.49"
+      },
+      "original_price": null,
+      "rating": 4.9,
+      "review_count": 16,
+      "image_url": "https://m.media-amazon.com/images/I/81Z6XXpk4yL.jpg",
+      "availability": null,
+      "sponsored": true
+    }
+  ],
+  "next_cursor": null,
+  "meta": {
+    "as_of": "2026-12-02T11:35:03.300Z",
+    "country": "US",
+    "credits_used": 5,
+    "credits_left": 169
+  }
+}

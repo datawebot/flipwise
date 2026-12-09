@@ -1,0 +1,298 @@
+{
+  "request_id": "b2eb4461-8cc2-468f-afcc-ded58b5f2a31",
+  "status": "done",
+  "products": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAwMEJYOE1B",
+      "title": "Melissa & Doug Food Groups, 21-Piece Wooden Toys Set of Pretend Play Food & Kids Play Kitchen Accessories, Preschool Toys for Girls & Boys Ages 3+",
+      "url": "https://www.amazon.com/dp/B0000BX8MA",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 12.51,
+        "currency": "USD",
+        "text": "$12.51"
+      },
+      "original_price": {
+        "amount": 23.79,
+        "currency": "USD",
+        "text": "$23.79"
+      },
+      "rating": 4.8,
+      "review_count": 37400,
+      "image_url": "https://m.media-amazon.com/images/I/81Az1cZRd9L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEJGRjhQNFlU",
+      "title": "Tiny Land 43 Pieces Wooden Play Food Sets for Kids Kitchen",
+      "url": "https://www.amazon.com/dp/B0BFF8P4YT",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 35.98,
+        "currency": "USD",
+        "text": "$35.98"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 409,
+      "image_url": "https://m.media-amazon.com/images/I/71no9A2RJNL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDcyTTJQR1g5",
+      "title": "Melissa & Doug Favorite Condiments Play Kitchen Food Toys",
+      "url": "https://www.amazon.com/dp/B072M2PGX9",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 14.69,
+        "currency": "USD",
+        "text": "$14.69"
+      },
+      "original_price": {
+        "amount": 20.99,
+        "currency": "USD",
+        "text": "$20.99"
+      },
+      "rating": 4.9,
+      "review_count": 4600,
+      "image_url": "https://m.media-amazon.com/images/I/71V9NX5R0fL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAwTlY5Rzg4",
+      "title": "Melissa & Doug Wooden Cutting Fruit",
+      "url": "https://www.amazon.com/dp/B000NV9G88",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 21.65,
+        "currency": "USD",
+        "text": "$21.65"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 10500,
+      "image_url": "https://m.media-amazon.com/images/I/8120LCgtq8L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDBNQzdUQ0RB",
+      "title": "Melissa & Doug Flip and Serve Pancake Set (19 pcs) - Wooden Breakfast Play Food",
+      "url": "https://www.amazon.com/dp/B00MC7TCDA",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 30.98,
+        "currency": "USD",
+        "text": "$30.98"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 1100,
+      "image_url": "https://m.media-amazon.com/images/I/81ewwnIMXyL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAxNDZLMEk2",
+      "title": "Melissa & Doug Slice & Bake Cookie Set Wooden Pretend Play Food Toys",
+      "url": "https://www.amazon.com/dp/B00146K0I6",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 21.13,
+        "currency": "USD",
+        "text": "$21.13"
+      },
+      "original_price": {
+        "amount": 30.99,
+        "currency": "USD",
+        "text": "$30.99"
+      },
+      "rating": 4.9,
+      "review_count": 18400,
+      "image_url": "https://m.media-amazon.com/images/I/71Go-ywlovL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENUN0xGTjFM",
+      "title": "Melissa & Doug Salad Spinner 28-Piece Play Kitchen Toy",
+      "url": "https://www.amazon.com/dp/B0CT7LFN1L",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 13.49,
+        "currency": "USD",
+        "text": "$13.49"
+      },
+      "original_price": {
+        "amount": 26.99,
+        "currency": "USD",
+        "text": "$26.99"
+      },
+      "rating": 4.9,
+      "review_count": 602,
+      "image_url": "https://m.media-amazon.com/images/I/817tlwH0s7L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDFNOUE3WjVH",
+      "title": "Melissa & Doug Prepare & Serve Pasta Set with Toy Food & Kids Play Kitchen Accessories, Montessori-Inspired Preschool Learning Toys for Girls & Boys 3+",
+      "url": "https://www.amazon.com/dp/B01M9A7Z5G",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 39.99,
+        "currency": "USD",
+        "text": "$39.99"
+      },
+      "original_price": {
+        "amount": 43.99,
+        "currency": "USD",
+        "text": "$43.99"
+      },
+      "rating": 4.9,
+      "review_count": 3400,
+      "image_url": "https://m.media-amazon.com/images/I/71+-r6VfgHL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDcyUFkyV1pH",
+      "title": "Melissa & Doug Star Diner Restaurant Pretend Play Set",
+      "url": "https://www.amazon.com/dp/B072PY2WZG",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 15.39,
+        "currency": "USD",
+        "text": "$15.39"
+      },
+      "original_price": {
+        "amount": 41.99,
+        "currency": "USD",
+        "text": "$41.99"
+      },
+      "rating": 4.9,
+      "review_count": 6400,
+      "image_url": "https://m.media-amazon.com/images/I/71D3NxtQkML.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDFCMVVQUVNJ",
+      "title": "Melissa & Doug Food Fun Combine & Dine Dinners - Red",
+      "url": "https://www.amazon.com/dp/B01B1UPQSI",
+      "shop": "amazon.com",
+      "price": null,
+      "original_price": null,
+      "rating": 4.9,
+      "review_count": 3000,
+      "image_url": "https://m.media-amazon.com/images/I/81gnjze+SEL.jpg",
+      "availability": null,
+      "sponsored": false
+    }
+  ],
+  "sponsored": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAxNDZHNzFV",
+      "title": "Melissa & Doug Fridge Food Wooden Play Food Kitchen Set",
+      "url": "https://www.amazon.com/dp/B00146G71U",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 28.99,
+        "currency": "USD",
+        "text": "$28.99"
+      },
+      "original_price": {
+        "amount": 30.99,
+        "currency": "USD",
+        "text": "$30.99"
+      },
+      "rating": 4.8,
+      "review_count": 7400,
+      "image_url": "https://m.media-amazon.com/images/I/71zqN7781TL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEM4QjlZMldN",
+      "title": "JOYIN Learning Toys Play Food Set for Kids, Cutting Food for Preschool Activities, Play Kitchen Accessories, Educational Toys, Color Sorting Set for Boys & Girls, Back to School Gifts for Kids",
+      "url": "https://www.amazon.com/dp/B0C8B9Y2WM",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 23.99,
+        "currency": "USD",
+        "text": "$23.99"
+      },
+      "original_price": {
+        "amount": 29.99,
+        "currency": "USD",
+        "text": "$29.99"
+      },
+      "rating": 4.8,
+      "review_count": 3100,
+      "image_url": "https://m.media-amazon.com/images/I/913pg0-YKWL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDA3RUE2UEtT",
+      "title": "Melissa & Doug Let's Play House, 10 Grocery Cans with Removable Lids, Toy Food & Play Kitchen Accessories, Preschool Learning Toys for Girls & Boys 3+",
+      "url": "https://www.amazon.com/dp/B007EA6PKS",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 18.99,
+        "currency": "USD",
+        "text": "$18.99"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 15700,
+      "image_url": "https://m.media-amazon.com/images/I/71VyFy5EGzL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEJaVkRWSzhZ",
+      "title": "Food Groups - Wooden Play Food Sets, Pretend Play Kitchen Toys, Toy Food Accessories for Toddlers 1-3, Wood Play Fake Food for 1 2 3 Year Old Boys Girls Birthday Gift",
+      "url": "https://www.amazon.com/dp/B0BZVDVK8Y",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 19.99,
+        "currency": "USD",
+        "text": "$19.99"
+      },
+      "original_price": null,
+      "rating": 4.6,
+      "review_count": 327,
+      "image_url": "https://m.media-amazon.com/images/I/71TJ-o3vL-L.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEI5TjY4RjVY",
+      "title": "Lehoo Castle Wooden Play Food Sets for Kids Kitchen, Pretend Play Toys",
+      "url": "https://www.amazon.com/dp/B0B9N68F5X",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 27.99,
+        "currency": "USD",
+        "text": "$27.99"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 1200,
+      "image_url": "https://m.media-amazon.com/images/I/81KTC9j3fmL.jpg",
+      "availability": null,
+      "sponsored": true
+    }
+  ],
+  "next_cursor": null,
+  "meta": {
+    "as_of": "2026-12-02T13:29:31.530Z",
+    "country": "US",
+    "credits_used": 5,
+    "credits_left": 10085
+  }
+}

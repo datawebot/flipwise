@@ -1,0 +1,314 @@
+{
+  "request_id": "263c258f-a154-40b4-b7ba-9f2a0f2c2650",
+  "status": "done",
+  "products": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDFCMVYxMEtB",
+      "title": "Melissa & Doug Wooden Scoop & Serve Ice Cream Counter, Pretend Play Store, 28 Toy Food & Play Kitchen Accessories, Preschool Toys for Girls & Boys 3+",
+      "url": "https://www.amazon.com/dp/B01B1V10KA",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 25.19,
+        "currency": "USD",
+        "text": "$25.19"
+      },
+      "original_price": {
+        "amount": 70.99,
+        "currency": "USD",
+        "text": "$70.99"
+      },
+      "rating": 4.9,
+      "review_count": 18700,
+      "image_url": "https://m.media-amazon.com/images/I/7106ox8f2jL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEJHUVQ3TUxG",
+      "title": "Melissa & Doug Cool Scoops Wooden Ice Creamery Play Food Set",
+      "url": "https://www.amazon.com/dp/B0BGQT7MLF",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 57.59,
+        "currency": "USD",
+        "text": "$57.59"
+      },
+      "original_price": {
+        "amount": 131.99,
+        "currency": "USD",
+        "text": "$131.99"
+      },
+      "rating": 4.8,
+      "review_count": 579,
+      "image_url": "https://m.media-amazon.com/images/I/71AS26jnIgL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENOR1NKNTVI",
+      "title": "Wooden Ice Cream Play Set, Pretend Play Kitchen Toy Toddlers 3-5",
+      "url": "https://www.amazon.com/dp/B0CNGSJ55H",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 31.99,
+        "currency": "USD",
+        "text": "$31.99"
+      },
+      "original_price": null,
+      "rating": 4.7,
+      "review_count": 605,
+      "image_url": "https://m.media-amazon.com/images/I/71uyYrg3YEL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEY5QkIyWFZH",
+      "title": "VEVOR 20+ PCS Accessories, Pretend Play Ice Cream Shop Kitchen Food Toys with Ice Cream Cone & Popsicle, Awning & Freezer, Storage Drawers & Flipping Menus, For Kids Aged 3-7",
+      "url": "https://www.amazon.com/dp/B0F9BB2XVG",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 63.58,
+        "currency": "USD",
+        "text": "$63.58"
+      },
+      "original_price": {
+        "amount": 70.9,
+        "currency": "USD",
+        "text": "$70.90"
+      },
+      "rating": 4.2,
+      "review_count": 34,
+      "image_url": "https://m.media-amazon.com/images/I/71onUatTsLL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAxNDZLMEk2",
+      "title": "Melissa & Doug Slice & Bake Cookie Set Wooden Pretend Play Food Toys",
+      "url": "https://www.amazon.com/dp/B00146K0I6",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 21.13,
+        "currency": "USD",
+        "text": "$21.13"
+      },
+      "original_price": {
+        "amount": 30.99,
+        "currency": "USD",
+        "text": "$30.99"
+      },
+      "rating": 4.9,
+      "review_count": 18400,
+      "image_url": "https://m.media-amazon.com/images/I/71Go-ywlovL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEZLR0xZOEhO",
+      "title": "JOVA lalalark Ice Cream Making Toy for Kids, Scoop Ice Cream Play Set with Color-Changing Cones, Play Store Ice Cream Shop Toy, Kitchen Pretend Play Food Toy, Gifts for Girls Boys 3 4 5+ Year Old",
+      "url": "https://www.amazon.com/dp/B0FKGLY8HN",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 31.99,
+        "currency": "USD",
+        "text": "$31.99"
+      },
+      "original_price": {
+        "amount": 45.99,
+        "currency": "USD",
+        "text": "$45.99"
+      },
+      "rating": 4.3,
+      "review_count": 109,
+      "image_url": "https://m.media-amazon.com/images/I/81WQpUA95HL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENZR1cyNFdK",
+      "title": "Wooden Cookie Play Food Set for Kids Kitchen Accessories Food Toys",
+      "url": "https://www.amazon.com/dp/B0CYGW24WJ",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 21.99,
+        "currency": "USD",
+        "text": "$21.99"
+      },
+      "original_price": {
+        "amount": 31.99,
+        "currency": "USD",
+        "text": "$31.99"
+      },
+      "rating": 4.8,
+      "review_count": 2800,
+      "image_url": "https://m.media-amazon.com/images/I/81fLBSG7vNL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDgxNVE4SFNX",
+      "title": "Melissa & Doug Slice & Stack Wooden Sandwich Counter Play Set",
+      "url": "https://www.amazon.com/dp/B0815Q8HSW",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 41.99,
+        "currency": "USD",
+        "text": "$41.99"
+      },
+      "original_price": null,
+      "rating": 4.8,
+      "review_count": 5900,
+      "image_url": "https://m.media-amazon.com/images/I/71qfK2FtWLL.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAwMEJYOE1B",
+      "title": "Melissa & Doug Food Groups, 21-Piece Wooden Toys Set of Pretend Play Food & Kids Play Kitchen Accessories, Preschool Toys for Girls & Boys Ages 3+",
+      "url": "https://www.amazon.com/dp/B0000BX8MA",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 12.51,
+        "currency": "USD",
+        "text": "$12.51"
+      },
+      "original_price": {
+        "amount": 23.79,
+        "currency": "USD",
+        "text": "$23.79"
+      },
+      "rating": 4.8,
+      "review_count": 37400,
+      "image_url": "https://m.media-amazon.com/images/I/81Az1cZRd9L.jpg",
+      "availability": null,
+      "sponsored": false
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDAwMDY1OEw0",
+      "title": "Melissa & Doug Wooden Pizza Party Play Set, 36 Self-Stick Toppings, Pizza Toy Kitchen Set & Play Kitchen Accessories, Preschool Toys for Boys & Girls 3+",
+      "url": "https://www.amazon.com/dp/B0000658L4",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 24.97,
+        "currency": "USD",
+        "text": "$24.97"
+      },
+      "original_price": {
+        "amount": 30.99,
+        "currency": "USD",
+        "text": "$30.99"
+      },
+      "rating": 4.8,
+      "review_count": 12800,
+      "image_url": "https://m.media-amazon.com/images/I/71yZkS9gHmL.jpg",
+      "availability": null,
+      "sponsored": false
+    }
+  ],
+  "sponsored": [
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMDA0SkxOVVpJ",
+      "title": "Melissa & Doug Scoop and Stack Ice Cream Playset, Magnetic Wooden Toys & Pretend Play Kitchen Accessories, Preschool Learning Toys for Girls & Boys 3+ - FSC Certified",
+      "url": "https://www.amazon.com/dp/B004JLNUZI",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 23.99,
+        "currency": "USD",
+        "text": "$23.99"
+      },
+      "original_price": {
+        "amount": 39.99,
+        "currency": "USD",
+        "text": "$39.99"
+      },
+      "rating": 4.8,
+      "review_count": 7400,
+      "image_url": "https://m.media-amazon.com/images/I/71pKLksvIhL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMENDMVpRTjFZ",
+      "title": "Wooden Ice Cream Toys Kids Play Store Pretend Toy for Toddlers, Play Kitchen Accessories with Scoop, Menu, Ice Cream Play Set Birthday for Boys Girls 3 4 5 6 Year Old",
+      "url": "https://www.amazon.com/dp/B0CC1ZQN1Y",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 36.99,
+        "currency": "USD",
+        "text": "$36.99"
+      },
+      "original_price": null,
+      "rating": 4.7,
+      "review_count": 621,
+      "image_url": "https://m.media-amazon.com/images/I/811-GSK+fLL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEQ5TERYRENY",
+      "title": "Wooden Ice Cream Play Set, Pretend Play Food Set for Kids Kitchen",
+      "url": "https://www.amazon.com/dp/B0D9LDXDCX",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 25.99,
+        "currency": "USD",
+        "text": "$25.99"
+      },
+      "original_price": null,
+      "rating": 4.7,
+      "review_count": 242,
+      "image_url": "https://m.media-amazon.com/images/I/81-PzEeKvUL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEgzTjc1UkI5",
+      "title": "Lehoo Castle Wooden Play Food, Pretend Play Kitchen Accessories Toys",
+      "url": "https://www.amazon.com/dp/B0H3N75RB9",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 27.99,
+        "currency": "USD",
+        "text": "$27.99"
+      },
+      "original_price": {
+        "amount": 29.99,
+        "currency": "USD",
+        "text": "$29.99"
+      },
+      "rating": 4.8,
+      "review_count": 162,
+      "image_url": "https://m.media-amazon.com/images/I/81qAA5smTJL.jpg",
+      "availability": null,
+      "sponsored": true
+    },
+    {
+      "product_id": "p_aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9kcC9CMEYzMVpIRFkx",
+      "title": "Wooden Ice Cream Toys for Kids Pretend Play Kitchen Food Toys with Scoop & Menu & Fake Money, Ice Cream Counter Shop Playset for 3 4 5 6 Year Old Girls Boys Birthday Gifts",
+      "url": "https://www.amazon.com/dp/B0F31ZHDY1",
+      "shop": "amazon.com",
+      "price": {
+        "amount": 29.99,
+        "currency": "USD",
+        "text": "$29.99"
+      },
+      "original_price": {
+        "amount": 32.99,
+        "currency": "USD",
+        "text": "$32.99"
+      },
+      "rating": 4.7,
+      "review_count": 239,
+      "image_url": "https://m.media-amazon.com/images/I/81Ukn-J+tVL.jpg",
+      "availability": null,
+      "sponsored": true
+    }
+  ],
+  "next_cursor": null,
+  "meta": {
+    "as_of": "2026-12-02T13:33:30.406Z",
+    "country": "US",
+    "credits_used": 5,
+    "credits_left": 10071
+  }
+}
