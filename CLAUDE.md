@@ -49,7 +49,8 @@ flipwise/          brand kit (source)
 
 - REST base URL: `https://api.datawebot.com`, Bearer auth.
 - `POST /v1/requests` with `capability` `search` | `product`; `GET /v1/requests/{id}` finishes a `working` request (free); `GET /v1/account` balance (free).
-- Costs: search 5 credits on one site (never use `site: "any"`, 25); product page 1 credit. Failed requests are free.
+- Costs: search 5 credits on one site (never use `site: "any"`, 25); product page 2 credits on Walmart, 1 on Target and Amazon (`GET /v1/sites`; a read with a lower `max_credits` is refused with `price_exceeds_max`, free). Failed requests are free.
+- The demo replays a recorded real scan (`public/demo/scan-*.json`) through `runScan`: no live calls. Record a new one only with the user's OK, and strip `credits_left` and request ids.
 - `402` = out of credits (show `buy_url`); `429` = wait for `Retry-After`; `working` = poll after `check_after_seconds`; timeout/blocked = mark that product Error and continue.
 - Prices are snapshots; datawebot keeps no price history. The watchlist builds its own.
 

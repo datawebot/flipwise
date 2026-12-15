@@ -327,7 +327,7 @@ const KEY_HEADER = "X-Datawebot-Key", KEY_SS = "fw.dwKey";
 const isHosted = () => !!(state.health && state.health.hosted);
 function getKey() { try { return sessionStorage.getItem(KEY_SS) || ""; } catch { return ""; } }
 function setKey(k) { try { if (k) sessionStorage.setItem(KEY_SS, k); else sessionStorage.removeItem(KEY_SS); } catch {} }
-const NO_KEY_MSG = "Add your datawebot API key to run live scans (Add your key, top right). Get a key at datawebot.com. You can still look at example results.";
+const NO_KEY_MSG = "Add your datawebot API key to run live scans (Add your key, top right). Get a key at datawebot.com. You can still open the free demo scan.";
 // datawebot reports its own failures as {"error":{code,message,reason,retryable}}, inside a tool_error message
 function dwErrorOf(e) {
   if (!e) return null;
@@ -351,13 +351,17 @@ function mcpMessage(e) {
 }
 async function retryPause(tool, input) {
   // a datawebot failure that says retryable was not charged, so one automatic retry is free
+  if (state.mcp && state.mcp.replay) return;
   if (state.running && !$("#progressPanel").hidden) log(`${input.site || (tool === "get_product" ? "A product page" : "The store")} couldn't be read; trying once more…`, "run");
   await sleep(3000 + Math.random() * 2000);
 }
 // datawebot allows 30 requests a minute per account; stay under it with 5 products running at once
 const PARALLEL = 5;
-// worst case for one product: store page 1 + Amazon barcode search 5 (charged even when empty) + Amazon title search 5 + 2 Amazon pages
-const CHECK_COST = 13;
+// most credits one product page costs per shop (GET /v1/sites, checked 15 Dec 2026). datawebot refuses a read whose
+// max_credits is below its price (price_exceeds_max, not charged), so each read carries its shop's price.
+const PRODUCT_CREDITS = { walmart: 2, target: 1, amazon: 1 };
+// worst case for one product: store page 2 + Amazon barcode search 5 (charged even when empty) + Amazon title search 5 + 2 Amazon pages
+const CHECK_COST = 14;
 const RATE = { limit: 25, stamps: [] };
 async function rateGate() {
   for (;;) {
@@ -367,7 +371,7 @@ async function rateGate() {
     await sleep(60000 - (now - RATE.stamps[0]) + 50);
   }
 }
-async function callDw(tool, input) { await rateGate(); return state.mcp.callTool(SERVER, tool, input, { cache: false }); }
+async function callDw(tool, input) { if (!state.mcp.replay) await rateGate(); return state.mcp.callTool(SERVER, tool, input, { cache: false }); }
 // credits of requests still running are held, so parallel products can never pass the scan's credit limit
 async function dw(tool, input, cost) {
   if (!state.mcp) throw new DwError("no_mcp", "datawebot is not available in this view.");
@@ -493,13 +497,17 @@ function storeSeller(p, site) {
   if (!s && site === "target") s = { name: "Target", type: "official" };
   return s || { name: null, type: null };
 }
-async function runScan() {
-  const plan = scanPlan();
+// replay: a recorded real scan (see loadDemo). It runs through this same code with the recorded datawebot
+// answers instead of the server, so nothing is fetched from datawebot and no credits are used.
+async function runScan(replay) {
+  const plan = replay ? replay.plan : scanPlan();
   const f = filters();
-  const cat = $("#feeCat").value;
-  const maxPrice = Number($("#maxBuyPrice").value) || Infinity;
-  state.running = true; state.demo = false; state.fromHistory = false; state.results = []; state.selected = null; state.tab = "all"; state.scanTotal = 0;
-  state.scanCredits = 0; state.scanCap = plan.total; state.scanAt = new Date().toISOString();
+  const cat = replay ? plan.cat : $("#feeCat").value;
+  const maxPrice = (replay ? plan.maxBuyPrice : Number($("#maxBuyPrice").value)) || Infinity;
+  const liveMcp = state.mcp;
+  if (replay) state.mcp = replay.transport;
+  state.running = true; state.demo = !!replay; state.fromHistory = false; state.results = []; state.selected = null; state.tab = "all"; state.scanTotal = 0;
+  state.scanCredits = 0; state.scanCap = replay ? plan.cap : plan.total; state.scanAt = replay ? replay.scannedAt : new Date().toISOString();
   $("#detail").hidden = true; $("#log").innerHTML = ""; $("#progressPanel").hidden = false;
   $("#progressTitle").textContent = "Scanning…"; $("#scanNotice").innerHTML = ""; setProgress(0, 0, "");
   renderEstimate(); renderResults();
@@ -531,8 +539,8 @@ async function runScan() {
     // 2. free filter
     // keyword mode = "check this product": no discount pre-check, closest titles first.
     // category mode = "find deals": store-sold first, discounted (unless turned off), free max-buy pre-check.
-    const keyword = state.mode === "keyword";
-    const onlySale = $("#onlySale").checked;
+    const keyword = plan.mode === "keyword";
+    const onlySale = replay ? !!plan.onlySale : $("#onlySale").checked;
     const counts = { total: pool.size, seller: 0, sale: 0, category: 0, price: 0, pre: 0 };
     const cands = [];
     for (const p of pool.values()) {
@@ -599,6 +607,10 @@ async function runScan() {
     showNotice("#scanNotice", "err", mcpMessage(e));
   } finally {
     state.running = false;
+    if (replay) {
+      state.mcp = liveMcp; $("#progressPanel").hidden = true;
+      renderEstimate(); renderResults(); return;
+    }
     if (failures.length) log(`${failures.length} product${failures.length > 1 ? "s" : ""} couldn't be read. Nothing was charged for ${failures.length > 1 ? "them" : "it"}; open ${failures.length > 1 ? "one" : "it"} and press "Retry this product".`, "err");
     renderEstimate(); renderResults(); refreshAccount(); saveScan(plan);
   }
@@ -610,13 +622,14 @@ function setProgress(done, total, text) {
   $("#progressCredits").textContent = `${state.scanCredits} of up to ${state.scanCap} credits used`;
 }
 const hasDetails = (prod) => !!(prod && prod.details && typeof prod.details === "object" && Object.keys(prod.details).length);
-// datawebot sometimes returns a product page with title and price only. Read it once more (1 credit);
+// datawebot sometimes returns a product page with title and price only. Read it once more (one more page read);
 // if it is still partial, say so instead of concluding anything about barcodes.
-async function readProductPage(ref) {
-  const q = /^https?:/.test(String(ref)) ? { url: ref, max_credits: 1 } : { product_id: ref, max_credits: 1 };
-  let res = await dw("get_product", q, 1);
+async function readProductPage(ref, site) {
+  const cost = PRODUCT_CREDITS[site] || 2;
+  const q = /^https?:/.test(String(ref)) ? { url: ref, max_credits: cost } : { product_id: ref, max_credits: cost };
+  let res = await dw("get_product", q, cost);
   if (hasDetails(res.product)) return { res, partial: false };
-  try { const again = await dw("get_product", q, 1); if (hasDetails(again.product)) return { res: again, partial: false }; res = again.product ? again : res; }
+  try { const again = await dw("get_product", q, cost); if (hasDetails(again.product)) return { res: again, partial: false }; res = again.product ? again : res; }
   catch (e) { if (e && e.code === "cap") return { res, partial: true }; throw e; }
   return { res, partial: true };
 }
@@ -633,7 +646,7 @@ async function checkProduct(p, f, cat, resume) {
           for (const k of ["buy", "storeSeller", "storeAsOf", "storeGtin", "storeMpn", "storeMpns", "brand", "weight", "storeAvailable", "searchedBy", "searchedBarcode", "storeInfo", "info"]) if (resume[k] !== undefined) r[k] = resume[k];
           r.warnings = (resume.warnings || []).slice(); r.amazonChecked = (resume.amazonChecked || []).slice();
         } else {
-        const read = await readProductPage(p.product_id || p._url);
+        const read = await readProductPage(p.product_id || p._url, r.store);
         if (read.partial) throw new DwError("partial_page", `The ${r.store === "walmart" ? "Walmart" : "Target"} product page was read only partly (no barcode or product details), so it was not compared. Retry in a minute`);
         const wp = read.res;
         const wpp = wp.product || {}; wd = wpp.details || {};
@@ -663,7 +676,7 @@ async function checkProduct(p, f, cat, resume) {
         }
         const openAmazon = async (h, tm) => {
           let aread;
-          try { aread = await readProductPage(h.product_id); }
+          try { aread = await readProductPage(h.product_id, "amazon"); }
           catch (e) {
             // a temporary datawebot failure on one Amazon page (not charged): note it and try the next candidate.
             // Out of credits, the scan's credit limit and connection problems still stop the product.
@@ -869,7 +882,7 @@ function renderResults() {
   const pending = state.running ? Math.max(0, (state.scanTotal || 0) - rs.length) : 0;
   const title = state.running && !rs.length ? (state.scanTotal ? `Checking ${state.scanTotal} products on Amazon…` : "Searching the stores…")
     : `${count.good} good deal${count.good === 1 ? "" : "s"} in ${rs.length}${pending ? ` of ${state.scanTotal}` : ""} product${(state.scanTotal || rs.length) === 1 ? "" : "s"}`;
-  const meta = state.demo ? "Example data with made-up products and prices · no credits used"
+  const meta = state.demo ? `Saved scan from ${dayLabel(state.scanAt)} · real Walmart and Amazon listings · no credits used`
     : `${state.fromHistory ? "Saved scan, prices may have changed since · " : ""}Prices read ${when(state.scanAt)} · ${state.scanCredits} credits used · fees are estimates`;
   area.innerHTML = `
     <div class="res-head"><div><h2>${esc(title)}</h2><p>${esc(meta)}</p></div>${state.running ? "" : `<button type="button" class="btn small" id="newSearch">${icon("back")}New search</button>`}</div>
@@ -893,7 +906,7 @@ function renderResults() {
       const best = withM.length ? withM.slice().sort((a, b) => b.m.roi - a.m.roi)[0] : null;
       showNotice("#resNotice", "warn", best && best.m.profit > 0
         ? `No safe deals right now. ${rs.length} products checked, best ROI ${pct(best.m.roi, 1)}. Watch the promising ones: "pay at most" tells you when the store price is low enough.`
-        : `No deals right now: ${withM.length ? `every matched product loses money at today's prices` : "no identical product was found on Amazon"}. Try another keyword or store, or watch a product to hear when its store price drops.`);
+        : `No deals right now: ${withM.length ? `every matched product loses money at ${state.demo || state.fromHistory ? "the saved prices" : "today's prices"}` : "no identical product was found on Amazon"}. Try another keyword or store, or watch a product to hear when its store price drops.`);
     } else if (errs) showNotice("#resNotice", "", `${errs} product${errs === 1 ? "" : "s"} couldn't be read by datawebot. Open ${errs === 1 ? "it" : "each"} and press Retry; a failed read is not charged.`);
   }
   const list = $("#dealList");
@@ -1027,7 +1040,7 @@ function renderDetail(r) {
       ${cmp ? `<details class="d-more"><summary>Compare the two pages</summary>${cmp}</details>` : `<p class="small muted">No Amazon listing was compared.</p>`}
     </div>
     <div class="d-actions">${actions}</div>
-    <p class="d-msg" id="watchMsg" role="status">${state.demo ? "Example data can't be watched." : !r.m ? "Only matched products can be watched." : ""}</p>
+    <p class="d-msg" id="watchMsg" role="status">${state.demo ? "Products in the saved demo scan can't be watched." : !r.m ? "Only matched products can be watched." : ""}</p>
     <p class="d-msg" id="retryMsg" role="status"></p><p class="d-msg" id="titleMsg" role="status"></p>
     ${facts ? `<div class="d-box"><b>Amazon listing</b>${facts}</div>` : ""}`;
   $("#closeDetail").onclick = closeDetail;
@@ -1297,8 +1310,8 @@ async function recheck(list) {
     const upd = { checkedAt: new Date().toISOString(), lastError: null };
     try {
       const [wp, ap] = await withTimeout(Promise.all([
-        dw("get_product", { product_id: w.storeProductId, max_credits: 1 }),
-        dw("get_product", { product_id: w.amazonProductId, max_credits: 1 }),
+        dw("get_product", { product_id: w.storeProductId, max_credits: PRODUCT_CREDITS[w.store] || 2 }),
+        dw("get_product", { product_id: w.amazonProductId, max_credits: PRODUCT_CREDITS.amazon }),
       ]), RECHECK_LIMIT_MS, "datawebot didn't answer within 3 minutes. Try again later; an unanswered read is not charged");
       const buy = wp.product && wp.product.price && wp.product.price.amount;
       const sell = ap.product && ap.product.price && ap.product.price.amount;
@@ -1345,8 +1358,8 @@ function renderStatus() {
   if (state.connected === true) {
     el.innerHTML = `<span class="dot on"></span>${state.credits != null ? `<span class="num">${esc(Number(state.credits).toLocaleString())}</span>&nbsp;credits` : "datawebot connected"}`;
     el.title = `datawebot connected. ${cache}Credits are read from your datawebot account.`;
-  } else if (state.connected === false && isHosted() && !getKey()) { el.innerHTML = `<span class="dot off"></span>No key`; el.title = "Add your datawebot API key to run live scans. Example results still work."; }
-  else if (state.connected === false) { el.innerHTML = `<span class="dot off"></span>Not connected`; el.title = "datawebot is not connected. Example results still work."; }
+  } else if (state.connected === false && isHosted() && !getKey()) { el.innerHTML = `<span class="dot off"></span>No key`; el.title = "Add your datawebot API key to run live scans. The free demo scan still works."; }
+  else if (state.connected === false) { el.innerHTML = `<span class="dot off"></span>Not connected`; el.title = "datawebot is not connected. The free demo scan still works."; }
   else { el.innerHTML = `<span class="dot"></span>Checking…`; el.title = ""; }
   renderEstimate();
 }
@@ -1360,10 +1373,10 @@ async function refreshAccount() {
   } catch (e) {
     const de = dwErrorOf(e);
     state.connected = false;
-    const msg = de && de.code === "no_api_key" ? (isHosted() ? NO_KEY_MSG.replace(" You can still look at example results.", "") : "No datawebot API key yet. Add DATAWEBOT_API_KEY to the .env file and restart the server.")
+    const msg = de && de.code === "no_api_key" ? (isHosted() ? NO_KEY_MSG.replace(" You can still open the free demo scan.", "") : "No datawebot API key yet. Add DATAWEBOT_API_KEY to the .env file and restart the server.")
       : e && e.status === 401 ? (isHosted() ? "datawebot did not accept your API key. Check it under Your key (top right)." : "datawebot did not accept the API key in .env. Check the key and restart the server.")
       : mcpMessage(e);
-    showNotice("#scanNotice", "err", msg + " You can still look at example results.");
+    showNotice("#scanNotice", "err", msg + " You can still open the free demo scan.");
   }
   renderStatus();
 }
@@ -1396,40 +1409,48 @@ async function initMcp() {
     if (!getKey()) { state.connected = false; renderStatus(); showNotice("#scanNotice", "warn", NO_KEY_MSG); return; }
     refreshAccount(); return;
   }
-  if (!state.health) { state.connected = false; renderStatus(); showNotice("#scanNotice", "err", "The local Flipwise server is not answering. Start it with `bun run dev`. You can still look at example results."); return; }
-  if (!state.health.has_key) { state.connected = false; renderStatus(); showNotice("#scanNotice", "warn", "No datawebot API key yet. Add DATAWEBOT_API_KEY to the .env file and restart the server. You can still look at example results."); return; }
+  if (!state.health) { state.connected = false; renderStatus(); showNotice("#scanNotice", "err", "The local Flipwise server is not answering. Start it with `bun run dev`. You can still open the free demo scan."); return; }
+  if (!state.health.has_key) { state.connected = false; renderStatus(); showNotice("#scanNotice", "warn", "No datawebot API key yet. Add DATAWEBOT_API_KEY to the .env file and restart the server. You can still open the free demo scan."); return; }
   refreshAccount();
 }
 
-/* ======================= example data (illustrative, not real) ======================= */
-function loadDemo() {
-  const f = filters(); const cat = "toys_games";
-  const rows = [
-    { title: "Example: Building Brick Creative Box, 790 pieces", buy: 24.99, was: 49.99, sell: 49.99, match: "gtin", seller: "Example Toy Co.", offers: 9, bsr: 1840 },
-    { title: "Example: Foam Dart Blaster with 12 darts", buy: 12.00, was: 24.99, sell: 29.99, match: "evidence", seller: "Example Seller LLC", offers: 4, bsr: 5200 },
-    { title: "Example: Magnetic Tiles Mini Set, 101 pieces", buy: 22.99, was: 34.99, sell: 35.99, match: "gtin", seller: "Example Brand Store", offers: 6, bsr: 15400 },
-    { title: "Example: Wooden Play Food Counter", buy: 25.10, was: 59.99, sell: 25.10, match: "gtin", seller: "Amazon.com", offers: 12, bsr: 1219 },
-    { title: "Example: Doll Playset, brunette version", buy: 15.00, was: 32.39, sell: null, match: null },
-  ];
-  state.results = rows.map((x, i) => {
-    const r = { id: "demo" + i, title: x.title, store: "walmart", buy: x.buy, was: x.was, discount: (1 - x.buy / x.was) * 100, cat, warnings: [], match: x.match, storeGtin: x.match ? ["000000000" + i] : ["111111111"], storeMpn: "ex-" + i, storeUrl: null };
-    if (x.match) {
-      r.amazon = { title: x.title.replace("Example: ", "Example listing: "), price: x.sell, gtin: ["000000000" + i], mpn: "ex-" + i, sameG: true, sameM: true, seller: x.seller, offers: x.offers, bsr: { rank: x.bsr, category: "Toys & Games" }, url: null, asOf: null };
-      if (x.match === "evidence") {
-        r.amazon.gtin = ["222222222" + i]; r.amazon.sameG = false; r.amazon.sameM = false;
-        r.evidence = { strong: true, passed: 6, known: 6, checks: [
-          { name: "Same brand", ok: true, note: "Example Brand" }, { name: "Same product description", ok: true, note: "98% of words in common" },
-          { name: "Same feature list", ok: true, note: "5 of 5 points identical" }, { name: "Same size", ok: true, note: "12 x 4 x 9 in / 12 x 4 x 9 inches" },
-          { name: "Similar weight", ok: null, note: "not given on both pages" }, { name: "Same pack size", ok: true, note: "" }, { name: "Price in a normal range", ok: true, note: "" }] };
-      }
-      r.amazonChecked = [r.amazon];
-      finishResult(r, f);
-    } else { r.noMatchReason = "Different variant on Amazon (barcodes differ)"; r.amazonChecked = []; }
-    const v = judge(r, f); r.status = v.status; r.reason = v.reason; return r;
-  });
-  state.demo = true; state.fromHistory = false; state.scanCredits = 0; state.selected = null; state.tab = "all"; $("#detail").hidden = true; $("#progressPanel").hidden = true;
-  showNotice("#scanNotice", "warn", "Example data: made-up products and prices, to show how results look. Search above for real data.");
-  renderResults();
+/* ======================= demo: a recorded real scan, replayed for free ======================= */
+// public/demo/ holds the datawebot answers of one real scan (a Walmart keyword search and its product checks),
+// recorded on the date in the file. "Try the demo" replays them through runScan, so the matching, fees and
+// labels are the real code; no request goes to datawebot and no credits are used. Prices are from that day.
+const DEMO_SCAN = "/demo/scan-2026-12-15.json";
+function dayLabel(iso) { const d = new Date(iso); return isNaN(d) ? "–" : d.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }); }
+const stableKey = (tool, input) => tool + " " + JSON.stringify(Object.keys(input || {}).sort().map((k) => [k, input[k]]));
+// answers the app's datawebot calls from a recording; each call gets the recorded answers in order (the last repeats)
+function replayTransport(rec) {
+  const queues = new Map();
+  for (const c of rec.calls || []) { const k = stableKey(c.tool, c.input); if (!queues.has(k)) queues.set(k, []); queues.get(k).push(c); }
+  return {
+    replay: true,
+    async callTool(_server, tool, input) {
+      const q = queues.get(stableKey(tool, input));
+      const c = q && (q.length > 1 ? q.shift() : q[0]);
+      if (!c) { const e = new Error(JSON.stringify({ error: { code: "not_recorded", message: "This page is not part of the saved scan.", retryable: false } })); e.code = "tool_error"; throw e; }
+      if (c.http_status !== 200) { const e = new Error(JSON.stringify({ error: c.body && c.body.error })); e.code = "tool_error"; e.status = c.http_status; throw e; }
+      return JSON.parse(JSON.stringify(c.body));
+    },
+  };
+}
+// the scan settings as recorded; no credit cap, because replaying costs nothing
+function demoReplay(rec) {
+  const p = rec.plan;
+  const plan = { mode: "keyword", sites: p.sites, kws: [p.query], n: p.products, cat: p.cat, maxBuyPrice: p.max_buy_price, onlySale: p.only_sale, cap: 0 };
+  return { plan, scannedAt: rec.scanned_at, transport: replayTransport(rec) };
+}
+let demoRec = null;
+async function loadDemo() {
+  if (state.running) return;
+  $("#detail").hidden = true;
+  try {
+    if (!demoRec) { const res = await fetch(DEMO_SCAN); if (!res.ok) throw new Error("status " + res.status); demoRec = await res.json(); }
+  } catch { showNotice("#scanNotice", "err", "The saved demo scan could not be loaded. Reload the page and try again."); return; }
+  await runScan(demoReplay(demoRec));
+  showNotice("#scanNotice", "warn", `Saved scan from ${dayLabel(demoRec.scanned_at)}: real Walmart and Amazon listings for “${demoRec.plan.query}”, replayed for free. Prices have changed since, so search above for today's prices.`);
 }
 
 /* ======================= fees view ======================= */
@@ -1452,7 +1473,7 @@ function renderFees() {
 /* ======================= wiring ======================= */
 const VIEWS = ["find", "watchlist", "how"];
 function showView(v) {
-  // /app#demo opens example results without spending anything
+  // /app#demo replays the saved real scan without spending anything
   if (v === "demo") { showView("find"); history.replaceState(null, "", "#demo"); loadDemo(); return; }
   if (!VIEWS.includes(v)) v = "find";
   for (const id of VIEWS) $("#view-" + id).hidden = id !== v;

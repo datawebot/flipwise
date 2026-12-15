@@ -13,7 +13,7 @@ Every product fact in Flipwise (titles, prices, barcodes, sellers, sizes, sales 
 | Flipwise tool | REST call | Used for | Credits |
 |---|---|---|---|
 | `search_products` | `POST /v1/requests` `{"capability": "search", "query", "site", "country": "US", "limit", "max_credits"}` | Store keyword search; Amazon search by barcode or title | 5 per search on one site |
-| `get_product` | `POST /v1/requests` `{"capability": "product", "url" or "product_id", "max_credits": 1}` | Store and Amazon product pages: price, identifiers, seller, details | 1 |
+| `get_product` | `POST /v1/requests` `{"capability": "product", "url" or "product_id", "max_credits": <the shop's price>}` | Store and Amazon product pages: price, identifiers, seller, details | Walmart 2, Target 1, Amazon 1 |
 | `get_results` | `GET /v1/requests/{request_id}` | Finish a request that answered `status: "working"` | free |
 | account | `GET /v1/account` | Credit balance in the top bar | free |
 
@@ -56,7 +56,7 @@ The local server passes datawebot's status code and error body through unchanged
 | `status: "failed"` with `retryable: true` | Tries once more after 3–5 s (a failed request is not charged) |
 | `no_results` | Treated as an empty search |
 | Timeout (60 s), network error | Marks that product "Couldn't read" and continues the scan; the product can be retried from its detail view |
-| No key in `.env` (hosted: no key added) | Live scans are disabled; example results still work |
+| No key in `.env` (hosted: no key added) | Live scans are disabled; the saved demo scan still works |
 
 ## Rate limit
 
