@@ -1,0 +1,21 @@
+# never in the image: secrets, local data, caches, git history
+.git
+.gitignore
+.gitattributes
+.env
+.env.*
+cache/
+data/
+*.sqlite
+*.sqlite3
+*.db
+node_modules/
+.claude/
+# not needed at runtime
+docs/
+flipwise/
+tests/
+demo/
+*.md
+Dockerfile
+.dockerignore

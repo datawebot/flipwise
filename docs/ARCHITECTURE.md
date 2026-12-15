@@ -16,7 +16,8 @@ Flipwise is one small Bun process. It serves the web UI and a JSON API on `local
 
 ## Why it is split this way
 
-- **The API key stays on the server.** The browser calls `/api/dw/<tool>`; `src/datawebot.ts` adds `Authorization: Bearer <key>` and forwards the request. The key is never sent to the browser, logged or written to the cache.
+- **Hosted mode (`HOSTED=1`).** The server has no key. The browser sends the visitor's own key in `X-Datawebot-Key`; the server uses it for that request only. The watchlist, preferences and recent scans routes are switched off (`404 browser_storage`) and the browser keeps them in `localStorage`. Live routes are rate limited per IP.
+- **The API key stays on the server** (local mode). The browser calls `/api/dw/<tool>`; `src/datawebot.ts` adds `Authorization: Bearer <key>` and forwards the request. The key is never sent to the browser, logged or written to the cache.
 - **Business rules run in the browser.** Matching, profit math and statuses live in `public/app.js`, so changing Min ROI or Min profit updates every result instantly with no request. The server has no scan logic.
 - **Fees have one source.** `config/fees.json` is served as-is from `/api/fees`. No fee number is hard-coded anywhere else.
 - **No build step.** The UI is plain HTML, CSS and JavaScript. Bun runs the TypeScript server directly.
@@ -42,7 +43,7 @@ All responses are JSON. Errors use datawebot's shape: `{"error": {"code", "messa
 
 | Method and path | What it does |
 |---|---|
-| `GET /api/health` | `{ok, has_key, use_cache, cache_ttl_minutes}`. Never contains the key |
+| `GET /api/health` | `{ok, hosted, has_key, use_cache, cache_ttl_minutes}`. Never contains the key |
 | `GET /api/account` | datawebot wallet balance (`GET /v1/account`, free, never cached) |
 | `POST /api/dw/search_products` | Store or Amazon search. Body: `query`, `site`, `country`, `limit`, `max_credits` |
 | `POST /api/dw/get_product` | One product page. Body: `url` or `product_id`, `max_credits` |
@@ -85,5 +86,5 @@ A watched product stores its ids, the match type, the targets in force when it w
 | Path | Contents | In git? |
 |---|---|---|
 | `.env` | API key and settings | no |
-| `cache/` | Finished datawebot answers, one JSON file per request (SHA-256 of method, path and body) | no |
-| `data/flipwise.db` | Watchlist and preferences (SQLite, WAL mode) | no |
+| `cache/` | Finished datawebot answers, one JSON file per request (SHA-256 of method, path and body; never the key) | no |
+| `data/flipwise.db` | Watchlist and preferences (SQLite, WAL mode). Not used in hosted mode: there it is the browser's `localStorage` | no |

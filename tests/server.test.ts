@@ -17,6 +17,9 @@ let app: { request: (path: string, init?: RequestInit) => Promise<Response> | Re
 
 beforeAll(async () => {
   globalThis.fetch = (async (url: string, init: RequestInit) => { sent.push({ url: String(url), init }); return reply(); }) as any;
+  // config is shared by every test file, so set the mode explicitly (local, with a server key)
+  const { config, loadConfig } = await import("../src/config");
+  Object.assign(config, loadConfig({ ...process.env, HOSTED: "", DATAWEBOT_API_KEY: "dwb_test_key_not_real", DATAWEBOT_USE_CACHE: "1", FLIPWISE_CACHE_DIR: join(tmp, "cache") }));
   const { openStore } = await import("../src/store");
   const { createApp } = await import("../src/app");
   openStore(":memory:");

@@ -35,5 +35,6 @@ bun test
 
 - [ ] `bun test` passes.
 - [ ] The app starts with `bun run dev`, and **Show example results** works without a key.
+- [ ] If you touched the server or the key handling: `HOSTED=1 bun run start` still refuses live calls without a visitor key, and `tests/hosted.test.ts` passes.
 - [ ] No key, `.env`, `cache/` or `data/` in the diff (`git diff --cached`).
 - [ ] Docs updated if behavior changed.

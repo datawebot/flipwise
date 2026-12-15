@@ -22,7 +22,7 @@ Flipwise is a local web app for retail arbitrage: buying a product in a store an
 5. **Watch prices.** Save products to a watchlist. A re-check reads both prices again and tells you when the store price drops to your target.
 6. **Reopen past scans.** Finished scans are kept under "Recent scans" (the last 20), so you can look at them again for free.
 
-All product data comes from [datawebot](https://datawebot.com). Flipwise runs on your own computer; your API key never leaves the local server.
+All product data comes from [datawebot](https://datawebot.com). Flipwise runs on your own computer, where your API key never leaves the local server, or as the [hosted version](#hosted-version) at https://flipwise.datawebot.dev with your own key.
 
 <p align="center">
   <img src="docs/screenshots/flipwise-results.png" alt="Scan results with example data" width="820">
@@ -66,6 +66,38 @@ Open http://localhost:3000 for the landing page, or go straight to the app at ht
 
 No key yet? The app still starts. Press **Try the demo** on the landing page (or **Example results (free)** under the search box) to explore the screens with made-up data; it costs nothing.
 
+## Hosted version
+
+Flipwise is also hosted at **https://flipwise.datawebot.dev** (Google Cloud Run). The hosted server holds **no** datawebot key, so nobody spends anyone else's credits:
+
+| | What you get | Key needed |
+|---|---|---|
+| **Demo** | **Try the demo** on the landing page, or **Example results (free)** under the search box: made-up products that show every screen | none |
+| **Your own key** | Live scans, re-checks and your credit balance in the top bar, paid from your own datawebot credits | yours: press **Add your key** (top right) and paste your `dwb_…` key. Get one at [datawebot.com](https://www.datawebot.com) |
+
+How your key is handled in the hosted version:
+
+- It is kept in your browser tab only (`sessionStorage`), so it is gone when you close the tab. **Forget key** in the key dialog removes it right away.
+- It is sent over HTTPS in the `X-Datawebot-Key` header with each datawebot request, used only for that request's calls to datawebot, and never logged, stored, cached or sent back in a response.
+
+What is different from running it yourself:
+
+- **Your watchlist, preferences and recent scans live in your browser** (`localStorage`), not on the server, so visitors never see each other's data. They are **not durable**: clearing site data, a private window or another browser or device starts empty. The server keeps no per-user data at all (Cloud Run's disk is wiped whenever the service scales to zero).
+- **Response cache (when `DATAWEBOT_USE_CACHE=1`).** A finished search or product answer is public store data, so it may answer another visitor's identical request within the TTL for 0 credits. The cache key is only the datawebot request (method, path, whitelisted fields), never your key; cache files hold the request and answer, never a key, and your `credits_left` is removed before saving. Answers about one account are never cached: the balance, and `get_results` (a request id belongs to the visitor who made it). The cache lives in `/tmp` on each instance and is lost on restart.
+- **Abuse limits.** Live endpoints (`/api/dw/*`, `/api/account`) are limited to `RATE_LIMIT_PER_MINUTE` requests per IP (default 120 in hosted mode, in memory per instance; answered with `429` and `Retry-After`), datawebot request bodies to 32 KB and all request bodies to `MAX_BODY_BYTES`.
+
+### Run the hosted build yourself
+
+`HOSTED=1` switches any Flipwise server to this mode: it never reads `DATAWEBOT_API_KEY` (even if `.env` has one), asks each visitor for their key and keeps no shared data. The `Dockerfile` sets `HOSTED=1 HOST=0.0.0.0 PORT=8080`.
+
+```bash
+docker build -t flipwise .
+docker run --rm -p 8080:8080 flipwise
+# open http://localhost:8080 (landing page) or http://localhost:8080/app
+```
+
+Without Docker: `HOSTED=1 bun run start`. On Cloud Run the container listens on port 8080; no secrets are needed. Optional: `DATAWEBOT_USE_CACHE=1`, `RATE_LIMIT_PER_MINUTE`, and `CLIENT_IP_HEADER` if a proxy you trust (such as Cloudflare's `cf-connecting-ip`) sits in front.
+
 ## Using it
 
 | Step | What to do | Cost |
@@ -77,7 +109,7 @@ No key yet? The app still starts. Press **Try the demo** on the landing page (or
 | Filter and sort | Tabs All / Good / Check / Not worth it / Couldn't read; sort by best, profit, ROI or store price | free |
 | Open a deal | The side panel shows profit, "pay at most", the full receipt, break-even, match evidence, warnings and links to both stores | free |
 | Change Min ROI / Min profit | Labels update instantly, no new requests | free |
-| **Watch price** | Saved locally in `data/flipwise.db`, with "pay at most" as the target (you can edit it) | free |
+| **Watch price** | Saved locally in `data/flipwise.db` (hosted version: in your browser), with "pay at most" as the target (you can edit it) | free |
 | **Re-check** a watched product | Reads the store and Amazon pages again | 2 credits |
 | **Recent scans** | Reopen one of the last 20 finished scans; prices are from the time shown | free |
 
@@ -112,11 +144,17 @@ With `DATAWEBOT_USE_CACHE=1` (the default in `.env.example`) an identical reques
 
 | Variable | Default | Meaning |
 |---|---|---|
-| `DATAWEBOT_API_KEY` | (empty) | Your datawebot key. Required for live scans |
-| `DATAWEBOT_USE_CACHE` | `1` | `1` = answer repeated identical requests from `cache/` |
+| `DATAWEBOT_API_KEY` | (empty) | Your datawebot key. Required for live scans when running locally. **Ignored when `HOSTED=1`** |
+| `HOSTED` | (off) | `1` = hosted version: no server key, each visitor brings their own; watchlist, preferences and recent scans stay in each browser. See [Hosted version](#hosted-version). The Docker image sets it |
+| `DATAWEBOT_USE_CACHE` | `1` in `.env.example`, off if unset | `1` = answer repeated identical requests from `cache/` |
 | `DATAWEBOT_CACHE_TTL_MINUTES` | `60` | How long a cached answer is used |
-| `PORT` | `3000` | Port of the local server |
-| `HOST` | `127.0.0.1` | Interface to listen on. Keep it local: the server holds your key |
+| `PORT` | `3000` (Docker: `8080`) | Port the server listens on |
+| `HOST` | `127.0.0.1` (Docker: `0.0.0.0`) | Interface to listen on. Locally keep it `127.0.0.1`: the server holds your key. Use `0.0.0.0` only with `HOSTED=1` |
+| `RATE_LIMIT_PER_MINUTE` | `0` (off); `120` when `HOSTED=1` | Live datawebot requests per client IP per minute |
+| `MAX_BODY_BYTES` | `6000000` | Largest request body the server accepts (datawebot calls are capped at 32 KB) |
+| `CLIENT_IP_HEADER` | (empty) | Header with the real client IP from a proxy you trust, e.g. `cf-connecting-ip`. Otherwise the last `X-Forwarded-For` entry is used |
+| `FLIPWISE_CACHE_DIR` | `cache` (Docker: `/tmp/flipwise-cache`) | Where cached answers are written |
+| `FLIPWISE_DB` | `data/flipwise.db` | SQLite file for the local watchlist (not used when `HOSTED=1`) |
 
 ## Project layout
 
@@ -126,7 +164,7 @@ src/
   app.ts          Hono routes: /api/* and the static UI
   datawebot.ts    datawebot REST client: key, cache, errors, Retry-After
   store.ts        SQLite watchlist, preferences and recent scans (bun:sqlite)
-  config.ts       settings from .env
+  config.ts       settings from .env (local or HOSTED=1)
 public/
   index.html      landing page (/)
   app.html        the app (/app): find deals, watchlist, how we calculate
@@ -134,7 +172,8 @@ public/
   styles.css      Flipwise styles
   brand/          logo, icon, favicons (from flipwise/)
 config/fees.json  Amazon fee table and cost defaults: the only source of fee numbers
-tests/            bun test: profit math, link parsing, server and proxy
+tests/            bun test: profit math, link parsing, server and proxy, hosted mode
+Dockerfile        hosted build (HOSTED=1, port 8080, non-root)
 docs/             architecture, datawebot usage, status rules, fees, brand
 flipwise/         brand kit: logos, key visuals, brand sheet
 ```
