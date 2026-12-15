@@ -95,7 +95,7 @@ async function writeCache(call: Call, body: any) {
 // ---------- HTTP ----------
 export const noKeyAnswer = (): DwAnswer =>
   config.hosted
-    ? { status: 401, body: errorBody("no_api_key", "Add your datawebot API key to run live scans (Add your key, top right). Get a key at https://www.datawebot.com. The saved demo scan works without a key."), cached: false }
+    ? { status: 401, body: errorBody("no_api_key", "Add your datawebot API key to run live scans (Add your key, top right). Get a key at https://www.datawebot.com. Example results work without a key."), cached: false }
     : { status: 503, body: errorBody("no_api_key", "No datawebot API key. Add DATAWEBOT_API_KEY to .env and restart the server."), cached: false };
 
 async function send(call: Call, key: string): Promise<DwAnswer> {

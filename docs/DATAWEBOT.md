@@ -56,7 +56,7 @@ The local server passes datawebot's status code and error body through unchanged
 | `status: "failed"` with `retryable: true` | Tries once more after 3–5 s (a failed request is not charged) |
 | `no_results` | Treated as an empty search |
 | Timeout (60 s), network error | Marks that product "Couldn't read" and continues the scan; the product can be retried from its detail view |
-| No key in `.env` (hosted: no key added) | Live scans are disabled; the saved demo scan still works |
+| No key in `.env` (hosted: no key added) | Live scans are disabled; example results still work |
 
 ## Rate limit
 

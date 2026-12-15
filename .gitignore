@@ -11,6 +11,4 @@ data/
 # local only: hackathon planning notes (Indonesian), old Streamlit config, demo video and audio
 docs/archive/
 demo/
-# but the recorded demo scan the app replays is committed
-!public/demo/
 .claude/

@@ -14,7 +14,7 @@ bun test
 ## Rules
 
 1. **Never commit an API key.** The key lives only in `.env` (`DATAWEBOT_API_KEY`). Keep it out of code, tests, docs, logs, screenshots and commit messages. `.env`, `cache/`, `data/` and `*.db` stay in `.gitignore`.
-2. **Credits are real money.** Build and test with `docs/samples/` and the saved demo scan (**Saved real scan (free)**). Keep live test scans to 3–5 products. Tests must never call the live API (`tests/server.test.ts` stubs `fetch`).
+2. **Credits are real money.** Build and test with `docs/samples/` and **Show example results**. Keep live test scans to 3–5 products. Tests must never call the live API (`tests/server.test.ts` stubs `fetch`).
 3. **Don't guess the datawebot API.** Endpoints, parameters and fields come from `docs/openapi.json`, `docs/discover.json` and `docs/samples/`. If something isn't there, ask.
 4. **Fees come only from `config/fees.json`.** No fee number in code.
 5. **Be honest in the UI.** Show when data was read, label fees as estimates, label sponsored results, and never present an uncertain match as certain.
@@ -34,7 +34,7 @@ bun test
 ## Before you open a pull request
 
 - [ ] `bun test` passes.
-- [ ] The app starts with `bun run dev`, and **Saved real scan (free)** works without a key.
+- [ ] The app starts with `bun run dev`, and **Show example results** works without a key.
 - [ ] If you touched the server or the key handling: `HOSTED=1 bun run start` still refuses live calls without a visitor key, and `tests/hosted.test.ts` passes.
 - [ ] No key, `.env`, `cache/` or `data/` in the diff (`git diff --cached`).
 - [ ] Docs updated if behavior changed.

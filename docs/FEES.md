@@ -66,6 +66,7 @@ To verify: open Amazon's FBA Revenue Calculator, enter 3–5 real ASINs from you
 | `good_match_score` | 80 | Title score needed for a title match |
 | `max_amazon_sellers_before_warning` | 20 | "Too many sellers" warning |
 | `low_sales_rank` | 100,000 | "Low sales rank" warning |
+| `max_search_price_gap_pct` | 25 | "Search and page prices differ" warning |
 | `trusted_seller_min_rating` | 4.5 | Trusted marketplace seller |
 | `trusted_seller_min_reviews` | 1,000 | Trusted marketplace seller |
 

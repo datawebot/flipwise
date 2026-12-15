@@ -94,6 +94,7 @@
     "uncertain_match_score": 50,
     "max_amazon_sellers_before_warning": 20,
     "low_sales_rank": 100000,
+    "max_search_price_gap_pct": 25,
     "trusted_seller_min_rating": 4.5,
     "trusted_seller_min_reviews": 1000
   }

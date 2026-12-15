@@ -1,4 +1,4 @@
-// Loads public/app.js outside a browser so its functions (fees, profit, link parsing, the scan replay) can be tested.
+// Loads public/app.js outside a browser so its functions (fees, profit, link parsing, the example results) can be tested.
 // The DOM is a do-nothing stub and start() is not run. fetch throws, so nothing can reach the network.
 import { readFileSync } from "node:fs";
 
@@ -21,7 +21,7 @@ export function loadApp(storage: { getItem(k: string): string | null; setItem(k:
   const window = { matchMedia: () => ({ matches: false, addEventListener() {} }) };
   const fees = JSON.parse(readFileSync("config/fees.json", "utf8"));
   const api = new Function("document", "window", "localStorage", "history", "location", "fetch",
-    src + "; return { calc, breakEven, maxBuy, fbaFee, parseLinks, judge, browserApi, replayTransport, demoReplay, runScan, state, setFees: (f) => { FEES = f; } };")(
+    src + "; return { calc, breakEven, maxBuy, fbaFee, parseLinks, judge, browserApi, loadDemo, finishResult, priceGapPct, state, setFees: (f) => { FEES = f; } };")(
     document, window, storage, { replaceState() {} }, { hash: "" },
     () => { throw new Error("tests must not fetch"); });
   api.setFees(fees);

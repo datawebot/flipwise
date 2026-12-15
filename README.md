@@ -64,7 +64,7 @@ bun run dev
 
 Open http://localhost:3000 for the landing page, or go straight to the app at http://localhost:3000/app. The top bar of the app shows your datawebot credit balance when the key works.
 
-No key yet? The app still starts. Press **Try the demo** on the landing page (or **Saved real scan (free)** under the search box) to explore the screens with a real scan saved on 15 Dec 2026; it costs nothing. See [Demo: a saved real scan](#demo-a-saved-real-scan).
+No key yet? The app still starts. Press **Try the demo** on the landing page (or **Example results (free)** under the search box) to explore the screens with made-up data; it costs nothing.
 
 ## Hosted version
 
@@ -72,7 +72,7 @@ Flipwise is also hosted at **https://flipwise.datawebot.dev** (Google Cloud Run)
 
 | | What you get | Key needed |
 |---|---|---|
-| **Demo** | **Try the demo** on the landing page, or **Saved real scan (free)** under the search box: a real Walmart scan from 15 Dec 2026, replayed for free | none |
+| **Demo** | **Try the demo** on the landing page, or **Example results (free)** under the search box: made-up products that show every screen | none |
 | **Your own key** | Live scans, re-checks and your credit balance in the top bar, paid from your own datawebot credits | yours: press **Add your key** (top right) and paste your `dwb_…` key. Get one at [datawebot.com](https://www.datawebot.com) |
 
 How your key is handled in the hosted version:
@@ -130,12 +130,6 @@ datawebot charges in credits. Flipwise caps every request, so a scan can never c
 Failed requests are free, and so is a search datawebot answers with `no_results`. A page that loads but has nothing useful on it is still charged.
 
 With `DATAWEBOT_USE_CACHE=1` (the default in `.env.example`) an identical request made again within 60 minutes is answered from `cache/` for 0 credits. Turn it off for live prices on every request.
-
-## Demo: a saved real scan
-
-The demo is not made up. `public/demo/scan-2026-12-15.json` holds datawebot's answers to every request of one real scan (Walmart, keyword "nerf", the 14 closest products, Toys & Games fees), recorded on 15 Dec 2026. **Try the demo** feeds those answers through the same scan code (`runScan`), so the matching, fees and labels you see are the app's own; nothing is sent to datawebot and no credits are used. The results say "Saved scan from 15 Dec 2026 · real Walmart and Amazon listings · no credits used", and their prices are from that day.
-
-That day's answer was honest and a little dull: 13 products checked, no good deal. Five had the identical Amazon listing (same barcode) but lose money after fees, often because Walmart and Amazon charged the same price; the other eight had no identical Amazon listing. The 14th product was not checked because the recording's credit cap was reached, so the demo replays the 13 that were. The account's credit balance and request ids were removed from the file; the key was never in it. `tests/demo.test.ts` replays it with `fetch` switched off.
 
 ## Commands
 
