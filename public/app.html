@@ -23,6 +23,7 @@
       <a href="#watchlist" class="navlink" data-view="watchlist">Watchlist <span class="count" id="watchCount"></span></a>
     </nav>
     <div class="status" id="connStatus" aria-live="polite">Checking datawebot…</div>
+    <button type="button" class="chip soft" id="keyBtn" hidden aria-haspopup="dialog">Your key</button>
   </div>
 </header>
 
@@ -149,6 +150,25 @@
   <a href="#watchlist" data-view="watchlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>Watchlist</a>
   <a href="#how" data-view="how"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>How it works</a>
 </nav>
+<!-- hosted version only: the visitor's own datawebot key, kept in this browser tab (sessionStorage) -->
+<dialog class="key-dialog" id="keyDialog" aria-labelledby="keyTitle">
+  <form method="dialog" id="keyForm" class="key-form">
+    <h2 id="keyTitle">Your datawebot API key</h2>
+    <p class="small muted">Live scans use your own datawebot credits. Your key stays in this browser tab and is forgotten when you close it. It is sent over HTTPS with each request, used only for that request's calls to datawebot, and never stored or logged on our server.</p>
+    <div class="field">
+      <label for="keyInput">API key</label>
+      <input type="password" id="keyInput" autocomplete="off" spellcheck="false" placeholder="dwb_…" maxlength="256">
+    </div>
+    <p class="small muted">No key yet? Get one at <a href="https://www.datawebot.com" target="_blank" rel="noopener">datawebot.com</a>. Example results work without a key.</p>
+    <p class="small" id="keyMsg" role="status"></p>
+    <div class="key-actions">
+      <button type="button" class="btn link danger" id="keyForget">Forget key</button>
+      <button type="button" class="btn small" id="keyCancel">Cancel</button>
+      <button type="submit" class="btn primary small" id="keySave" value="save">Save key</button>
+    </div>
+  </form>
+</dialog>
+
 <script src="/app.js"></script>
 </body>
 </html>

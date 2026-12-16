@@ -46,6 +46,7 @@ The product is the **same** and **profitable**, but something needs your own che
 | Too many sellers on the Amazon listing | more than 20 (`max_amazon_sellers_before_warning`) |
 | Low Amazon sales rank: this price may not sell | rank above 100,000 (`low_sales_rank`) |
 | Sold at the store by an untrusted **marketplace seller** | trusted = the brand's own store, or rating ≥ 4.5 with ≥ 1,000 reviews (`trusted_seller_min_rating`, `trusted_seller_min_reviews`) |
+| Amazon search price and product-page price differ: the higher price may be temporary or one seller's | more than 25% apart, and at least $1 (`max_search_price_gap_pct`) |
 | Store price changed during the scan | — |
 | Store barcode fails its check digit | — |
 

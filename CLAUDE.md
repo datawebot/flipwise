@@ -9,7 +9,7 @@ Start with `README.md`. How it works: `docs/ARCHITECTURE.md`. datawebot usage: `
 - Bun (runtime, `bun:sqlite`, `bun test`) + Hono (routes, static files)
 - Plain HTML/CSS/JS in `public/`, no build step, no framework
 - SQLite file `data/flipwise.db` for the watchlist and preferences; no ORM
-- No Docker, no hosting: runs on `localhost` only
+- Runs on `localhost` by default. A hosted build (`Dockerfile`, `HOSTED=1`, Google Cloud Run at https://flipwise.datawebot.dev) holds **no** key: visitors bring their own, and per-user data stays in their browser
 
 ## Folder layout
 
@@ -32,7 +32,7 @@ flipwise/          brand kit (source)
 
 ## Hard rules
 
-1. **Never put the API key in code, tests, docs, logs, screenshots or commits.** Read it from `.env` (`DATAWEBOT_API_KEY`). `.env`, `cache/`, `data/` and `*.db` must stay in `.gitignore`.
+1. **Never put the API key in code, tests, docs, logs, screenshots or commits.** Read it from `.env` (`DATAWEBOT_API_KEY`), and never when `HOSTED=1`. A visitor's key (`X-Datawebot-Key` header) is used for that request only: never log, store, cache or return it. `.env`, `cache/`, `data/` and `*.db` must stay in `.gitignore`.
 2. **Credits are limited. Don't call the live API casually.**
    - Build and test against `docs/samples/` and the example results first.
    - `src/datawebot.ts` caches finished responses in `cache/` when `DATAWEBOT_USE_CACHE=1`.
@@ -49,7 +49,7 @@ flipwise/          brand kit (source)
 
 - REST base URL: `https://api.datawebot.com`, Bearer auth.
 - `POST /v1/requests` with `capability` `search` | `product`; `GET /v1/requests/{id}` finishes a `working` request (free); `GET /v1/account` balance (free).
-- Costs: search 5 credits on one site (never use `site: "any"`, 25); product page 1 credit. Failed requests are free.
+- Costs: search 5 credits on one site (never use `site: "any"`, 25); product page 2 credits on Walmart, 1 on Target and Amazon (`GET /v1/sites`; a read with a lower `max_credits` is refused with `price_exceeds_max`, free). Failed requests are free.
 - `402` = out of credits (show `buy_url`); `429` = wait for `Retry-After`; `working` = poll after `check_after_seconds`; timeout/blocked = mark that product Error and continue.
 - Prices are snapshots; datawebot keeps no price history. The watchlist builds its own.
 

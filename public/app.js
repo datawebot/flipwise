@@ -1,4 +1,6 @@
-// Flipwise web UI: scan, match, profit math, watchlist. Runs in the browser; datawebot calls go through the local server (src/datawebot.ts).
+// Flipwise web UI: scan, match, profit math, watchlist. Runs in the browser; datawebot calls go through the Flipwise server (src/datawebot.ts).
+// Hosted version (/api/health says hosted): the visitor's own datawebot key is kept in sessionStorage and sent per request,
+// and the watchlist, preferences and recent scans are kept in this browser's localStorage instead of on the server.
 // Business rules here mirror docs/STATUS-RULES.md. Fees always come from config/fees.json via /api/fees.
 "use strict";
 /* ======================= fees (config/fees.json, loaded from /api/fees in start()) ======================= */
@@ -318,6 +320,14 @@ function unwrap(res) {
   return p || {};
 }
 class DwError extends Error { constructor(code, message, extra) { super(message); this.code = code; Object.assign(this, extra || {}); } }
+// ---------- hosted version: bring your own key ----------
+// The key lives only in this tab (sessionStorage, gone when the tab closes) and is sent in a header with each
+// datawebot request; the server uses it for that request only and never stores, logs or returns it.
+const KEY_HEADER = "X-Datawebot-Key", KEY_SS = "fw.dwKey";
+const isHosted = () => !!(state.health && state.health.hosted);
+function getKey() { try { return sessionStorage.getItem(KEY_SS) || ""; } catch { return ""; } }
+function setKey(k) { try { if (k) sessionStorage.setItem(KEY_SS, k); else sessionStorage.removeItem(KEY_SS); } catch {} }
+const NO_KEY_MSG = "Add your datawebot API key to run live scans (Add your key, top right). Get a key at datawebot.com. You can still look at example results.";
 // datawebot reports its own failures as {"error":{code,message,reason,retryable}}, inside a tool_error message
 function dwErrorOf(e) {
   if (!e) return null;
@@ -329,11 +339,11 @@ function mcpMessage(e) {
   if (code === "tool_error") {
     const de = dwErrorOf(e);
     if (de && de.code === "insufficient_credits") { const buy = safeUrl(de.buy_url) || state.billingUrl; return "You're out of datawebot credits. Results already on screen stay here." + (buy ? " Buy more at " + buy : " Buy more in your datawebot dashboard."); }
-    if (de && de.code === "no_api_key") return "No datawebot API key. Add DATAWEBOT_API_KEY to .env and restart the server.";
+    if (de && de.code === "no_api_key") return isHosted() ? NO_KEY_MSG : "No datawebot API key. Add DATAWEBOT_API_KEY to .env and restart the server.";
     if (de && de.message) return de.message;
   }
   switch (code) {
-    case "server_unavailable": return "The local Flipwise server did not answer. Check that `bun run dev` is still running.";
+    case "server_unavailable": return isHosted() ? "The Flipwise server did not answer. Check your connection and try again." : "The local Flipwise server did not answer. Check that `bun run dev` is still running.";
     case "dw_failed": return e.message;
     case "tool_error": return "datawebot couldn't complete this request. Try again in a minute.";
     default: return (e && e.message) || "Something went wrong talking to datawebot.";
@@ -346,8 +356,11 @@ async function retryPause(tool, input) {
 }
 // datawebot allows 30 requests a minute per account; stay under it with 5 products running at once
 const PARALLEL = 5;
-// worst case for one product: store page 1 + Amazon barcode search 5 (charged even when empty) + Amazon title search 5 + 2 Amazon pages
-const CHECK_COST = 13;
+// most credits one product page costs per shop (GET /v1/sites, checked 15 Dec 2026). datawebot refuses a read whose
+// max_credits is below its price (price_exceeds_max, not charged), so each read carries its shop's price.
+const PRODUCT_CREDITS = { walmart: 2, target: 1, amazon: 1 };
+// worst case for one product: store page 2 + Amazon barcode search 5 (charged even when empty) + Amazon title search 5 + 2 Amazon pages
+const CHECK_COST = 14;
 const RATE = { limit: 25, stamps: [] };
 async function rateGate() {
   for (;;) {
@@ -600,13 +613,14 @@ function setProgress(done, total, text) {
   $("#progressCredits").textContent = `${state.scanCredits} of up to ${state.scanCap} credits used`;
 }
 const hasDetails = (prod) => !!(prod && prod.details && typeof prod.details === "object" && Object.keys(prod.details).length);
-// datawebot sometimes returns a product page with title and price only. Read it once more (1 credit);
+// datawebot sometimes returns a product page with title and price only. Read it once more (one more page read);
 // if it is still partial, say so instead of concluding anything about barcodes.
-async function readProductPage(ref) {
-  const q = /^https?:/.test(String(ref)) ? { url: ref, max_credits: 1 } : { product_id: ref, max_credits: 1 };
-  let res = await dw("get_product", q, 1);
+async function readProductPage(ref, site) {
+  const cost = PRODUCT_CREDITS[site] || 2;
+  const q = /^https?:/.test(String(ref)) ? { url: ref, max_credits: cost } : { product_id: ref, max_credits: cost };
+  let res = await dw("get_product", q, cost);
   if (hasDetails(res.product)) return { res, partial: false };
-  try { const again = await dw("get_product", q, 1); if (hasDetails(again.product)) return { res: again, partial: false }; res = again.product ? again : res; }
+  try { const again = await dw("get_product", q, cost); if (hasDetails(again.product)) return { res: again, partial: false }; res = again.product ? again : res; }
   catch (e) { if (e && e.code === "cap") return { res, partial: true }; throw e; }
   return { res, partial: true };
 }
@@ -623,7 +637,7 @@ async function checkProduct(p, f, cat, resume) {
           for (const k of ["buy", "storeSeller", "storeAsOf", "storeGtin", "storeMpn", "storeMpns", "brand", "weight", "storeAvailable", "searchedBy", "searchedBarcode", "storeInfo", "info"]) if (resume[k] !== undefined) r[k] = resume[k];
           r.warnings = (resume.warnings || []).slice(); r.amazonChecked = (resume.amazonChecked || []).slice();
         } else {
-        const read = await readProductPage(p.product_id || p._url);
+        const read = await readProductPage(p.product_id || p._url, r.store);
         if (read.partial) throw new DwError("partial_page", `The ${r.store === "walmart" ? "Walmart" : "Target"} product page was read only partly (no barcode or product details), so it was not compared. Retry in a minute`);
         const wp = read.res;
         const wpp = wp.product || {}; wd = wpp.details || {};
@@ -653,7 +667,7 @@ async function checkProduct(p, f, cat, resume) {
         }
         const openAmazon = async (h, tm) => {
           let aread;
-          try { aread = await readProductPage(h.product_id); }
+          try { aread = await readProductPage(h.product_id, "amazon"); }
           catch (e) {
             // a temporary datawebot failure on one Amazon page (not charged): note it and try the next candidate.
             // Out of credits, the scan's credit limit and connection problems still stop the product.
@@ -671,7 +685,7 @@ async function checkProduct(p, f, cat, resume) {
           const sameM = !!sharedMpn;
           const bsr = (ad.best_sellers_rank || []).find((b) => b && b.category === "Toys & Games") || (ad.best_sellers_rank || [])[0] || null;
           const c = {
-            title: app.title || h.title, url: safeUrl(app.url) || safeUrl(h.url), productId: h.product_id, price: (app.price && app.price.amount) || (h.price && h.price.amount) || null,
+            title: app.title || h.title, url: safeUrl(app.url) || safeUrl(h.url), productId: h.product_id, price: (app.price && app.price.amount) || (h.price && h.price.amount) || null, searchPrice: (h.price && h.price.amount) || null,
             gtin: g, mpn, asin: asinOf(ad), sameG, sameM, seller: ad.seller && ad.seller.name, offers: ad.offers_count, lowest: ad.offers_min_price,
             bsr, sold: ad.sold_count, soldBasis: ad.sold_count_basis, fba: ad.fulfilled_by_amazon, weight: ad.weight || null, size: sizeOf(ad), asOf: ap.meta && ap.meta.as_of,
             available: app.availability,
@@ -786,6 +800,13 @@ async function checkByTitle(r) {
   if (nr.error) { const m = $("#titleMsg"); if (m) m.textContent = "Couldn't be read. A failed request is not charged; try again in a few minutes."; }
   refreshAccount();
 }
+// how far apart Amazon's search price and product-page price are, in % of the lower one (0 when either is missing).
+// A big gap means the page price can't be trusted to sell: in a real scan a $9.97 set showed $26 on its page.
+function priceGapPct(searchPrice, pagePrice) {
+  const s = Number(searchPrice), p = Number(pagePrice);
+  if (!(s > 0) || !(p > 0) || Math.abs(s - p) < 1) return 0;
+  return (Math.abs(s - p) / Math.min(s, p)) * 100;
+}
 function finishResult(r, f) {
   const a = r.amazon;
   r.m = calc(r.buy, a.price, r.cat, a.size);
@@ -795,6 +816,8 @@ function finishResult(r, f) {
   if (a.seller && /amazon/i.test(a.seller)) r.info = (r.info || []).concat("Amazon itself also sells this listing, so winning the sale (Buy Box) can be harder");
   if ((a.offers || 0) > FEES.status_thresholds.max_amazon_sellers_before_warning) r.warnings.push(`${a.offers} sellers on the listing`);
   if (a.bsr && a.bsr.rank > FEES.status_thresholds.low_sales_rank) r.warnings.push(`Low sales rank #${a.bsr.rank.toLocaleString()}: this price may not sell`);
+  const gap = priceGapPct(a.searchPrice, a.price);
+  if (gap > (FEES.status_thresholds.max_search_price_gap_pct ?? 25)) r.warnings.push(`Amazon showed ${money(a.searchPrice)} in search but ${money(a.price)} on the product page: the higher price may be temporary or one seller's. Check the listing before buying`);
   if (r.match === "mpn") r.warnings.push("Matched by model number; barcodes differ or are missing");
   if (r.match === "title") {
     // Target product pages carry no barcode, model or description, so a title is all there is to compare.
@@ -1071,6 +1094,7 @@ async function openScan(id) {
 
 /* ======================= watchlist (db) ======================= */
 async function api(method, path, body) {
+  if (isHosted() && /^\/api\/(watch|prefs|scans)(\/|$)/.test(path)) return browserApi(method, path, body);
   let res;
   try { res = await fetch(path, { method, headers: body ? { "Content-Type": "application/json" } : {}, body: body ? JSON.stringify(body) : undefined }); }
   catch { throw new DwError("server_unavailable", "The local Flipwise server did not answer."); }
@@ -1078,7 +1102,46 @@ async function api(method, path, body) {
   if (!res.ok) throw new DwError((j.error && j.error.code) || "http_" + res.status, (j.error && j.error.message) || "The local server answered " + res.status);
   return j;
 }
-// the watchlist lives in data/flipwise.db; these refs keep the same small interface the rest of the app uses
+// Hosted version: the same routes, answered from this browser's localStorage, so visitors never share data.
+// Not durable: clearing site data (or another browser/device) starts empty.
+const BROWSER_MAX_WATCH = 200, BROWSER_MAX_SCANS = 10;
+function browserApi(method, path, body) {
+  const [, kind, rawId] = path.match(/^\/api\/(watch|prefs|scans)(?:\/(.+))?$/) || [];
+  const id = rawId ? decodeURIComponent(rawId) : null;
+  const now = new Date().toISOString();
+  const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } };
+  if (kind === "prefs") {
+    if (method === "GET") return lsGet("fw.prefs", {});
+    if (!save("fw.prefs", body || {})) throw new DwError("storage_full", "This browser's storage is full.");
+    return { ok: true };
+  }
+  if (kind === "watch") {
+    const all = lsGet("fw.watch", {});
+    if (method === "GET") return { items: Object.entries(all).sort((a, b) => (a[1].added_at < b[1].added_at ? -1 : 1)).map(([k, v]) => ({ ...v.doc, _id: k })) };
+    if (!id) throw new DwError("bad_id", "Invalid id");
+    if (method === "PUT") {
+      if (!all[id] && Object.keys(all).length >= BROWSER_MAX_WATCH) throw new DwError("quota_exceeded", "The watchlist is full.");
+      const { _id, ...doc } = body || {};
+      all[id] = { doc, added_at: (all[id] && all[id].added_at) || now };
+    } else if (method === "PATCH") {
+      if (!all[id]) throw new DwError("not_found", "That product is not on the watchlist.");
+      const { _id, ...fields } = body || {};
+      all[id].doc = { ...all[id].doc, ...fields };
+    } else if (method === "DELETE") delete all[id];
+    if (!save("fw.watch", all)) throw new DwError("storage_full", "This browser's storage is full.");
+    return { ok: true };
+  }
+  // recent scans: newest first; the oldest are dropped when the browser runs out of room
+  let scans = lsGet("fw.scans", []);
+  if (method === "GET" && !id) return { items: scans.map((x) => ({ ...x.summary, id: x.id, at: x.at })) };
+  if (method === "GET") { const x = scans.find((y) => y.id === id); if (!x) throw new DwError("not_found", "That scan is no longer saved."); return { ...x.summary, id: x.id, at: x.at, results: x.results }; }
+  if (method === "DELETE") { save("fw.scans", scans.filter((y) => y.id !== id)); return { ok: true }; }
+  const entry = { id: (crypto.randomUUID ? crypto.randomUUID() : String(Date.now())), at: now, summary: body.summary, results: body.results };
+  scans = [entry, ...scans].slice(0, BROWSER_MAX_SCANS);
+  while (!save("fw.scans", scans)) { if (scans.length <= 1) throw new DwError("too_large", "This scan is too large to keep in the browser."); scans.pop(); }
+  return { id: entry.id, at: entry.at };
+}
+// the watchlist lives in data/flipwise.db (hosted: in this browser); these refs keep the same small interface the rest of the app uses
 async function reloadWatch() { state.watch = (await api("GET", "/api/watch")).items || []; renderWatch(); }
 async function initDb() {
   const path = (id) => "/api/watch/" + encodeURIComponent(id);
@@ -1247,8 +1310,8 @@ async function recheck(list) {
     const upd = { checkedAt: new Date().toISOString(), lastError: null };
     try {
       const [wp, ap] = await withTimeout(Promise.all([
-        dw("get_product", { product_id: w.storeProductId, max_credits: 1 }),
-        dw("get_product", { product_id: w.amazonProductId, max_credits: 1 }),
+        dw("get_product", { product_id: w.storeProductId, max_credits: PRODUCT_CREDITS[w.store] || 2 }),
+        dw("get_product", { product_id: w.amazonProductId, max_credits: PRODUCT_CREDITS.amazon }),
       ]), RECHECK_LIMIT_MS, "datawebot didn't answer within 3 minutes. Try again later; an unanswered read is not charged");
       const buy = wp.product && wp.product.price && wp.product.price.amount;
       const sell = ap.product && ap.product.price && ap.product.price.amount;
@@ -1289,11 +1352,14 @@ async function waitForWatch() { for (let i = 0; i < 20 && !state.watch.length; i
 function renderStatus() {
   const el = $("#connStatus");
   el.classList.toggle("warn", state.connected === false);
+  const kb = $("#keyBtn");
+  if (kb && isHosted()) { kb.hidden = false; kb.textContent = getKey() ? "Your key" : "Add your key"; }
   const cache = state.health && state.health.use_cache ? `Identical requests within ${state.health.cache_ttl_minutes} minutes are answered from cache and cost nothing. ` : "";
   if (state.connected === true) {
     el.innerHTML = `<span class="dot on"></span>${state.credits != null ? `<span class="num">${esc(Number(state.credits).toLocaleString())}</span>&nbsp;credits` : "datawebot connected"}`;
     el.title = `datawebot connected. ${cache}Credits are read from your datawebot account.`;
-  } else if (state.connected === false) { el.innerHTML = `<span class="dot off"></span>Not connected`; el.title = "datawebot is not connected. Example results still work."; }
+  } else if (state.connected === false && isHosted() && !getKey()) { el.innerHTML = `<span class="dot off"></span>No key`; el.title = "Add your datawebot API key to run live scans. Example results still work."; }
+  else if (state.connected === false) { el.innerHTML = `<span class="dot off"></span>Not connected`; el.title = "datawebot is not connected. Example results still work."; }
   else { el.innerHTML = `<span class="dot"></span>Checking…`; el.title = ""; }
   renderEstimate();
 }
@@ -1307,20 +1373,23 @@ async function refreshAccount() {
   } catch (e) {
     const de = dwErrorOf(e);
     state.connected = false;
-    const msg = de && de.code === "no_api_key" ? "No datawebot API key yet. Add DATAWEBOT_API_KEY to the .env file and restart the server."
-      : e && e.status === 401 ? "datawebot did not accept the API key in .env. Check the key and restart the server."
+    const msg = de && de.code === "no_api_key" ? (isHosted() ? NO_KEY_MSG.replace(" You can still look at example results.", "") : "No datawebot API key yet. Add DATAWEBOT_API_KEY to the .env file and restart the server.")
+      : e && e.status === 401 ? (isHosted() ? "datawebot did not accept your API key. Check it under Your key (top right)." : "datawebot did not accept the API key in .env. Check the key and restart the server.")
       : mcpMessage(e);
     showNotice("#scanNotice", "err", msg + " You can still look at example results.");
   }
   renderStatus();
 }
-// the browser never holds the API key: every datawebot call goes to this app's own server, which adds it
+// local: the browser never holds the API key; every datawebot call goes to this app's own server, which adds it.
+// hosted: the browser sends the visitor's own key with each call (see getKey) and the server passes it on.
 const LOCAL_DW = {
   async callTool(_server, tool, input) {
     const path = tool === "get_account" ? "/api/account" : "/api/dw/" + tool;
     for (let attempt = 0; ; attempt++) {
       let res;
-      try { res = await fetch(path, tool === "get_account" ? {} : { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(input || {}) }); }
+      const headers = tool === "get_account" ? {} : { "Content-Type": "application/json" };
+      if (isHosted() && getKey()) headers[KEY_HEADER] = getKey();
+      try { res = await fetch(path, tool === "get_account" ? { headers } : { method: "POST", headers, body: JSON.stringify(input || {}) }); }
       catch { throw new DwError("server_unavailable", "The local Flipwise server did not answer."); }
       let body = null; try { body = await res.json(); } catch {}
       if (res.ok) return body || {};
@@ -1331,9 +1400,15 @@ const LOCAL_DW = {
     }
   },
 };
+async function loadHealth() {
+  try { state.health = await api("GET", "/api/health"); } catch { state.health = null; }
+}
 async function initMcp() {
   state.mcp = LOCAL_DW;
-  try { state.health = await api("GET", "/api/health"); } catch { state.health = null; }
+  if (state.health && state.health.hosted) {
+    if (!getKey()) { state.connected = false; renderStatus(); showNotice("#scanNotice", "warn", NO_KEY_MSG); return; }
+    refreshAccount(); return;
+  }
   if (!state.health) { state.connected = false; renderStatus(); showNotice("#scanNotice", "err", "The local Flipwise server is not answering. Start it with `bun run dev`. You can still look at example results."); return; }
   if (!state.health.has_key) { state.connected = false; renderStatus(); showNotice("#scanNotice", "warn", "No datawebot API key yet. Add DATAWEBOT_API_KEY to the .env file and restart the server. You can still look at example results."); return; }
   refreshAccount();
@@ -1346,13 +1421,15 @@ function loadDemo() {
     { title: "Example: Building Brick Creative Box, 790 pieces", buy: 24.99, was: 49.99, sell: 49.99, match: "gtin", seller: "Example Toy Co.", offers: 9, bsr: 1840 },
     { title: "Example: Foam Dart Blaster with 12 darts", buy: 12.00, was: 24.99, sell: 29.99, match: "evidence", seller: "Example Seller LLC", offers: 4, bsr: 5200 },
     { title: "Example: Magnetic Tiles Mini Set, 101 pieces", buy: 22.99, was: 34.99, sell: 35.99, match: "gtin", seller: "Example Brand Store", offers: 6, bsr: 15400 },
+    // Amazon search showed 9.97 but the product page 26: held back from Good by the price-gap warning
+    { title: "Example: Unicorn Building Set, 3-in-1, 145 pieces", buy: 9.97, was: 14.99, sell: 26.00, search: 9.97, match: "gtin", seller: "Example Brick Shop", offers: 7, bsr: 2300 },
     { title: "Example: Wooden Play Food Counter", buy: 25.10, was: 59.99, sell: 25.10, match: "gtin", seller: "Amazon.com", offers: 12, bsr: 1219 },
     { title: "Example: Doll Playset, brunette version", buy: 15.00, was: 32.39, sell: null, match: null },
   ];
   state.results = rows.map((x, i) => {
     const r = { id: "demo" + i, title: x.title, store: "walmart", buy: x.buy, was: x.was, discount: (1 - x.buy / x.was) * 100, cat, warnings: [], match: x.match, storeGtin: x.match ? ["000000000" + i] : ["111111111"], storeMpn: "ex-" + i, storeUrl: null };
     if (x.match) {
-      r.amazon = { title: x.title.replace("Example: ", "Example listing: "), price: x.sell, gtin: ["000000000" + i], mpn: "ex-" + i, sameG: true, sameM: true, seller: x.seller, offers: x.offers, bsr: { rank: x.bsr, category: "Toys & Games" }, url: null, asOf: null };
+      r.amazon = { title: x.title.replace("Example: ", "Example listing: "), price: x.sell, gtin: ["000000000" + i], mpn: "ex-" + i, searchPrice: x.search || x.sell, sameG: true, sameM: true, seller: x.seller, offers: x.offers, bsr: { rank: x.bsr, category: "Toys & Games" }, url: null, asOf: null };
       if (x.match === "evidence") {
         r.amazon.gtin = ["222222222" + i]; r.amazon.sameG = false; r.amazon.sameM = false;
         r.evidence = { strong: true, passed: 6, known: 6, checks: [
@@ -1433,7 +1510,26 @@ function init() {
     if (e.target.checked && typeof Notification !== "undefined" && Notification.permission === "default") Notification.requestPermission().catch(() => {}); if (state.prefsRef) { try { await state.prefsRef.set(state.prefs); } catch {} } };
   renderStatus(); renderResults();
   showView(location.hash.slice(1) || lsGet("fw.view", "find"));
-  initMcp(); initDb(); loadRecent();
+  initKeyDialog();
+  loadHealth().then(() => { initMcp(); initDb(); loadRecent(); });
+}
+// hosted version: paste, replace or forget your own datawebot key
+function initKeyDialog() {
+  const dlg = $("#keyDialog"), input = $("#keyInput"), msg = $("#keyMsg");
+  if (!dlg || !dlg.showModal) return;
+  $("#keyBtn").onclick = () => { input.value = ""; msg.textContent = getKey() ? "A key is saved in this tab. Paste a new one to replace it, or forget it." : ""; dlg.showModal(); input.focus(); };
+  $("#keyCancel").onclick = () => dlg.close();
+  $("#keyForget").onclick = () => {
+    setKey(""); input.value = ""; dlg.close();
+    Object.assign(state, { connected: false, credits: null });
+    renderStatus(); showNotice("#scanNotice", "warn", "Your key was forgotten in this browser. " + NO_KEY_MSG);
+  };
+  $("#keyForm").addEventListener("submit", (e) => {
+    const k = input.value.trim();
+    if (!/^[\x21-\x7e]{8,256}$/.test(k)) { e.preventDefault(); msg.textContent = "That doesn't look like a datawebot API key (it usually starts with dwb_)."; return; }
+    setKey(k); input.value = "";
+    $("#scanNotice").innerHTML = ""; state.connected = null; renderStatus(); refreshAccount();
+  });
 }
 
 async function start() {
